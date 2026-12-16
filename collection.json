@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "language": "de_ch",
-  "card_template": "soarq-mcq-shuffle-v1",
+  "card_template": "soart-mcq-shuffle-v1",
   "questions": [
     {
       "id": "00ce95ef-6317-42fc-b9d3-17fba1d643bb",
