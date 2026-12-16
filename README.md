@@ -17,11 +17,9 @@ media/                figures referenced by collection.json
 - `card-template.json` is authoritative for the Anki presentation.
 - `media/` is authoritative for figures; filenames are content-addressed
 
-## Contributing
+## Reporting issues and contributing new questions
 
 Issues with questions can be reported directly on this page
-
-## Contributing: adding or editing notes
 
 `collection.json` is edited directly. Keep `schema_version` at `1` and leave
 `card_template` matching the `template_id` in `card-template.json`.
@@ -65,7 +63,7 @@ Issues with questions can be reported directly on this page
 
 4. Set `"figure_required": true` if the question needs a figure but none is
    available yet. It remains visible in the build output and is tagged
-   `soarq::missing_figure`. Set it to `false` for questions without a figure
+   `soart::missing_figure`. Set it to `false` for questions without a figure
    requirement.
 
 5. To edit an existing question, keep its `id` unchanged and edit only its
@@ -118,32 +116,6 @@ Then add the reference to the question:
   "media/s05_0b6e3c2a-6d0a-4b9e-9f0e-2a1b3c4d5e6f_01_a1b2c3d4.png"
 ],
 "figure_required": true
-```
-
-`build-anki` checks that the file exists, that its SHA-256 begins with the
-8-character prefix in the filename, and that the extension matches the actual
-image format. If you later change the image bytes, you must rename the file
-with the new hash prefix and update the JSON reference. Do not edit a figure
-in place under its old filename.
-
-### Building and committing changes
-
-From `~/soft/soarq`:
-
-```bash
-uv run soarq build-anki \
-  --input ~/soft/soar-t/collection.json \
-  --output ~/soft/soarq/dist/soarq-de-alle.apkg \
-  --all
-```
-
-Review the build summary, then commit the JSON and any added or renamed media
-files:
-
-```bash
-cd ~/soft/soar-t
-git add collection.json media/
-git commit -m "Describe the collection change"
 ```
 
 ## Attribution
