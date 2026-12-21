@@ -34,7 +34,7 @@
   },
   "summary": {
     "groups": 139,
-    "questions_referenced": 283,
+    "questions_referenced": 284,
     "by_category": {
       "content_review": 1,
       "exact_duplicate_cross_subject": 27,
@@ -220,7 +220,9 @@
         "326734e6-ec7f-4bf1-a2fe-932be6d214be",
         "8a1a171c-d8d7-48e6-982c-08613de0bf54"
       ],
-      "decision": null,
+      "decision": {
+        "action": "keep_both"
+      },
       "notes": "Possible typo or factual issue. Correct content in collection.json if needed.",
       "questions": [
         {
@@ -465,7 +467,10 @@
         "065f1f57-7d5a-4544-b68e-333f4c8cd3f9",
         "52f73183-2949-4a4a-83c7-97c913003a6b"
       ],
-      "decision": null,
+      "decision": {
+        "action": "no_action",
+        "keep": null
+      },
       "notes": "The same answer set is used with different question wording. Review whether these are true duplicates.",
       "questions": [
         {
@@ -512,7 +517,10 @@
         "0c94ca2a-0a92-4cf6-879b-e5ecc566a9ea",
         "2041d68a-a979-4cb5-86bb-f20df37306cd"
       ],
-      "decision": null,
+      "decision": {
+        "action": "retire",
+        "keep": "2041d68a-a979-4cb5-86bb-f20df37306cd"
+      },
       "notes": "Near-duplicate wording or content conflict. Review before changing either question.",
       "questions": [
         {
@@ -559,7 +567,10 @@
         "29cc01dd-c410-4442-9cca-19787b6019a2",
         "57a54f71-1210-400c-abea-0e69b7ef9930"
       ],
-      "decision": null,
+      "decision": {
+        "action": "no_action",
+        "keep": null
+      },
       "notes": "Same normalized question text with different answer sets. Review wording and correctness before retiring.",
       "questions": [
         {
@@ -607,7 +618,13 @@
         "7c9b4a1d-9366-4370-a663-88f6aaeb4108",
         "b6c79ac1-ec6f-4bc8-9224-50c42ae3c817"
       ],
-      "decision": null,
+      "decision": {
+        "action": "retire",
+        "keep": [
+          "38ad82a4-371b-4d4b-9550-80e9123f7554",
+          "7c9b4a1d-9366-4370-a663-88f6aaeb4108"
+        ]
+      },
       "notes": "The same answer set is used with different question wording. Review whether these are true duplicates.",
       "questions": [
         {
@@ -669,7 +686,10 @@
         "57fb3b7e-fd73-440f-8f21-5742e597bc74",
         "731f3384-7ef4-49e1-81b4-65a704037686"
       ],
-      "decision": null,
+      "decision": {
+        "action": "no_action",
+        "keep": null
+      },
       "notes": "The same answer set is used with different question wording. Review whether these are true duplicates.",
       "questions": [
         {
@@ -716,7 +736,10 @@
         "6e55d568-b77c-4e42-8839-a0bcfe1a3048",
         "b3dc01bb-d1d4-4ad3-bb80-a445f0078686"
       ],
-      "decision": null,
+      "decision": {
+        "action": "retire",
+        "keep": "6e55d568-b77c-4e42-8839-a0bcfe1a3048"
+      },
       "notes": "Same normalized question text with different answer sets. Review wording and correctness before retiring.",
       "questions": [
         {
@@ -763,7 +786,10 @@
         "7d38b71f-8d65-4ec7-bfbd-f8d86726999d",
         "8d14fea4-e19d-470d-bf16-77afe62e5266"
       ],
-      "decision": null,
+      "decision": {
+        "action": "no_action",
+        "keep": null
+      },
       "notes": "The same answer set is used with different question wording. Review whether these are true duplicates.",
       "questions": [
         {
@@ -810,7 +836,10 @@
         "85adb53a-965d-4037-a7f6-a353fedcd305",
         "9a33e504-3d46-4209-ac34-7d799f54d48b"
       ],
-      "decision": null,
+      "decision": {
+        "action": "no_action",
+        "keep": null
+      },
       "notes": "The same answer set is used with different question wording. Review whether these are true duplicates.",
       "questions": [
         {
@@ -857,7 +886,10 @@
         "89337a61-5ad4-4f36-a1df-8ed26395ade1",
         "bb131165-6bba-4ab4-bc62-40a0eeb3b11b"
       ],
-      "decision": null,
+      "decision": {
+        "action": "no_action",
+        "keep": null
+      },
       "notes": "The same answer set is used with different question wording. Review whether these are true duplicates.",
       "questions": [
         {
@@ -909,9 +941,18 @@
         "cd8267b5-4039-4879-ad62-2791c2a7b434",
         "4ce5f1f9-6e20-411a-8e0f-8be7c6a69043",
         "70c6e037-1085-461a-998a-9199c47723f1",
-        "eb095efe-3911-463e-b727-42da53427ffa"
+        "eb095efe-3911-463e-b727-42da53427ffa",
+        "79f0ffd7-c9f5-45f1-98f5-30f07f0c6d4a",
+        "c1bd95d9-02f2-40b5-9d66-9ff4c597525b"
       ],
-      "decision": null,
+      "decision": {
+        "action": "retire",
+        "keep": [
+          "11c6748e-cf99-4ce5-abf1-3557909b8a83",
+          "5cc1b270-d0c9-4e90-b025-ed3a0a355f3d",
+          "cd8267b5-4039-4879-ad62-2791c2a7b434"
+        ]
+      },
       "notes": "The same answer set is used in different subjects. Review whether this is intentional.",
       "questions": [
         {
@@ -933,7 +974,7 @@
           "id": "4098c0b9-96cd-4a5a-bb24-a653590bc45d",
           "subject": 1,
           "active": true,
-          "duplicate_of": null,
+          "duplicate_of": "11c6748e-cf99-4ce5-abf1-3557909b8a83",
           "question": "Welcher Transpondercode steht für einen Notfall?",
           "answers": {
             "correct": "7700",
@@ -978,7 +1019,7 @@
           "id": "4ce5f1f9-6e20-411a-8e0f-8be7c6a69043",
           "subject": 6,
           "active": true,
-          "duplicate_of": null,
+          "duplicate_of": "cd8267b5-4039-4879-ad62-2791c2a7b434",
           "question": "Der Transpondercode bei einem Funkausfall lautet...",
           "answers": {
             "correct": "7600",
@@ -993,7 +1034,7 @@
           "id": "70c6e037-1085-461a-998a-9199c47723f1",
           "subject": 9,
           "active": true,
-          "duplicate_of": null,
+          "duplicate_of": "cd8267b5-4039-4879-ad62-2791c2a7b434",
           "question": "Welcher Transpondercode muss bei einem Funkausfall gesetzt werden?",
           "answers": {
             "correct": "7600",
@@ -1008,13 +1049,43 @@
           "id": "eb095efe-3911-463e-b727-42da53427ffa",
           "subject": 9,
           "active": true,
-          "duplicate_of": null,
+          "duplicate_of": "cd8267b5-4039-4879-ad62-2791c2a7b434",
           "question": "Welcher SSR-Code soll bei einem Unterbruch der Funkverbindung eingeschaltet werden?",
           "answers": {
             "correct": "7600",
             "incorrect_1": "7700",
             "incorrect_2": "7500",
             "incorrect_3": "7000"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "79f0ffd7-c9f5-45f1-98f5-30f07f0c6d4a",
+          "subject": 9,
+          "active": true,
+          "duplicate_of": "11c6748e-cf99-4ce5-abf1-3557909b8a83",
+          "question": "Welches ist der Transpondercode für Notfall?",
+          "answers": {
+            "correct": "7700",
+            "incorrect_1": "7777",
+            "incorrect_2": "7600",
+            "incorrect_3": "7500"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "c1bd95d9-02f2-40b5-9d66-9ff4c597525b",
+          "subject": 9,
+          "active": true,
+          "duplicate_of": "cd8267b5-4039-4879-ad62-2791c2a7b434",
+          "question": "Welches ist der Transpondercode für Funkausfall?",
+          "answers": {
+            "correct": "7600",
+            "incorrect_1": "7777",
+            "incorrect_2": "7700",
+            "incorrect_3": "7500"
           },
           "figures": [],
           "figure_required": false
@@ -1035,7 +1106,13 @@
         "c8fa8c16-e854-4f12-9d13-59588a21fd0e",
         "e42eaaf7-ce06-4c55-96eb-7698040b2da1"
       ],
-      "decision": null,
+      "decision": {
+        "action": "retire",
+        "keep": [
+          "62d99706-d0cb-4ad0-ba17-e09514f4a0aa",
+          "c8fa8c16-e854-4f12-9d13-59588a21fd0e"
+        ]
+      },
       "notes": "The same answer set is used in different subjects. Review whether this is intentional.",
       "questions": [
         {
@@ -1097,7 +1174,10 @@
         "0ad5f2c9-a6b1-48c7-b3d3-94a1bf4bc7a5",
         "93a8dccb-9299-435d-9da5-645ae69fb4af"
       ],
-      "decision": null,
+      "decision": {
+        "action": "retire",
+        "keep": "0ad5f2c9-a6b1-48c7-b3d3-94a1bf4bc7a5"
+      },
       "notes": "Near-duplicate wording or content conflict. Review before changing either question.",
       "questions": [
         {
@@ -1147,7 +1227,10 @@
         "93108001-d4f1-415b-8cda-f363952a8786",
         "b8a89627-a131-495b-8bf0-a0b824970546"
       ],
-      "decision": null,
+      "decision": {
+        "action": "no_action",
+        "keep": null
+      },
       "notes": "The same answer set is used with different question wording. Review whether these are true duplicates.",
       "questions": [
         {
@@ -1247,7 +1330,10 @@
         "1b5da31f-cf61-4065-bef6-9c11284cfc6a",
         "52d7b279-c711-4221-a41b-33f15b06a5bd"
       ],
-      "decision": null,
+      "decision": {
+        "action": "retire",
+        "keep": "1b5da31f-cf61-4065-bef6-9c11284cfc6a"
+      },
       "notes": "Same normalized question text with different answer sets. Review wording and correctness before retiring.",
       "questions": [
         {
@@ -1294,7 +1380,10 @@
         "661de3af-fbf7-4c91-8df4-ebc5036fde07",
         "c2b8e598-67b3-4b0a-96b4-9b09f1e411ed"
       ],
-      "decision": null,
+      "decision": {
+        "action": "no_action",
+        "keep": null
+      },
       "notes": "The same answer set is used with different question wording. Review whether these are true duplicates.",
       "questions": [
         {
@@ -1341,7 +1430,10 @@
         "7e38cf88-9066-4648-92f7-8ac0dcecb093",
         "9814110f-07f7-4add-b9d7-61cebaf77270"
       ],
-      "decision": null,
+      "decision": {
+        "action": "retire",
+        "keep": "7e38cf88-9066-4648-92f7-8ac0dcecb093"
+      },
       "notes": "Near-duplicate wording or content conflict. Review before changing either question.",
       "questions": [
         {
@@ -1388,7 +1480,10 @@
         "fa064e92-52f0-4caa-b8a7-196c99bbde66",
         "fbfcdc2f-252b-47a7-9058-dbf8f74aa3d3"
       ],
-      "decision": null,
+      "decision": {
+        "action": "no_action",
+        "keep": null
+      },
       "notes": "The same answer set is used with different question wording. Review whether these are true duplicates.",
       "questions": [
         {
@@ -1436,7 +1531,10 @@
         "2903e1ca-1060-4fb6-8995-1019e11f162e",
         "be90c93e-573d-470e-9b34-e011b141b1f8"
       ],
-      "decision": null,
+      "decision": {
+        "action": "retire",
+        "keep": "2903e1ca-1060-4fb6-8995-1019e11f162e"
+      },
       "notes": "Same normalized question text with different answer sets. Review wording and correctness before retiring.",
       "questions": [
         {
@@ -1484,7 +1582,10 @@
         "747be99b-dbbc-4c5a-b524-35e00e11cc24",
         "f02022b9-3f0a-4610-9974-49083cd9ba09"
       ],
-      "decision": null,
+      "decision": {
+        "action": "retire",
+        "keep": "f02022b9-3f0a-4610-9974-49083cd9ba09"
+      },
       "notes": "Content-identical copies in different subjects. Keep both if the subject pools are intentionally independent; otherwise review one copy for retirement.",
       "questions": [
         {
@@ -1532,7 +1633,10 @@
         "8be781f0-2593-484d-99ec-06d7eecdffda",
         "f60aa8e3-f713-40c5-9ae9-9dc408dba822"
       ],
-      "decision": null,
+      "decision": {
+        "action": "retire",
+        "keep": "8be781f0-2593-484d-99ec-06d7eecdffda"
+      },
       "notes": "Same normalized question text with different answer sets. Review wording and correctness before retiring.",
       "questions": [
         {
@@ -1579,7 +1683,10 @@
         "214a7865-35d9-47ab-beb9-723708776f1d",
         "31c09bbf-bbf5-4444-bc3f-6fcd6ec45d40"
       ],
-      "decision": null,
+      "decision": {
+        "action": "no_action",
+        "keep": null
+      },
       "notes": "The same answer set is used with different question wording. Review whether these are true duplicates.",
       "questions": [
         {
@@ -1630,7 +1737,10 @@
         "22cf957e-fbb6-4c16-95fc-5dac7d6c4c3b",
         "bb53bbcc-cf97-4167-be51-ddd122dfa8ed"
       ],
-      "decision": null,
+      "decision": {
+        "action": "no_action",
+        "keep": null
+      },
       "notes": "Same normalized question text with different answer sets. Review wording and correctness before retiring.",
       "questions": [
         {
@@ -1678,7 +1788,10 @@
         "16e73111-7222-44f7-9e3b-2e05632625f2",
         "93388504-d0ba-414f-880b-fb804fda93c4"
       ],
-      "decision": null,
+      "decision": {
+        "action": "retire",
+        "keep": "93388504-d0ba-414f-880b-fb804fda93c4"
+      },
       "notes": "Same normalized question text with different answer sets. Review wording and correctness before retiring.",
       "questions": [
         {
@@ -1726,7 +1839,10 @@
         "2502bdee-e1d6-4a7b-a64f-95992ca74444",
         "2f15e46d-f472-49fd-bf80-313728648c3c"
       ],
-      "decision": null,
+      "decision": {
+        "action": "retire",
+        "keep": "2502bdee-e1d6-4a7b-a64f-95992ca74444"
+      },
       "notes": "Content-identical copies in different subjects. Keep both if the subject pools are intentionally independent; otherwise review one copy for retirement.",
       "questions": [
         {
@@ -1774,7 +1890,10 @@
         "5239e0ca-b576-4f7b-b430-9fa3ba6b9bfa",
         "675efc8a-85cc-4d57-b5f0-d0372d5dbcb2"
       ],
-      "decision": null,
+      "decision": {
+        "action": "retire",
+        "keep": "5239e0ca-b576-4f7b-b430-9fa3ba6b9bfa"
+      },
       "notes": "Content-identical copies in different subjects. Keep both if the subject pools are intentionally independent; otherwise review one copy for retirement.",
       "questions": [
         {
@@ -1822,7 +1941,10 @@
         "56491398-edb7-4f28-a36c-f76aafd6e770",
         "b96b74d0-f3f3-442f-bb02-57911ed278ad"
       ],
-      "decision": null,
+      "decision": {
+        "action": "retire",
+        "keep": "56491398-edb7-4f28-a36c-f76aafd6e770"
+      },
       "notes": "Content-identical copies in different subjects. Keep both if the subject pools are intentionally independent; otherwise review one copy for retirement.",
       "questions": [
         {
@@ -1870,7 +1992,10 @@
         "60416034-2f0b-4d52-a077-50f707fc98cf",
         "5d28bbf2-ef07-42dc-b6e2-5270d2d886a4"
       ],
-      "decision": null,
+      "decision": {
+        "action": "retire",
+        "keep": "60416034-2f0b-4d52-a077-50f707fc98cf"
+      },
       "notes": "Content-identical copies in different subjects. Keep both if the subject pools are intentionally independent; otherwise review one copy for retirement.",
       "questions": [
         {
@@ -1918,7 +2043,10 @@
         "7afd2773-cf64-4150-aa57-70369e4471d4",
         "147e9b85-a3b3-42c2-9aea-72b4a6bf8e9e"
       ],
-      "decision": null,
+      "decision": {
+        "action": "retire",
+        "keep": "7afd2773-cf64-4150-aa57-70369e4471d4"
+      },
       "notes": "Content-identical copies in different subjects. Keep both if the subject pools are intentionally independent; otherwise review one copy for retirement.",
       "questions": [
         {
@@ -1966,7 +2094,10 @@
         "d58b979a-e38f-44fd-a0ce-fae327019a6e",
         "6fce0fd4-763c-498d-9e2c-d6223670e454"
       ],
-      "decision": null,
+      "decision": {
+        "action": "retire",
+        "keep": "d58b979a-e38f-44fd-a0ce-fae327019a6e"
+      },
       "notes": "Content-identical copies in different subjects. Keep both if the subject pools are intentionally independent; otherwise review one copy for retirement.",
       "questions": [
         {
@@ -2014,7 +2145,10 @@
         "d9bc0595-cb42-48e7-8a58-fe940742c372",
         "6e26f13a-2440-404b-b3ae-5fa7c8dba0ba"
       ],
-      "decision": null,
+      "decision": {
+        "action": "retire",
+        "keep": "d9bc0595-cb42-48e7-8a58-fe940742c372"
+      },
       "notes": "Content-identical copies in different subjects. Keep both if the subject pools are intentionally independent; otherwise review one copy for retirement.",
       "questions": [
         {
@@ -2062,7 +2196,10 @@
         "fec6908a-d275-4996-8d10-6757c306a131",
         "c9cb0f06-ca34-4bd6-a86f-027df617d12c"
       ],
-      "decision": null,
+      "decision": {
+        "action": "retire",
+        "keep": "fec6908a-d275-4996-8d10-6757c306a131"
+      },
       "notes": "Content-identical copies in different subjects. Keep both if the subject pools are intentionally independent; otherwise review one copy for retirement.",
       "questions": [
         {
@@ -2110,7 +2247,10 @@
         "067fe409-f7b0-460d-8333-6a4a519334a3",
         "32a492d5-d5c0-4c15-9d41-05860b36f844"
       ],
-      "decision": null,
+      "decision": {
+        "action": "retire",
+        "keep": "32a492d5-d5c0-4c15-9d41-05860b36f844"
+      },
       "notes": "Content-identical copies in different subjects. Keep both if the subject pools are intentionally independent; otherwise review one copy for retirement.",
       "questions": [
         {
@@ -2158,7 +2298,10 @@
         "0787ce1f-94bb-41e7-8368-59b8aacd7696",
         "39f3c109-b522-403b-91b4-39f95ea6c682"
       ],
-      "decision": null,
+      "decision": {
+        "action": "retire",
+        "keep": "39f3c109-b522-403b-91b4-39f95ea6c682"
+      },
       "notes": "Content-identical copies in different subjects. Keep both if the subject pools are intentionally independent; otherwise review one copy for retirement.",
       "questions": [
         {
@@ -2206,7 +2349,10 @@
         "5a67bc86-51d9-4b71-8d1f-170ec383b410",
         "e4d201a5-1ca8-4fdd-af8f-09c0b786276a"
       ],
-      "decision": null,
+      "decision": {
+        "action": "retire",
+        "keep": "5a67bc86-51d9-4b71-8d1f-170ec383b410"
+      },
       "notes": "Content-identical copies in different subjects. Keep both if the subject pools are intentionally independent; otherwise review one copy for retirement.",
       "questions": [
         {
@@ -2254,7 +2400,10 @@
         "68bb8347-9360-47ac-a39b-2a442c466763",
         "5b4588a1-965b-4e9f-b312-0d5226c16db1"
       ],
-      "decision": null,
+      "decision": {
+        "action": "retire",
+        "keep": "68bb8347-9360-47ac-a39b-2a442c466763"
+      },
       "notes": "Content-identical copies in different subjects. Keep both if the subject pools are intentionally independent; otherwise review one copy for retirement.",
       "questions": [
         {
@@ -2302,7 +2451,10 @@
         "046c259a-ed3a-4e0e-a671-cada36589e80",
         "b2eca8bc-7551-41fa-8b54-cb2d0b6b7b61"
       ],
-      "decision": null,
+      "decision": {
+        "action": "retire",
+        "keep": "046c259a-ed3a-4e0e-a671-cada36589e80"
+      },
       "notes": "Content-identical copies in different subjects. Keep both if the subject pools are intentionally independent; otherwise review one copy for retirement.",
       "questions": [
         {
@@ -2350,7 +2502,10 @@
         "22932440-f7ce-4032-8035-3092bce4aae3",
         "7e23e5cb-197c-43ae-a25f-92e8954d9faf"
       ],
-      "decision": null,
+      "decision": {
+        "action": "retire",
+        "keep": "22932440-f7ce-4032-8035-3092bce4aae3"
+      },
       "notes": "Content-identical copies in different subjects. Keep both if the subject pools are intentionally independent; otherwise review one copy for retirement.",
       "questions": [
         {
@@ -2398,7 +2553,10 @@
         "22cf957e-fbb6-4c16-95fc-5dac7d6c4c3b",
         "7ea29b83-4b80-4bfa-938a-ad157a752286"
       ],
-      "decision": null,
+      "decision": {
+        "action": "retire",
+        "keep": "22cf957e-fbb6-4c16-95fc-5dac7d6c4c3b"
+      },
       "notes": "The same answer set is used in different subjects. Review whether this is intentional.",
       "questions": [
         {
@@ -2446,7 +2604,10 @@
         "2a130fa9-3681-4bcf-89e3-3369e6b1b6fd",
         "112a2bbd-7c5a-4986-a6be-a6e51a198cc4"
       ],
-      "decision": null,
+      "decision": {
+        "action": "retire",
+        "keep": "112a2bbd-7c5a-4986-a6be-a6e51a198cc4"
+      },
       "notes": "The same answer set is used in different subjects. Review whether this is intentional.",
       "questions": [
         {
@@ -2494,7 +2655,10 @@
         "399ddfc0-5da6-4168-bb6a-b0cd77e36ac5",
         "1731e43a-3ecd-49d3-96c1-16e0f01b5395"
       ],
-      "decision": null,
+      "decision": {
+        "action": "retire",
+        "keep": "399ddfc0-5da6-4168-bb6a-b0cd77e36ac5"
+      },
       "notes": "The same answer set is used in different subjects. Review whether this is intentional.",
       "questions": [
         {
@@ -2542,7 +2706,10 @@
         "52814e52-f39c-4dbc-af81-d0434263d803",
         "aa9c6084-4993-406f-b88c-67b9737901a7"
       ],
-      "decision": null,
+      "decision": {
+        "action": "retire",
+        "keep": "aa9c6084-4993-406f-b88c-67b9737901a7"
+      },
       "notes": "Content-identical copies in different subjects. Keep both if the subject pools are intentionally independent; otherwise review one copy for retirement.",
       "questions": [
         {
@@ -2590,7 +2757,10 @@
         "5e83ee8e-956f-4826-a1b5-d80f64aa886f",
         "38976086-8695-4491-a570-8157864e6c65"
       ],
-      "decision": null,
+      "decision": {
+        "action": "retire",
+        "keep": "38976086-8695-4491-a570-8157864e6c65"
+      },
       "notes": "Content-identical copies in different subjects. Keep both if the subject pools are intentionally independent; otherwise review one copy for retirement.",
       "questions": [
         {
@@ -2638,7 +2808,10 @@
         "63d1fd49-1002-49a1-83b1-046dbae6470b",
         "962d36a1-f0a5-4062-811c-088d72f60919"
       ],
-      "decision": null,
+      "decision": {
+        "action": "retire",
+        "keep": "63d1fd49-1002-49a1-83b1-046dbae6470b"
+      },
       "notes": "Content-identical copies in different subjects. Keep both if the subject pools are intentionally independent; otherwise review one copy for retirement.",
       "questions": [
         {
@@ -2686,7 +2859,10 @@
         "6d7aece3-e183-48b2-a82a-bfb7a8af14ea",
         "84f9cd01-7ba9-410c-b91c-5255bbd9511a"
       ],
-      "decision": null,
+      "decision": {
+        "action": "retire",
+        "keep": "84f9cd01-7ba9-410c-b91c-5255bbd9511a"
+      },
       "notes": "Content-identical copies in different subjects. Keep both if the subject pools are intentionally independent; otherwise review one copy for retirement.",
       "questions": [
         {
@@ -2734,7 +2910,10 @@
         "789c0420-a464-4440-9e62-5eb7c11e8b1a",
         "00af28af-facf-4761-bd61-2f01f426e9f6"
       ],
-      "decision": null,
+      "decision": {
+        "action": "retire",
+        "keep": "00af28af-facf-4761-bd61-2f01f426e9f6"
+      },
       "notes": "Same normalized question text with different answer sets. Review wording and correctness before retiring.",
       "questions": [
         {
@@ -2782,7 +2961,10 @@
         "89451852-5e92-4d40-9e0b-cae147c887b2",
         "b38ee3fc-aa47-43a5-aa34-158854581d78"
       ],
-      "decision": null,
+      "decision": {
+        "action": "retire",
+        "keep": "b38ee3fc-aa47-43a5-aa34-158854581d78"
+      },
       "notes": "Same normalized question text with different answer sets. Review wording and correctness before retiring.",
       "questions": [
         {
@@ -2830,7 +3012,10 @@
         "90f22a1b-3549-42f3-8bce-4aa70d56a4b0",
         "5ce010c8-e501-4deb-9cac-bfce8e54599f"
       ],
-      "decision": null,
+      "decision": {
+        "action": "retire",
+        "keep": "5ce010c8-e501-4deb-9cac-bfce8e54599f"
+      },
       "notes": "Same normalized question text with different answer sets. Review wording and correctness before retiring.",
       "questions": [
         {
@@ -2878,7 +3063,10 @@
         "bb53bbcc-cf97-4167-be51-ddd122dfa8ed",
         "960c83ba-3b12-4e13-933c-4ddb09414a87"
       ],
-      "decision": null,
+      "decision": {
+        "action": "retire",
+        "keep": "bb53bbcc-cf97-4167-be51-ddd122dfa8ed"
+      },
       "notes": "The same answer set is used in different subjects. Review whether this is intentional.",
       "questions": [
         {
@@ -2926,7 +3114,10 @@
         "cbb645c2-5b2e-44b3-a1c5-3c82bc850ffe",
         "2b0ab567-f32f-47f1-8780-8783be4668d1"
       ],
-      "decision": null,
+      "decision": {
+        "action": "retire",
+        "keep": "cbb645c2-5b2e-44b3-a1c5-3c82bc850ffe"
+      },
       "notes": "Content-identical copies in different subjects. Keep both if the subject pools are intentionally independent; otherwise review one copy for retirement.",
       "questions": [
         {
@@ -2974,7 +3165,10 @@
         "d305cb8c-9956-4b66-af0f-2cb5f4500961",
         "5b6d6d97-9d55-406d-87df-4f4c5f4074e5"
       ],
-      "decision": null,
+      "decision": {
+        "action": "retire",
+        "keep": "5b6d6d97-9d55-406d-87df-4f4c5f4074e5"
+      },
       "notes": "Content-identical copies in different subjects. Keep both if the subject pools are intentionally independent; otherwise review one copy for retirement.",
       "questions": [
         {
@@ -3022,7 +3216,10 @@
         "dc7362b1-1873-46f1-9e5b-3541caf6d69b",
         "15e9b0c4-633e-40f4-a7f9-dee2fb0c9f64"
       ],
-      "decision": null,
+      "decision": {
+        "action": "retire",
+        "keep": "dc7362b1-1873-46f1-9e5b-3541caf6d69b"
+      },
       "notes": "Content-identical copies in different subjects. Keep both if the subject pools are intentionally independent; otherwise review one copy for retirement.",
       "questions": [
         {
@@ -3070,7 +3267,10 @@
         "e3af2b79-f6a4-4c26-87d4-522b48e701e9",
         "9a9d6821-ee33-44ea-9c33-cf62610a6d86"
       ],
-      "decision": null,
+      "decision": {
+        "action": "retire",
+        "keep": "e3af2b79-f6a4-4c26-87d4-522b48e701e9"
+      },
       "notes": "Content-identical copies in different subjects. Keep both if the subject pools are intentionally independent; otherwise review one copy for retirement.",
       "questions": [
         {
@@ -3118,7 +3318,10 @@
         "e4773363-fa38-4785-9779-f57063a8f934",
         "b8f2b41b-5ae4-4bd2-a2cb-2f167978b811"
       ],
-      "decision": null,
+      "decision": {
+        "action": "retire",
+        "keep": "e4773363-fa38-4785-9779-f57063a8f934"
+      },
       "notes": "Content-identical copies in different subjects. Keep both if the subject pools are intentionally independent; otherwise review one copy for retirement.",
       "questions": [
         {
@@ -3166,7 +3369,10 @@
         "e6a203c6-d917-4a89-8095-66d34ed9ae87",
         "e0664649-f04b-4c36-953a-1c8531d61c76"
       ],
-      "decision": null,
+      "decision": {
+        "action": "retire",
+        "keep": "e6a203c6-d917-4a89-8095-66d34ed9ae87"
+      },
       "notes": "Content-identical copies in different subjects. Keep both if the subject pools are intentionally independent; otherwise review one copy for retirement.",
       "questions": [
         {
@@ -3214,7 +3420,10 @@
         "ea6f8f01-bc33-4ca5-a258-ba4be35bd359",
         "0c6ad03d-87e5-448e-8dce-e9721e3743cc"
       ],
-      "decision": null,
+      "decision": {
+        "action": "retire",
+        "keep": "0c6ad03d-87e5-448e-8dce-e9721e3743cc"
+      },
       "notes": "Same normalized question text with different answer sets. Review wording and correctness before retiring.",
       "questions": [
         {
@@ -3262,7 +3471,10 @@
         "eb2bcc82-903e-4be8-97e7-96aeea7a3b74",
         "d53f49a6-5d2e-4e67-a13a-53bfa058b3a8"
       ],
-      "decision": null,
+      "decision": {
+        "action": "retire",
+        "keep": "eb2bcc82-903e-4be8-97e7-96aeea7a3b74"
+      },
       "notes": "Content-identical copies in different subjects. Keep both if the subject pools are intentionally independent; otherwise review one copy for retirement.",
       "questions": [
         {
@@ -3310,7 +3522,10 @@
         "f2eb7ec1-1dd4-4448-bb60-cbbc575ffc22",
         "98106156-3421-458e-ac03-c26c17b8f152"
       ],
-      "decision": null,
+      "decision": {
+        "action": "retire",
+        "keep": "f2eb7ec1-1dd4-4448-bb60-cbbc575ffc22"
+      },
       "notes": "Content-identical copies in different subjects. Keep both if the subject pools are intentionally independent; otherwise review one copy for retirement.",
       "questions": [
         {
@@ -3357,7 +3572,10 @@
         "42e60719-1d29-4fec-a3a0-3e29ea6f463d",
         "4562cea4-b1ff-4b0e-a9bd-6007383e9db8"
       ],
-      "decision": null,
+      "decision": {
+        "action": "no_action",
+        "keep": null
+      },
       "notes": "The same answer set is used with different question wording. Review whether these are true duplicates.",
       "questions": [
         {
@@ -3404,7 +3622,10 @@
         "6918d9b2-8d82-4472-9845-b7dc8bc21319",
         "e4a4931f-2a07-413e-8a64-18c424fcb30a"
       ],
-      "decision": null,
+      "decision": {
+        "action": "no_action",
+        "keep": null
+      },
       "notes": "The same answer set is used with different question wording. Review whether these are true duplicates.",
       "questions": [
         {
@@ -3453,7 +3674,10 @@
         "0007e4f5-9531-424d-9cf5-d6891a6ea669",
         "ad77180f-b0f2-4a12-9d3c-0606d79fef8d"
       ],
-      "decision": null,
+      "decision": {
+        "action": "retire",
+        "keep": "0007e4f5-9531-424d-9cf5-d6891a6ea669"
+      },
       "notes": "Same normalized question text with different answer sets. Review wording and correctness before retiring.",
       "questions": [
         {
@@ -3500,7 +3724,10 @@
         "09104b1c-9303-4a60-a4b7-a73a35291bd5",
         "ca8a5212-71d3-4d01-b9b3-78706a15147e"
       ],
-      "decision": null,
+      "decision": {
+        "action": "retire",
+        "keep": "ca8a5212-71d3-4d01-b9b3-78706a15147e"
+      },
       "notes": "Same normalized question text with different answer sets. Review wording and correctness before retiring.",
       "questions": [
         {
@@ -3547,7 +3774,10 @@
         "0a1714e6-dbd7-4828-a1f8-ca56bca37bc5",
         "b10d21ec-e212-4b55-b937-730ff048d442"
       ],
-      "decision": null,
+      "decision": {
+        "action": "no_action",
+        "keep": null
+      },
       "notes": "The same answer set is used with different question wording. Review whether these are true duplicates.",
       "questions": [
         {
@@ -3594,7 +3824,10 @@
         "0bc12f94-f1be-4d21-b771-4e91b083c3d9",
         "b52cbfba-e773-464a-b9bb-4adcbd6df9eb"
       ],
-      "decision": null,
+      "decision": {
+        "action": "no_action",
+        "keep": null
+      },
       "notes": "Same normalized question text with different answer sets. Review wording and correctness before retiring.",
       "questions": [
         {
@@ -3641,7 +3874,10 @@
         "0c8041be-bb50-4d9f-a005-244d9bbecc5b",
         "52c45c75-3f67-4919-95ab-965e120d52b1"
       ],
-      "decision": null,
+      "decision": {
+        "action": "no_action",
+        "keep": null
+      },
       "notes": "The same answer set is used with different question wording. Review whether these are true duplicates.",
       "questions": [
         {
@@ -3688,7 +3924,10 @@
         "0cacb845-9244-4c9f-bd9a-6f0aa63aa158",
         "0d6e5a1c-2f6e-4470-abd9-d38fd0a754b6"
       ],
-      "decision": null,
+      "decision": {
+        "action": "retire",
+        "keep": "0cacb845-9244-4c9f-bd9a-6f0aa63aa158"
+      },
       "notes": "The same answer set is used with different question wording. Review whether these are true duplicates.",
       "questions": [
         {
@@ -3735,7 +3974,10 @@
         "0cacb845-9244-4c9f-bd9a-6f0aa63aa158",
         "0d6e5a1c-2f6e-4470-abd9-d38fd0a754b6"
       ],
-      "decision": null,
+      "decision": {
+        "action": "retire",
+        "keep": "0cacb845-9244-4c9f-bd9a-6f0aa63aa158"
+      },
       "notes": "Full duplicate after ignoring punctuation.",
       "questions": [
         {
@@ -3784,7 +4026,10 @@
         "d4f7c4cd-c27b-40f8-a85e-54422775a183",
         "d98fba4e-5968-4b95-9017-cbdecd837335"
       ],
-      "decision": null,
+      "decision": {
+        "action": "no_action",
+        "keep": null
+      },
       "notes": "The same answer set is used with different question wording. Review whether these are true duplicates.",
       "questions": [
         {
@@ -3862,7 +4107,10 @@
         "8bf416f8-33da-4dc4-b3cb-2ce054e83043",
         "daf9e67c-084a-42a3-8753-fd437158b158"
       ],
-      "decision": null,
+      "decision": {
+        "action": "no_action",
+        "keep": null
+      },
       "notes": "Near-duplicate wording or content conflict. Review before changing either question.",
       "questions": [
         {
@@ -3924,7 +4172,10 @@
         "1de2a388-df0a-4227-a0ec-47823609a6b3",
         "daf9e67c-084a-42a3-8753-fd437158b158"
       ],
-      "decision": null,
+      "decision": {
+        "action": "no_action",
+        "keep": null
+      },
       "notes": "Same normalized question text with different answer sets. Review wording and correctness before retiring.",
       "questions": [
         {
@@ -3971,7 +4222,10 @@
         "231c912a-73a9-40be-a73a-ba3b238cae9f",
         "41f44920-cc86-4696-b67a-651cfa69af17"
       ],
-      "decision": null,
+      "decision": {
+        "action": "retire",
+        "keep": "231c912a-73a9-40be-a73a-ba3b238cae9f"
+      },
       "notes": "The same answer set is used with different question wording. Review whether these are true duplicates.",
       "questions": [
         {
@@ -4018,7 +4272,10 @@
         "261a2122-5208-4afc-8851-75316c68bb6b",
         "baec6865-325f-49fe-ba3c-47a596f82f04"
       ],
-      "decision": null,
+      "decision": {
+        "action": "no_action",
+        "keep": null
+      },
       "notes": "The same answer set is used with different question wording. Review whether these are true duplicates.",
       "questions": [
         {
@@ -4066,7 +4323,10 @@
         "52e9ff40-2c77-4498-8a20-487b60c47269",
         "c8ee94b6-7768-45ad-965e-4f5aa5510dfb"
       ],
-      "decision": null,
+      "decision": {
+        "action": "no_action",
+        "keep": null
+      },
       "notes": "The same answer set is used with different question wording. Review whether these are true duplicates.",
       "questions": [
         {
@@ -4128,7 +4388,10 @@
         "2a84029b-1bc8-422c-81b2-26135a44c445",
         "a5a257dd-7979-44f1-9deb-e48dd85a00a8"
       ],
-      "decision": null,
+      "decision": {
+        "action": "no_action",
+        "keep": null
+      },
       "notes": "Same normalized question text with different answer sets. Review wording and correctness before retiring.",
       "questions": [
         {
@@ -4175,7 +4438,10 @@
         "2f3f0561-20e0-4802-9966-be58f73bec94",
         "5d9f6043-b7f2-4d5d-955c-273f2dcd4d9d"
       ],
-      "decision": null,
+      "decision": {
+        "action": "no_action",
+        "keep": null
+      },
       "notes": "Same normalized question text with different answer sets. Review wording and correctness before retiring.",
       "questions": [
         {
@@ -4222,7 +4488,10 @@
         "334597d7-3593-474a-9ddc-97729ecb6e14",
         "9daaf6d1-aa1e-4617-9d5b-5e6ef438144d"
       ],
-      "decision": null,
+      "decision": {
+        "action": "no_action",
+        "keep": null
+      },
       "notes": "The same answer set is used with different question wording. Review whether these are true duplicates.",
       "questions": [
         {
@@ -4269,7 +4538,10 @@
         "39fb9294-94fa-40a0-9a68-1ef556fde938",
         "c50a6b33-b836-4ad8-bb41-91eb97c793d8"
       ],
-      "decision": null,
+      "decision": {
+        "action": "no_action",
+        "keep": null
+      },
       "notes": "The same answer set is used with different question wording. Review whether these are true duplicates.",
       "questions": [
         {
@@ -4316,7 +4588,10 @@
         "3c693d1f-1c74-4c2f-9a7f-faf520a8c5c3",
         "cdcc5773-93f7-49e5-a858-8b694bababb8"
       ],
-      "decision": null,
+      "decision": {
+        "action": "no_action",
+        "keep": null
+      },
       "notes": "Same normalized question text with different answer sets. Review wording and correctness before retiring.",
       "questions": [
         {
@@ -4363,7 +4638,10 @@
         "4190cdc2-13fb-4197-a26e-83c4fb0fc117",
         "8e26f0d6-b6a4-4425-a05d-c46f6a29429b"
       ],
-      "decision": null,
+      "decision": {
+        "action": "no_action",
+        "keep": null
+      },
       "notes": "Near-duplicate wording or content conflict. Review before changing either question.",
       "questions": [
         {
@@ -4410,7 +4688,10 @@
         "42e9184c-d8b5-4f11-8d5b-309cab98eedf",
         "918c3aec-fd4c-4cce-b9d3-f6a6a82a72eb"
       ],
-      "decision": null,
+      "decision": {
+        "action": "no_action",
+        "keep": null
+      },
       "notes": "Same normalized question text with different answer sets. Review wording and correctness before retiring.",
       "questions": [
         {
@@ -4457,7 +4738,10 @@
         "53797d2e-1fca-4631-bd71-9d20c9b195d7",
         "a67f53d0-d9c3-4dc3-a9f6-f6fec6fcb2ab"
       ],
-      "decision": null,
+      "decision": {
+        "action": "no_action",
+        "keep": null
+      },
       "notes": "Same normalized question text with different answer sets. Review wording and correctness before retiring.",
       "questions": [
         {
@@ -4504,7 +4788,10 @@
         "5a46af7e-2b22-49b5-96b2-9907a34539fb",
         "65cfa3da-7e5d-472e-b602-71a4c62a5da7"
       ],
-      "decision": null,
+      "decision": {
+        "action": "no_action",
+        "keep": null
+      },
       "notes": "Same normalized question text with different answer sets. Review wording and correctness before retiring.",
       "questions": [
         {
@@ -4551,7 +4838,10 @@
         "5ad5e7e2-61c8-4a04-9d69-26b4d349a7c9",
         "d7260229-1485-4a3b-9cc6-c6f61f63710c"
       ],
-      "decision": null,
+      "decision": {
+        "action": "no_action",
+        "keep": null
+      },
       "notes": "The same answer set is used with different question wording. Review whether these are true duplicates.",
       "questions": [
         {
@@ -4600,7 +4890,10 @@
         "7a3d4ddf-f4ea-41ad-a031-8e4a3e6a85de",
         "d360bf81-7b48-48d2-8fdf-3d8ca46f338e"
       ],
-      "decision": null,
+      "decision": {
+        "action": "retire",
+        "keep": "7a3d4ddf-f4ea-41ad-a031-8e4a3e6a85de"
+      },
       "notes": "Same normalized question text with different answer sets. Review wording and correctness before retiring.",
       "questions": [
         {
@@ -4647,7 +4940,10 @@
         "8f446ac0-592a-4fa9-818b-4489d0715d39",
         "9ac46671-52a9-42a0-a9f1-20a238ec7445"
       ],
-      "decision": null,
+      "decision": {
+        "action": "retire",
+        "keep": "8f446ac0-592a-4fa9-818b-4489d0715d39"
+      },
       "notes": "Same normalized question text with different answer sets. Review wording and correctness before retiring.",
       "questions": [
         {
@@ -4694,7 +4990,10 @@
         "903f303c-4abe-4b3f-a6ec-0bc494f74cda",
         "b25b897c-2523-478a-9967-133e731d1987"
       ],
-      "decision": null,
+      "decision": {
+        "action": "no_action",
+        "keep": null
+      },
       "notes": "The same answer set is used with different question wording. Review whether these are true duplicates.",
       "questions": [
         {
@@ -4741,7 +5040,10 @@
         "91b16b64-de66-4e71-b0e9-19f22706e122",
         "d9372915-da35-43ff-ab1b-c7ae2ecf74fd"
       ],
-      "decision": null,
+      "decision": {
+        "action": "retire",
+        "keep": "91b16b64-de66-4e71-b0e9-19f22706e122"
+      },
       "notes": "The same answer set is used with different question wording. Review whether these are true duplicates.",
       "questions": [
         {
@@ -4788,7 +5090,10 @@
         "a3d5902a-c547-4cf0-a5c0-c4da827ee7b4",
         "d5c5cf45-32b0-4109-93fb-4a687968146d"
       ],
-      "decision": null,
+      "decision": {
+        "action": "retire",
+        "keep": "a3d5902a-c547-4cf0-a5c0-c4da827ee7b4"
+      },
       "notes": "Near-duplicate wording or content conflict. Review before changing either question.",
       "questions": [
         {
@@ -4835,7 +5140,10 @@
         "cad40ecc-19d6-4724-8f63-0af486db0822",
         "d5c96f93-813e-41ac-b8b9-10a2ce83cd7b"
       ],
-      "decision": null,
+      "decision": {
+        "action": "retire",
+        "keep": "cad40ecc-19d6-4724-8f63-0af486db0822"
+      },
       "notes": "Same normalized question text with different answer sets. Review wording and correctness before retiring.",
       "questions": [
         {
@@ -4883,7 +5191,10 @@
         "c94d9249-f194-4739-a648-7c9c125f9c71",
         "e574c757-b187-4e19-a8a1-89b20a1b4265"
       ],
-      "decision": null,
+      "decision": {
+        "action": "no_action",
+        "keep": null
+      },
       "notes": "The same answer set is used with different question wording. Review whether these are true duplicates.",
       "questions": [
         {
@@ -4945,7 +5256,10 @@
         "304fd0cc-e7e2-4326-a859-3381e45eef94",
         "3cc9ecc4-e131-4ab0-96fe-7b8a3594e125"
       ],
-      "decision": null,
+      "decision": {
+        "action": "retire",
+        "keep": "3cc9ecc4-e131-4ab0-96fe-7b8a3594e125"
+      },
       "notes": "Same normalized question text with different answer sets. Review wording and correctness before retiring.",
       "questions": [
         {
@@ -4992,7 +5306,10 @@
         "350faa83-dcd7-4d3b-8abe-5ec8aae88ffd",
         "6bb52891-4e95-43e6-8cc2-4b4d9ce182a4"
       ],
-      "decision": null,
+      "decision": {
+        "action": "retire",
+        "keep": "350faa83-dcd7-4d3b-8abe-5ec8aae88ffd"
+      },
       "notes": "The same answer set is used with different question wording. Review whether these are true duplicates.",
       "questions": [
         {
@@ -5039,7 +5356,10 @@
         "402de571-6a3d-4d60-aae2-966f72bf7c14",
         "c2d5e4f0-0a2f-4c20-9868-b100c89c4d27"
       ],
-      "decision": null,
+      "decision": {
+        "action": "retire",
+        "keep": "402de571-6a3d-4d60-aae2-966f72bf7c14"
+      },
       "notes": "The same answer set is used with different question wording. Review whether these are true duplicates.",
       "questions": [
         {
@@ -5086,7 +5406,10 @@
         "6b9d1844-7336-44e8-aa1f-97305e1da14f",
         "8a277340-dc88-4326-843c-67a6d082a71b"
       ],
-      "decision": null,
+      "decision": {
+        "action": "retire",
+        "keep": "6b9d1844-7336-44e8-aa1f-97305e1da14f"
+      },
       "notes": "The same answer set is used with different question wording. Review whether these are true duplicates.",
       "questions": [
         {
@@ -5133,7 +5456,10 @@
         "700aae7b-263f-4fbc-a176-ca625bc476e9",
         "bd0ce475-c3cc-4d14-9c84-a27b54a06bff"
       ],
-      "decision": null,
+      "decision": {
+        "action": "retire",
+        "keep": "700aae7b-263f-4fbc-a176-ca625bc476e9"
+      },
       "notes": "Same normalized question text with different answer sets. Review wording and correctness before retiring.",
       "questions": [
         {
@@ -5180,7 +5506,10 @@
         "77d9d7f5-c452-4823-b951-28d78857a801",
         "b4d5a0b9-6055-4338-bca2-72db9f3d10f0"
       ],
-      "decision": null,
+      "decision": {
+        "action": "no_action",
+        "keep": null
+      },
       "notes": "The same answer set is used with different question wording. Review whether these are true duplicates.",
       "questions": [
         {
@@ -5227,7 +5556,10 @@
         "7d779206-b00c-4946-a7a3-70242ceb4e5f",
         "bca3665a-0791-4116-8f70-a481b2ea6231"
       ],
-      "decision": null,
+      "decision": {
+        "action": "retire",
+        "keep": "7d779206-b00c-4946-a7a3-70242ceb4e5f"
+      },
       "notes": "The same answer set is used with different question wording. Review whether these are true duplicates.",
       "questions": [
         {
@@ -5274,7 +5606,10 @@
         "819635d2-cf26-4066-a6cd-eb1a21f3b7ce",
         "dac46aff-ad3f-4d1b-ae45-a35fed762d02"
       ],
-      "decision": null,
+      "decision": {
+        "action": "no_action",
+        "keep": null
+      },
       "notes": "The same answer set is used with different question wording. Review whether these are true duplicates.",
       "questions": [
         {
@@ -5321,7 +5656,10 @@
         "cf68e812-5d11-4bbb-acbc-659deb1f9905",
         "f8bc5127-aa1c-4cd0-944a-a2bd2a6856b9"
       ],
-      "decision": null,
+      "decision": {
+        "action": "no_action",
+        "keep": null
+      },
       "notes": "The same answer set is used with different question wording. Review whether these are true duplicates.",
       "questions": [
         {
@@ -5368,7 +5706,10 @@
         "0c65459c-f5c3-4e48-8bf4-482dd41e2e07",
         "b04e5910-f743-493a-9a3e-afdcf4785839"
       ],
-      "decision": null,
+      "decision": {
+        "action": "retire",
+        "keep": "0c65459c-f5c3-4e48-8bf4-482dd41e2e07"
+      },
       "notes": "The same answer set is used with different question wording. Review whether these are true duplicates.",
       "questions": [
         {
@@ -5415,7 +5756,10 @@
         "1852954e-f80c-4f2c-bcdf-2fa800b725be",
         "b73049eb-9ebe-46ca-b2ba-6416b5e11fea"
       ],
-      "decision": null,
+      "decision": {
+        "action": "retire",
+        "keep": "1852954e-f80c-4f2c-bcdf-2fa800b725be"
+      },
       "notes": "Near-duplicate wording or content conflict. Review before changing either question.",
       "questions": [
         {
@@ -5462,7 +5806,10 @@
         "19c96540-72ac-4ed7-8b61-514c8e0d759a",
         "39f3c109-b522-403b-91b4-39f95ea6c682"
       ],
-      "decision": null,
+      "decision": {
+        "action": "retire",
+        "keep": "39f3c109-b522-403b-91b4-39f95ea6c682"
+      },
       "notes": "Near-duplicate wording or content conflict. Review before changing either question.",
       "questions": [
         {
@@ -5509,7 +5856,10 @@
         "220879ea-10ed-46ee-8d73-1c615c7e2ca1",
         "912dcbec-3197-4c54-aa87-571a82b5f9f4"
       ],
-      "decision": null,
+      "decision": {
+        "action": "retire",
+        "keep": "220879ea-10ed-46ee-8d73-1c615c7e2ca1"
+      },
       "notes": "The same answer set is used with different question wording. Review whether these are true duplicates.",
       "questions": [
         {
@@ -5557,7 +5907,10 @@
         "8d962ec5-0a7b-44d8-a4b5-948f94bddb7e",
         "a7cefc29-c3fa-437c-9f3f-a9f0ba3f897b"
       ],
-      "decision": null,
+      "decision": {
+        "action": "no_action",
+        "keep": null
+      },
       "notes": "The same answer set is used with different question wording. Review whether these are true duplicates.",
       "questions": [
         {
@@ -5620,7 +5973,10 @@
         "8d962ec5-0a7b-44d8-a4b5-948f94bddb7e",
         "a7cefc29-c3fa-437c-9f3f-a9f0ba3f897b"
       ],
-      "decision": null,
+      "decision": {
+        "action": "no_action",
+        "keep": null
+      },
       "notes": "Near-duplicate wording or content conflict. Review before changing either question.",
       "questions": [
         {
@@ -5682,7 +6038,10 @@
         "130b9daa-87a4-4340-a8f6-bd3c9fcebd1e",
         "a0725976-48a9-498b-9485-f6042cb9dd85"
       ],
-      "decision": null,
+      "decision": {
+        "action": "retire",
+        "keep": "a0725976-48a9-498b-9485-f6042cb9dd85"
+      },
       "notes": "Same normalized question text with different answer sets. Review wording and correctness before retiring.",
       "questions": [
         {
@@ -5727,10 +6086,14 @@
       ],
       "question_ids": [
         "2f4867fe-0833-400a-acab-2003ea0c5ddd",
-        "b60f2dba-f9a5-4432-a5c1-f82e8cb23fcb"
+        "b60f2dba-f9a5-4432-a5c1-f82e8cb23fcb",
+        "48758431-53d4-42ec-8731-d0757cc5c25b"
       ],
-      "decision": null,
-      "notes": "The same answer set is used with different question wording. Review whether these are true duplicates.",
+      "decision": {
+        "action": "retire",
+        "keep": "48758431-53d4-42ec-8731-d0757cc5c25b"
+      },
+      "notes": "The same answer set is used with different question wording. Review whether these are true duplicates. User: both singles are duplicates of 48758431-53d4-42ec-8731-d0757cc5c25b (asks over/under pressure on both surfaces at once); added as third question.",
       "questions": [
         {
           "id": "2f4867fe-0833-400a-acab-2003ea0c5ddd",
@@ -5761,11 +6124,26 @@
           },
           "figures": [],
           "figure_required": false
+        },
+        {
+          "id": "48758431-53d4-42ec-8731-d0757cc5c25b",
+          "subject": 8,
+          "active": true,
+          "duplicate_of": null,
+          "question": "Wo findet man Über- und wo Unterdruck an einer Tragfläche in einer normalen Fluglage?",
+          "answers": {
+            "correct": "Oberseite: Unterdruck & Unterseite: Überdruck",
+            "incorrect_1": "Oberseite: Überdruck & Unterseite: Unterdruck",
+            "incorrect_2": "Oberseite: Überdruck & Unterseite: Überdruck",
+            "incorrect_3": "Oberseite: Unterdruck & Unterseite: Unterdruck"
+          },
+          "figures": [],
+          "figure_required": false
         }
       ]
     },
     {
-      "group_id": "G114",
+      "group_id": "G114a",
       "group_key": "ea741eba58e78eb1",
       "category": "same_answer_set_same_subject",
       "status": "review",
@@ -5774,16 +6152,19 @@
       ],
       "question_ids": [
         "3504a50b-3561-4be3-80b1-4041e3d5c7b0",
-        "de923195-f8d0-4d6c-b764-20885795b950"
+        "fff9171d-b71b-43d6-87c5-dae9154c58ea"
       ],
-      "decision": null,
-      "notes": "The same answer set is used with different question wording. Review whether these are true duplicates.",
+      "decision": {
+        "action": "retire",
+        "keep": "fff9171d-b71b-43d6-87c5-dae9154c58ea"
+      },
+      "notes": "The same answer set is used with different question wording. Review whether these are true duplicates. User: 3504a50b is a duplicate of fff9171d (kept in G119). Split into G114a/G114b so each retired question carries the correct duplicate_of link.",
       "questions": [
         {
           "id": "3504a50b-3561-4be3-80b1-4041e3d5c7b0",
           "subject": 8,
           "active": true,
-          "duplicate_of": null,
+          "duplicate_of": "fff9171d-b71b-43d6-87c5-dae9154c58ea",
           "question": "Mit welchem Ruder wird eine Drehung des Flugzeuges um seine Hochachse bewirkt?",
           "answers": {
             "correct": "Seitenruder",
@@ -5795,16 +6176,66 @@
           "figure_required": false
         },
         {
-          "id": "de923195-f8d0-4d6c-b764-20885795b950",
+          "id": "fff9171d-b71b-43d6-87c5-dae9154c58ea",
           "subject": 8,
           "active": true,
           "duplicate_of": null,
+          "question": "Mit welchem Ruder dreht sich ein Flugzeug um seine Hochachse?",
+          "answers": {
+            "correct": "Seitenruder",
+            "incorrect_1": "Querruder",
+            "incorrect_2": "Höhenruder",
+            "incorrect_3": "Bremsklappen"
+          },
+          "figures": [],
+          "figure_required": false
+        }
+      ]
+    },
+    {
+      "group_id": "G114b",
+      "group_key": "5ae94eb59e952879",
+      "category": "same_answer_set_same_subject",
+      "status": "review",
+      "subjects": [
+        8
+      ],
+      "question_ids": [
+        "de923195-f8d0-4d6c-b764-20885795b950",
+        "9e0a6c70-968e-452e-8c7e-d1ef7b2c894d"
+      ],
+      "decision": {
+        "action": "retire",
+        "keep": "9e0a6c70-968e-452e-8c7e-d1ef7b2c894d"
+      },
+      "notes": "User: de923195 is a duplicate of 9e0a6c70 (kept in G119); split from G114 so the duplicate_of link is correct. The same answer set is used with different question wording. Review whether these are true duplicates.",
+      "questions": [
+        {
+          "id": "de923195-f8d0-4d6c-b764-20885795b950",
+          "subject": 8,
+          "active": true,
+          "duplicate_of": "9e0a6c70-968e-452e-8c7e-d1ef7b2c894d",
           "question": "Mit welchem Ruder wird eine Drehung des Flugzeuges um seine Querachse bewirkt?",
           "answers": {
             "correct": "Höhenruder",
             "incorrect_1": "Seitenruder",
             "incorrect_2": "Querruder",
             "incorrect_3": "Bremsklappe"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "9e0a6c70-968e-452e-8c7e-d1ef7b2c894d",
+          "subject": 8,
+          "active": true,
+          "duplicate_of": null,
+          "question": "Mit welchem Ruder dreht sich ein Flugzeug um seine Querachse?",
+          "answers": {
+            "correct": "Höhenruder",
+            "incorrect_1": "Querruder",
+            "incorrect_2": "Seitenruder",
+            "incorrect_3": "Bremsklappen"
           },
           "figures": [],
           "figure_required": false
@@ -5823,7 +6254,10 @@
         "36c0b399-7dd0-4ad7-bc58-91146dd88835",
         "6255e493-2234-4caf-8697-50ab027658b6"
       ],
-      "decision": null,
+      "decision": {
+        "action": "no_action",
+        "keep": null
+      },
       "notes": "Same normalized question text with different answer sets. Review wording and correctness before retiring.",
       "questions": [
         {
@@ -5872,7 +6306,10 @@
         "b1482bce-1132-473e-bea6-4928c03acba0",
         "bd0f525d-94c9-4931-9ac1-722731a7b77b"
       ],
-      "decision": null,
+      "decision": {
+        "action": "no_action",
+        "keep": null
+      },
       "notes": "Same normalized question text with different answer sets. Review wording and correctness before retiring.",
       "questions": [
         {
@@ -5947,10 +6384,14 @@
       ],
       "question_ids": [
         "6946acc1-78a6-4dea-be64-6535b850ed55",
-        "b457cc8f-6a03-4737-ba68-d6ceb3da8801"
+        "b457cc8f-6a03-4737-ba68-d6ceb3da8801",
+        "48758431-53d4-42ec-8731-d0757cc5c25b"
       ],
-      "decision": null,
-      "notes": "The same answer set is used with different question wording. Review whether these are true duplicates.",
+      "decision": {
+        "action": "retire",
+        "keep": "48758431-53d4-42ec-8731-d0757cc5c25b"
+      },
+      "notes": "The same answer set is used with different question wording. Review whether these are true duplicates. User: same resolution as G113 — both singles are duplicates of 48758431-53d4-42ec-8731-d0757cc5c25b; added as third question.",
       "questions": [
         {
           "id": "6946acc1-78a6-4dea-be64-6535b850ed55",
@@ -5981,6 +6422,21 @@
           },
           "figures": [],
           "figure_required": false
+        },
+        {
+          "id": "48758431-53d4-42ec-8731-d0757cc5c25b",
+          "subject": 8,
+          "active": true,
+          "duplicate_of": null,
+          "question": "Wo findet man Über- und wo Unterdruck an einer Tragfläche in einer normalen Fluglage?",
+          "answers": {
+            "correct": "Oberseite: Unterdruck & Unterseite: Überdruck",
+            "incorrect_1": "Oberseite: Überdruck & Unterseite: Unterdruck",
+            "incorrect_2": "Oberseite: Überdruck & Unterseite: Überdruck",
+            "incorrect_3": "Oberseite: Unterdruck & Unterseite: Unterdruck"
+          },
+          "figures": [],
+          "figure_required": false
         }
       ]
     },
@@ -5996,7 +6452,10 @@
         "7ea29b83-4b80-4bfa-938a-ad157a752286",
         "960c83ba-3b12-4e13-933c-4ddb09414a87"
       ],
-      "decision": null,
+      "decision": {
+        "action": "retire",
+        "keep": []
+      },
       "notes": "Near-duplicate wording or content conflict. Review before changing either question.",
       "questions": [
         {
@@ -6044,7 +6503,10 @@
         "e47e3669-ff7d-44b8-a74f-87ff90d1f5ce",
         "fff9171d-b71b-43d6-87c5-dae9154c58ea"
       ],
-      "decision": null,
+      "decision": {
+        "action": "no_action",
+        "keep": null
+      },
       "notes": "The same answer set is used with different question wording. Review whether these are true duplicates.",
       "questions": [
         {
@@ -6106,7 +6568,10 @@
         "0556795a-b8e1-4372-9734-3915465beb08",
         "11d0e6b3-f5f7-4e41-99f1-1f6cf32cd4fa"
       ],
-      "decision": null,
+      "decision": {
+        "action": "no_action",
+        "keep": null
+      },
       "notes": "The same answer set is used with different question wording. Review whether these are true duplicates.",
       "questions": [
         {
@@ -6153,7 +6618,10 @@
         "0d65e808-2fcf-4150-8e95-1fb2b797020f",
         "77e92fa7-f1ef-4722-8add-df29f6a0de76"
       ],
-      "decision": null,
+      "decision": {
+        "action": "no_action",
+        "keep": null
+      },
       "notes": "Same normalized question text with different answer sets. Review wording and correctness before retiring.",
       "questions": [
         {
@@ -6200,7 +6668,10 @@
         "14818159-1328-40da-ab72-8ced8f88932f",
         "7baba991-9d42-4ad9-ba8a-9ade57adef46"
       ],
-      "decision": null,
+      "decision": {
+        "action": "no_action",
+        "keep": null
+      },
       "notes": "The same answer set is used with different question wording. Review whether these are true duplicates.",
       "questions": [
         {
@@ -6248,7 +6719,10 @@
         "902cb044-9f56-4b31-bf38-5529c1297999",
         "cd920777-20f7-459a-a634-028dc6f3c9ed"
       ],
-      "decision": null,
+      "decision": {
+        "action": "retire",
+        "keep": "1bdf7e18-65e2-4f22-9975-4c844e2e4743"
+      },
       "notes": "Near-duplicate wording or content conflict. Review before changing either question.",
       "questions": [
         {
@@ -6310,7 +6784,10 @@
         "1c4d45ae-322d-4d29-a0c8-d323e6fe3459",
         "33f8c34a-47c5-422f-8fc6-9a53a9444153"
       ],
-      "decision": null,
+      "decision": {
+        "action": "no_action",
+        "keep": null
+      },
       "notes": "The same answer set is used with different question wording. Review whether these are true duplicates.",
       "questions": [
         {
@@ -6357,7 +6834,10 @@
         "239f21fb-ed3e-4e68-97f5-8417d7d7e9ec",
         "d34e5c78-0e8c-41fe-a5e3-1b3ced5aee42"
       ],
-      "decision": null,
+      "decision": {
+        "action": "retire",
+        "keep": "239f21fb-ed3e-4e68-97f5-8417d7d7e9ec"
+      },
       "notes": "Same normalized question text with different answer sets. Review wording and correctness before retiring.",
       "questions": [
         {
@@ -6405,7 +6885,10 @@
         "b04d055d-e270-4079-b560-e4322a3f6dbc",
         "c2551b50-2491-45b6-80ef-7339a372af4e"
       ],
-      "decision": null,
+      "decision": {
+        "action": "no_action",
+        "keep": null
+      },
       "notes": "The same answer set is used with different question wording. Review whether these are true duplicates.",
       "questions": [
         {
@@ -6467,7 +6950,10 @@
         "309b34d5-e1a3-45f1-8f5b-645eac43e6dd",
         "66a9ea88-f656-4058-9f1b-93509dacf7e4"
       ],
-      "decision": null,
+      "decision": {
+        "action": "retire",
+        "keep": "309b34d5-e1a3-45f1-8f5b-645eac43e6dd"
+      },
       "notes": "The same answer set is used with different question wording. Review whether these are true duplicates.",
       "questions": [
         {
@@ -6514,7 +7000,10 @@
         "3bb754d2-bf68-4b02-9f25-5b94ba7a6327",
         "cea55830-d5aa-4278-ab55-caf72b04d0be"
       ],
-      "decision": null,
+      "decision": {
+        "action": "no_action",
+        "keep": null
+      },
       "notes": "Same normalized question text with different answer sets. Review wording and correctness before retiring.",
       "questions": [
         {
@@ -6561,7 +7050,10 @@
         "4630e1b9-7caa-4dc4-8dbb-d73c8139f4d7",
         "5d465170-250a-43a5-9874-3eaf61bc9871"
       ],
-      "decision": null,
+      "decision": {
+        "action": "retire",
+        "keep": "4630e1b9-7caa-4dc4-8dbb-d73c8139f4d7"
+      },
       "notes": "The same answer set is used with different question wording. Review whether these are true duplicates.",
       "questions": [
         {
@@ -6608,7 +7100,10 @@
         "63fcd9e6-146e-40d1-baa0-ed97f865b910",
         "71953246-3a87-4f12-ba3f-57dec2480fac"
       ],
-      "decision": null,
+      "decision": {
+        "action": "retire",
+        "keep": "63fcd9e6-146e-40d1-baa0-ed97f865b910"
+      },
       "notes": "The same answer set is used with different question wording. Review whether these are true duplicates.",
       "questions": [
         {
@@ -6655,7 +7150,10 @@
         "699591f7-8075-49c3-900c-dbc7237cea89",
         "d8e2dbd9-f524-4e4a-ac9e-7a1e0dd18485"
       ],
-      "decision": null,
+      "decision": {
+        "action": "retire",
+        "keep": "d8e2dbd9-f524-4e4a-ac9e-7a1e0dd18485"
+      },
       "notes": "The same answer set is used with different question wording. Review whether these are true duplicates.",
       "questions": [
         {
@@ -6702,7 +7200,10 @@
         "73714e33-7deb-477f-98d1-66c0ab477f9c",
         "8d5d57a1-2588-4802-bbff-fc8ca4688c00"
       ],
-      "decision": null,
+      "decision": {
+        "action": "no_action",
+        "keep": null
+      },
       "notes": "Same normalized question text with different answer sets. Review wording and correctness before retiring.",
       "questions": [
         {
@@ -6749,7 +7250,10 @@
         "73714e33-7deb-477f-98d1-66c0ab477f9c",
         "b7a805ee-50fc-4665-b64e-442c6d8c883f"
       ],
-      "decision": null,
+      "decision": {
+        "action": "no_action",
+        "keep": null
+      },
       "notes": "The same answer set is used with different question wording. Review whether these are true duplicates.",
       "questions": [
         {
@@ -6785,53 +7289,6 @@
       ]
     },
     {
-      "group_id": "G134",
-      "group_key": "621add82f0f27664",
-      "category": "same_answer_set_same_subject",
-      "status": "review",
-      "subjects": [
-        9
-      ],
-      "question_ids": [
-        "79f0ffd7-c9f5-45f1-98f5-30f07f0c6d4a",
-        "c1bd95d9-02f2-40b5-9d66-9ff4c597525b"
-      ],
-      "decision": null,
-      "notes": "The same answer set is used with different question wording. Review whether these are true duplicates.",
-      "questions": [
-        {
-          "id": "79f0ffd7-c9f5-45f1-98f5-30f07f0c6d4a",
-          "subject": 9,
-          "active": true,
-          "duplicate_of": null,
-          "question": "Welches ist der Transpondercode für Notfall?",
-          "answers": {
-            "correct": "7700",
-            "incorrect_1": "7777",
-            "incorrect_2": "7600",
-            "incorrect_3": "7500"
-          },
-          "figures": [],
-          "figure_required": false
-        },
-        {
-          "id": "c1bd95d9-02f2-40b5-9d66-9ff4c597525b",
-          "subject": 9,
-          "active": true,
-          "duplicate_of": null,
-          "question": "Welches ist der Transpondercode für Funkausfall?",
-          "answers": {
-            "correct": "7600",
-            "incorrect_1": "7777",
-            "incorrect_2": "7700",
-            "incorrect_3": "7500"
-          },
-          "figures": [],
-          "figure_required": false
-        }
-      ]
-    },
-    {
       "group_id": "G135",
       "group_key": "6d9ac0761c0925d0",
       "category": "same_question_different_answers",
@@ -6843,7 +7300,10 @@
         "8e5bb0e9-650b-45fd-9b5a-1571bbb9f688",
         "f42378b2-831a-4ad0-9be4-66fd78821efc"
       ],
-      "decision": null,
+      "decision": {
+        "action": "retire",
+        "keep": "8e5bb0e9-650b-45fd-9b5a-1571bbb9f688"
+      },
       "notes": "Same normalized question text with different answer sets. Review wording and correctness before retiring.",
       "questions": [
         {
@@ -6890,7 +7350,10 @@
         "90eb269c-53f9-4190-b1b6-e4186b79f515",
         "b8c41f9d-09ca-41a1-bcea-d8e0001cd281"
       ],
-      "decision": null,
+      "decision": {
+        "action": "retire",
+        "keep": "90eb269c-53f9-4190-b1b6-e4186b79f515"
+      },
       "notes": "The same answer set is used with different question wording. Review whether these are true duplicates.",
       "questions": [
         {
@@ -6937,7 +7400,10 @@
         "aec2c84f-a546-44ed-b9ee-86e633ccca99",
         "c13e3097-4a39-4961-8eb4-b3c1559c2304"
       ],
-      "decision": null,
+      "decision": {
+        "action": "no_action",
+        "keep": null
+      },
       "notes": "Same normalized question text with different answer sets. Review wording and correctness before retiring.",
       "questions": [
         {
@@ -6984,7 +7450,10 @@
         "b077533e-1b5f-4ab6-a684-ce3b5ab5421f",
         "e2960d02-932c-4958-a9c0-e44560f5c659"
       ],
-      "decision": null,
+      "decision": {
+        "action": "retire",
+        "keep": "e2960d02-932c-4958-a9c0-e44560f5c659"
+      },
       "notes": "The same answer set is used with different question wording. Review whether these are true duplicates.",
       "questions": [
         {
@@ -7031,7 +7500,10 @@
         "bc69c53d-3591-4e58-b28a-546d2232a7a9",
         "f4ba593c-b567-42d9-9b8f-da3d9eed90f9"
       ],
-      "decision": null,
+      "decision": {
+        "action": "no_action",
+        "keep": null
+      },
       "notes": "The same answer set is used with different question wording. Review whether these are true duplicates.",
       "questions": [
         {
