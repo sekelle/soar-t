@@ -12853,7 +12853,8 @@
       },
       "figures": [],
       "figure_required": false,
-      "active": true
+      "active": false,
+      "duplicate_of": "8f446ac0-592a-4fa9-818b-4489d0715d39"
     },
     {
       "id": "9b049954-c1ab-4a94-9ba8-8c730b6bf3e4",
@@ -25369,7 +25370,8 @@
       },
       "figures": [],
       "figure_required": false,
-      "active": true
+      "active": false,
+      "duplicate_of": "1bdf7e18-65e2-4f22-9975-4c844e2e4743"
     },
     {
       "id": "cdc162eb-17ab-444d-9dad-570ae059808f",
@@ -25887,7 +25889,8 @@
       },
       "figures": [],
       "figure_required": false,
-      "active": true
+      "active": false,
+      "duplicate_of": "1095c670-5cd3-4b02-984b-7be58d3b5ff7"
     },
     {
       "id": "e6c7b6c2-d9f4-4f70-9d9d-cdd9025e437b",
