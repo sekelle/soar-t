@@ -6444,7 +6444,7 @@
       "group_id": "G118",
       "group_key": "4213983fa2c2f9cf",
       "category": "near_duplicate",
-      "status": "review",
+      "status": "no_action",
       "subjects": [
         8
       ],
@@ -6453,8 +6453,8 @@
         "960c83ba-3b12-4e13-933c-4ddb09414a87"
       ],
       "decision": {
-        "action": "retire",
-        "keep": []
+        "action": "no_action",
+        "note": "Both questions are retired by G045 and G055; no separate action needed."
       },
       "notes": "Near-duplicate wording or content conflict. Review before changing either question.",
       "questions": [
