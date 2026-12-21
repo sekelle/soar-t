@@ -125,3 +125,11 @@ Segelfluggruppe Bad Ragaz.
 
 No warranty is given for correctness, completeness or exam relevance. For
 personal study use only.
+
+### Third-party media
+
+- `media/s05_54c390fc-d600-4024-8b97-ba82678a9f2f_01_7c1a9d6d.png`
+  (wind rose, question `54c390fc-d600-4024-8b97-ba82678a9f2f`):
+  [Wind rose matelica 2009-2010](https://commons.wikimedia.org/wiki/File:Wind_rose_matelica_2009-2010.png)
+  by [Qc72](https://commons.wikimedia.org/wiki/User:Qc72), Wikimedia Commons,
+  licensed under [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).

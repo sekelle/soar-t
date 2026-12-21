@@ -7162,7 +7162,9 @@
         "incorrect_2": "Die beste Gleitzahl und die Mindestgeschwindigkeit sind von der Flugmasse unabhängig",
         "incorrect_3": "Eine höhere Flugmasse ergibt eine geringere Sinkgeschwindigkeit unter 100 km/h"
       },
-      "figures": [],
+      "figures": [
+        "media/s03_7e6090e0-bd77-4f16-be96-f91bc4af6a54_01_e67bc292.png"
+      ],
       "figure_required": true,
       "active": true
     },
@@ -10487,7 +10489,9 @@
         "incorrect_2": "Punkt C",
         "incorrect_3": "Punkt A"
       },
-      "figures": [],
+      "figures": [
+        "media/s04_6918d9b2-8d82-4472-9845-b7dc8bc21319_01_c61ccbd0.png"
+      ],
       "figure_required": true,
       "active": true
     },
@@ -11442,7 +11446,7 @@
         "incorrect_3": "Windkarte"
       },
       "figures": [],
-      "figure_required": true,
+      "figure_required": false,
       "active": true
     },
     {
@@ -11892,7 +11896,9 @@
         "incorrect_2": "Wind-Polygon",
         "incorrect_3": "Isotache"
       },
-      "figures": [],
+      "figures": [
+        "media/s05_54c390fc-d600-4024-8b97-ba82678a9f2f_01_7c1a9d6d.png"
+      ],
       "figure_required": true,
       "active": true
     },
@@ -12018,7 +12024,9 @@
         "incorrect_2": "Okklusion.",
         "incorrect_3": "Kaltfront."
       },
-      "figures": [],
+      "figures": [
+        "media/s05_d7260229-1485-4a3b-9cc6-c6f61f63710c_01_b59aa51e.png"
+      ],
       "figure_required": true,
       "active": true
     },
@@ -21531,7 +21539,7 @@
         "incorrect_3": "Polygon"
       },
       "figures": [],
-      "figure_required": true,
+      "figure_required": false,
       "active": true
     },
     {
