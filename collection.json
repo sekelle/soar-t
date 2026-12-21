@@ -1137,7 +1137,7 @@
         "correct": "Zum Starten und Landen dürfen nur Start- und Landebahnen benutzt werden; Rollbewegungen sind nicht auf Start- und Landebahnen oder Rollbahnen beschränkt.",
         "incorrect_1": "Zum Starten, Landen und Rollen dürfen nur Start- und Landebahnen und Rollbahnen benutzt werden.",
         "incorrect_2": "Am Flugplatz wird Segelflugbetrieb durchgeführt.",
-        "incorrect_3": "Getrennte Platzrunde für motorgetriebene Luftfahrtzeuge und Segelflugzeuge. Nach dem Start und vor der Landung sind Richtungsänderungen für Motorflugzeuge nur in Pfeilrichtung, für Segelflugzeuge nur entgegengesetzt erlaubt."
+        "incorrect_3": "Getrennte Platzrunde für motorgetriebene Luftfahrzeuge und Segelflugzeuge. Nach dem Start und vor der Landung sind Richtungsänderungen für Motorflugzeuge nur in Pfeilrichtung, für Segelflugzeuge nur entgegengesetzt erlaubt."
       },
       "figures": [
         "media/s01_48f614e4-9a5d-4aa3-ba39-5f954837989c_01_7d277686.png"
@@ -2214,7 +2214,7 @@
     {
       "id": "8a1a171c-d8d7-48e6-982c-08613de0bf54",
       "subject": 1,
-      "question": "Welche Bedeuteung hat ein Blinkzeichen weiss an ein Luftfahrzeug im Fluge?",
+      "question": "Welche Bedeutung hat ein Blinkzeichen weiss an ein Luftfahrzeug im Fluge?",
       "answers": {
         "correct": "Landen Sie auf diesem Flugplatz und rollen Sie zur Abstellfläche",
         "incorrect_1": "Kehren Sie zu Ihrem Startflugplatz zurück",
@@ -7013,7 +7013,7 @@
       "subject": 3,
       "question": "Was versteht man unter der Startmasse?",
       "answers": {
-        "correct": "Das Gesammtgewicht des Segelflugzeuges am Start",
+        "correct": "Das Gesamtgewicht des Segelflugzeuges am Start",
         "incorrect_1": "Das Gewicht des leeren Flugzeuges ohne Zuladung",
         "incorrect_2": "Das Gewicht des startenden Flugzeuges ohne Wasser",
         "incorrect_3": "Die Zuladung inklusive Wasserballast"
@@ -7682,7 +7682,7 @@
     {
       "id": "68bb8347-9360-47ac-a39b-2a442c466763",
       "subject": 3,
-      "question": "Wie hat sich ein Segelflieger zu verhalten, wenn im Gleitflug eine starke Tubulenz durchflogen werden muss? Die Geschwindigkeit wird:",
+      "question": "Wie hat sich ein Segelflieger zu verhalten, wenn im Gleitflug eine starke Turbulenz durchflogen werden muss? Die Geschwindigkeit wird:",
       "answers": {
         "correct": "im grünen Bereich des Fahrtmessers gehalten",
         "incorrect_1": "erhöht und im gelben Bereich des Fahrtmessers gehalten",
@@ -8396,7 +8396,7 @@
       "question": "Sie fliegen um 1735 Uhr vom Tödi weg Richtung Winterthur. Um 1755 Uhr fliegen Sie am Flugplatz Wangen-Lachen vorbei. Wie hoch ist Ihre Geschwindigkeit über Grund?",
       "answers": {
         "correct": "130 km/h",
-        "incorrect_1": "95 km /h",
+        "incorrect_1": "95 km/h",
         "incorrect_2": "160 km/h",
         "incorrect_3": "79 km/h"
       },
@@ -11242,7 +11242,7 @@
     {
       "id": "2f3f0561-20e0-4802-9966-be58f73bec94",
       "subject": 5,
-      "question": "In welchem der folgenden Fälle können starke, strahlungsbedingte Ãnderungen der Bodentemperatur auftreten?",
+      "question": "In welchem der folgenden Fälle können starke, strahlungsbedingte Änderungen der Bodentemperatur auftreten?",
       "answers": {
         "correct": "Abkühlung des Bodens während einer klaren Nacht",
         "incorrect_1": "Erwärmung der Luft in der Höhe",
@@ -11550,7 +11550,7 @@
     {
       "id": "4190cdc2-13fb-4197-a26e-83c4fb0fc117",
       "subject": 5,
-      "question": "Welche der folgenden Gewitterarten werden allgemeine als ortsgebundene Gewitter bezeichnet?",
+      "question": "Welche der folgenden Gewitterarten werden allgemein als ortsgebundene Gewitter bezeichnet?",
       "answers": {
         "correct": "Thermische Gewitter",
         "incorrect_1": "Gewitter an Okklusionen",
@@ -12089,7 +12089,7 @@
     {
       "id": "5d9f6043-b7f2-4d5d-955c-273f2dcd4d9d",
       "subject": 5,
-      "question": "In welchem der folgenden Fälle können starke, strahlungsbedingte Ãnderungen der Bodentemperatur auftreten?",
+      "question": "In welchem der folgenden Fälle können starke, strahlungsbedingte Änderungen der Bodentemperatur auftreten?",
       "answers": {
         "correct": "Erwärmung des Bodens durch die Sonne",
         "incorrect_1": "Erwärmung der Luft in der Höhe",
@@ -12191,7 +12191,7 @@
       "answers": {
         "correct": "Das Hygrometer",
         "incorrect_1": "Das Pluviometer",
-        "incorrect_2": "Das Neposkop",
+        "incorrect_2": "Das Nephoskop",
         "incorrect_3": "Das Transmissometer"
       },
       "figures": [],
@@ -13086,7 +13086,7 @@
     {
       "id": "a3d5902a-c547-4cf0-a5c0-c4da827ee7b4",
       "subject": 5,
-      "question": "Welche der folgenden Niederschlagsarten ist am gefährlichsten für die für die Fliegerei?",
+      "question": "Welche der folgenden Niederschlagsarten ist am gefährlichsten für die Fliegerei?",
       "answers": {
         "correct": "Schnee",
         "incorrect_1": "Nieseln oder Sprühregen bei Temperaturen von über 0°C",
@@ -21149,7 +21149,7 @@
     {
       "id": "aa9c6084-4993-406f-b88c-67b9737901a7",
       "subject": 8,
-      "question": "Wie nennt man den Angriffspunkt der resultierenden Gewichtskraft, das heisst des Gesammtgewichtes an einem Flugzeug?",
+      "question": "Wie nennt man den Angriffspunkt der resultierenden Gewichtskraft, das heisst des Gesamtgewichtes an einem Flugzeug?",
       "answers": {
         "correct": "Schwerpunkt",
         "incorrect_1": "Neutralpunkt",
