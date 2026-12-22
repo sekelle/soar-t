@@ -14979,10 +14979,10 @@
       "subject": 6,
       "question": "Ein Luftfahrzeug fliegt auf einem Steuerkurs von 090°. Die zu fliegende Distanz beträgt 90 NM. Nach 45 NM ist das Luftfahrzeug 4,5 NM nördlich des Flugweges. Welche Steuerkursänderung muss durchgeführt werden, um am Zielflughafen anzukommen?",
       "answers": {
-        "correct": "12° nach rechts",
-        "incorrect_1": "6° nach rechts",
-        "incorrect_2": "9° nach rechts",
-        "incorrect_3": "18° nach rechts"
+        "correct": "11.4° nach rechts",
+        "incorrect_1": "5.7° nach rechts",
+        "incorrect_2": "9.1° nach rechts",
+        "incorrect_3": "18.2° nach rechts"
       },
       "figures": [],
       "figure_required": false,
