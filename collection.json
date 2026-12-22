@@ -26068,7 +26068,7 @@
       "question": "Was sind Notmeldungen?",
       "answers": {
         "correct": "Meldungen eines Luftfahrzeuges, das sich in Not befindet",
-        "incorrect_1": "squak 7600",
+        "incorrect_1": "squawk 7600",
         "incorrect_2": "Dringlichkeitssignale",
         "incorrect_3": "urgency-signale"
       },
