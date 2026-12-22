@@ -33,14 +33,14 @@
     "instructions": "Edit decision only. This file is a review worklist; collection.json controls builds. For action=retire, set keep to the UUID that should remain active."
   },
   "summary": {
-    "groups": 139,
-    "questions_referenced": 284,
+    "groups": 143,
+    "questions_referenced": 339,
     "by_category": {
       "content_review": 1,
       "exact_duplicate_cross_subject": 27,
       "exact_duplicate_same_subject": 2,
       "figure_sibling": 3,
-      "near_duplicate": 11,
+      "near_duplicate": 15,
       "punctuation_variant_duplicate": 2,
       "same_answer_set_cross_subject": 6,
       "same_answer_set_same_subject": 52,
@@ -48,10 +48,10 @@
     },
     "by_status": {
       "content_review": 1,
-      "no_action": 3,
+      "no_action": 4,
       "partially_resolved": 1,
       "resolved_retired": 3,
-      "review": 131
+      "review": 134
     }
   },
   "groups": [
@@ -7535,6 +7535,1165 @@
           },
           "figures": [],
           "figure_required": false
+        }
+      ]
+    },
+    {
+      "group_id": "G140",
+      "group_key": "38567818f959e1bd",
+      "category": "near_duplicate",
+      "status": "review",
+      "subjects": [
+        1
+      ],
+      "question_ids": [
+        "65c646ad-b2c9-4613-b5e5-48ae96da0a72",
+        "753918ba-10cc-420a-8d3e-022cf549b518",
+        "cd8267b5-4039-4879-ad62-2791c2a7b434"
+      ],
+      "decision": {
+        "action": "retire",
+        "keep": "cd8267b5-4039-4879-ad62-2791c2a7b434"
+      },
+      "notes": "User decision 2026-12-21: 65c646ad and 753918ba are duplicates of cd8267b5 (the Funkausfall/7600 keeper from G017). 753918ba additionally tests the ordered triple 7500/7700/7600. Incidental 7600 mentions in other questions reviewed as no_action.",
+      "questions": [
+        {
+          "id": "65c646ad-b2c9-4613-b5e5-48ae96da0a72",
+          "subject": 1,
+          "active": false,
+          "duplicate_of": "cd8267b5-4039-4879-ad62-2791c2a7b434",
+          "question": "Welcher Transpondercode signalisiert einen Ausfall der Sprechfunkanlage(n)?",
+          "answers": {
+            "correct": "7600",
+            "incorrect_1": "2000",
+            "incorrect_2": "7000",
+            "incorrect_3": "7700"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "753918ba-10cc-420a-8d3e-022cf549b518",
+          "subject": 1,
+          "active": false,
+          "duplicate_of": "cd8267b5-4039-4879-ad62-2791c2a7b434",
+          "question": "Welche Transpondercodes stehen für Flugzeugentführung, Notfall, Funkausfall?\n(In gleicher Reihenfolge!)",
+          "answers": {
+            "correct": "7500, 7700, 7600",
+            "incorrect_1": "7700, 7500, 7600",
+            "incorrect_2": "7600, 7700, 7500",
+            "incorrect_3": "7500, 7000, 7600"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "cd8267b5-4039-4879-ad62-2791c2a7b434",
+          "subject": 1,
+          "active": true,
+          "duplicate_of": null,
+          "question": "Welcher Transpondercode steht für einen Funkausfall?",
+          "answers": {
+            "correct": "7600",
+            "incorrect_1": "7500",
+            "incorrect_2": "7700",
+            "incorrect_3": "7000"
+          },
+          "figures": [],
+          "figure_required": false
+        }
+      ]
+    },
+    {
+      "group_id": "G141",
+      "group_key": "6a270a9e0ac2836a",
+      "category": "near_duplicate",
+      "status": "review",
+      "subjects": [
+        1,
+        9
+      ],
+      "question_ids": [
+        "d96e2600-c17a-463c-bf50-30dc120a43d7",
+        "c8fa8c16-e854-4f12-9d13-59588a21fd0e",
+        "eccaa843-5108-4cd0-9b88-7bd16b788ce4",
+        "52f73183-2949-4a4a-83c7-97c913003a6b",
+        "f90493ac-5ea2-4ff6-87fa-db5bd97fc970",
+        "cc91e864-c127-426a-a841-7e670427dab2",
+        "13d4ac2f-e2d9-471a-8e29-d6d05e7fa806",
+        "b3aa22e7-312e-4bd2-b9f1-1657c03756ae",
+        "f8634313-8bd2-43e4-8a40-73e475b29092",
+        "09413916-998d-48ee-bb34-a6fb5ec32679",
+        "f4c2f169-6e66-4a26-8313-2c694d7a47e4",
+        "8a1a171c-d8d7-48e6-982c-08613de0bf54",
+        "065f1f57-7d5a-4544-b68e-333f4c8cd3f9",
+        "2041d68a-a979-4cb5-86bb-f20df37306cd",
+        "2a9f8278-2145-4a14-95c0-d63d26db3056",
+        "326734e6-ec7f-4bf1-a2fe-932be6d214be",
+        "62d99706-d0cb-4ad0-ba17-e09514f4a0aa",
+        "6ef0ee99-5937-4dfe-93c7-65a490efbe1e",
+        "788e5eab-7f94-4df0-a204-a8ae77df0a65",
+        "a006ead5-0b02-42e7-bf35-a2845bd521c4",
+        "c933e237-02cd-4315-a971-d6f785c6bcf0"
+      ],
+      "decision": {
+        "action": "retire",
+        "keep": [
+          "065f1f57-7d5a-4544-b68e-333f4c8cd3f9",
+          "2041d68a-a979-4cb5-86bb-f20df37306cd",
+          "2a9f8278-2145-4a14-95c0-d63d26db3056",
+          "326734e6-ec7f-4bf1-a2fe-932be6d214be",
+          "62d99706-d0cb-4ad0-ba17-e09514f4a0aa",
+          "6ef0ee99-5937-4dfe-93c7-65a490efbe1e",
+          "788e5eab-7f94-4df0-a204-a8ae77df0a65",
+          "a006ead5-0b02-42e7-bf35-a2845bd521c4",
+          "c933e237-02cd-4315-a971-d6f785c6bcf0"
+        ]
+      },
+      "notes": "User decision 2026-12-22 (red-flags.apkg batch 1, all confirmed): light/ground signal families in subj 1/9 — each red-flag card retired in favour of the non-flagged same-fact keeper. 326734e6, 6ef0ee99 and 2a9f8278 each absorb two cards.",
+      "questions": [
+        {
+          "id": "d96e2600-c17a-463c-bf50-30dc120a43d7",
+          "subject": 1,
+          "active": false,
+          "duplicate_of": "62d99706-d0cb-4ad0-ba17-e09514f4a0aa",
+          "question": "Welche Bedeutung hat ein rotes Blinklicht, welches auf ein Luftfahrzeug am Boden gerichtet wird?",
+          "answers": {
+            "correct": "Rollen Sie von dem in Gebrauch stehenden Landebereich weg.",
+            "incorrect_1": "Halt.",
+            "incorrect_2": "Rollen Sie an Ihren Ausgangspunkt auf dem Flugplatz zurück.",
+            "incorrect_3": "Ungeachtet aller vorangegangenen Weisungen, jetzt nicht starten."
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "c8fa8c16-e854-4f12-9d13-59588a21fd0e",
+          "subject": 1,
+          "active": false,
+          "duplicate_of": "c933e237-02cd-4315-a971-d6f785c6bcf0",
+          "question": "Welche Bedeutung hat ein rotes Dauerlichtsignal, das einem Luftfahrzeug am Boden von der Flugsicherung gegeben wird?",
+          "answers": {
+            "correct": "Halt",
+            "incorrect_1": "Bewilligung zum Rollen",
+            "incorrect_2": "Rollen sie an Ihren Ausgangspunkt auf dem Flugplatz zurück",
+            "incorrect_3": "Rollen Sie von dem in Gebrauch stehenden Landebereich weg"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "eccaa843-5108-4cd0-9b88-7bd16b788ce4",
+          "subject": 1,
+          "active": false,
+          "duplicate_of": "a006ead5-0b02-42e7-bf35-a2845bd521c4",
+          "question": "Welche Bedeutung hat Blinkzeichen grün an ein Flugzeug am Boden?",
+          "answers": {
+            "correct": "Bewilligung zum Rollen",
+            "incorrect_1": "Bewilligung zum Start",
+            "incorrect_2": "Rollen Sie von dem in Gebrauch stehenden Landebereich weg",
+            "incorrect_3": "Rollen Sie an den Ausgangspunkt auf dem Flugplatz zurück"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "52f73183-2949-4a4a-83c7-97c913003a6b",
+          "subject": 1,
+          "active": false,
+          "duplicate_of": "788e5eab-7f94-4df0-a204-a8ae77df0a65",
+          "question": "Welche Bedeutung hat Dauerlicht grün an ein Flugzeug am Boden?",
+          "answers": {
+            "correct": "Bewilligung zum Start",
+            "incorrect_1": "Bewilligung zum Rollen",
+            "incorrect_2": "Rollen Sie an Ihren Ausgangspunkt auf dem Flugplatz zurück",
+            "incorrect_3": "Rollen Sie von dem im Gebrauch stehenden Landebereich weg"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "f90493ac-5ea2-4ff6-87fa-db5bd97fc970",
+          "subject": 1,
+          "active": false,
+          "duplicate_of": "065f1f57-7d5a-4544-b68e-333f4c8cd3f9",
+          "question": "Welche Bedeutung hat ein weisses Blinksignal, das auf ein Luftfahrzeug am Boden gerichtet wird?",
+          "answers": {
+            "correct": "Zum Ausgangspunkt auf dem Flugplatz zurückkehren.",
+            "incorrect_1": "Ungeachtet aller früheren Anweisungen und Freigaben zur Zeit nicht rollen und nicht starten.",
+            "incorrect_2": "Benutzte Landefläche freimachen.",
+            "incorrect_3": "Start freigegeben."
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "cc91e864-c127-426a-a841-7e670427dab2",
+          "subject": 1,
+          "active": false,
+          "duplicate_of": "2041d68a-a979-4cb5-86bb-f20df37306cd",
+          "question": "Welche Bedeutung hat ein Dauerlicht rot an ein Luftfahrzeug im Fluge?",
+          "answers": {
+            "correct": "Weichen Sie einem anderen Luftfahrzeug aus und bleiben Sie auf der Platzvolte",
+            "incorrect_1": "Kehren Sie zu ihrem Startflugplatz zurück",
+            "incorrect_2": "Flugplatz gefährlich, landen Sie nicht",
+            "incorrect_3": "Landen Sie auf diesem Flugplatz und rollen Sie zur Abstellfläche"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "13d4ac2f-e2d9-471a-8e29-d6d05e7fa806",
+          "subject": 1,
+          "active": false,
+          "duplicate_of": "326734e6-ec7f-4bf1-a2fe-932be6d214be",
+          "question": "Welche Bedeutung hat ein rotes Blinksignal, das auf ein Luftfahrzeug im Flug gerichtet wird?",
+          "answers": {
+            "correct": "Flugplatz gefährlich, landen sie nicht.",
+            "incorrect_1": "Platzrunde fortsetzen.",
+            "incorrect_2": "Platzrunde verlassen.",
+            "incorrect_3": "Sofort landen."
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "b3aa22e7-312e-4bd2-b9f1-1657c03756ae",
+          "subject": 1,
+          "active": false,
+          "duplicate_of": "326734e6-ec7f-4bf1-a2fe-932be6d214be",
+          "question": "Welche Bedeutung hat ein rotes blinkendes Lichtsignal, das an einem kontrollierten Flugplatz auf ein Luftfahrzeug im Flug gerichtet wird?",
+          "answers": {
+            "correct": "Flugplatz gefährlich, zurzeit nicht landen",
+            "incorrect_1": "Auf diesem Flugplatz landen und zur Abstellfläche rollen",
+            "incorrect_2": "Landung frei",
+            "incorrect_3": "Zwecks Landung zurückkehren, Landefreigabe abwarten"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "f8634313-8bd2-43e4-8a40-73e475b29092",
+          "subject": 1,
+          "active": false,
+          "duplicate_of": "6ef0ee99-5937-4dfe-93c7-65a490efbe1e",
+          "question": "Welche Bedeutung hat ein Dauerlicht grün an ein Luftfahrzeug im Fluge?",
+          "answers": {
+            "correct": "Bewilligung zum Landen",
+            "incorrect_1": "Kehren Sie zurück zum Landen",
+            "incorrect_2": "Bewilligung zur Landung mit anschliessendem Start (Touch and Go)",
+            "incorrect_3": "Weichen Sie einem anderen Luftfahrzeug aus und bleiben sie auf der Platzrunde"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "09413916-998d-48ee-bb34-a6fb5ec32679",
+          "subject": 1,
+          "active": false,
+          "duplicate_of": "6ef0ee99-5937-4dfe-93c7-65a490efbe1e",
+          "question": "Welche Bedeutung hat ein grünes Dauerlichtsignal, das an einem kontrollierten Flugplatz auf ein Luftfahrzeug im Flug gerichtet wird?",
+          "answers": {
+            "correct": "Bewilligung zum Landen",
+            "incorrect_1": "Zwecks Landung zurückkehren, Landefreigabe abwarten",
+            "incorrect_2": "Flugplatz unbenutzbar, zurzeit nicht landen",
+            "incorrect_3": "Auf diesem Flugplatz landen und zur Abstellfläche rollen"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "f4c2f169-6e66-4a26-8313-2c694d7a47e4",
+          "subject": 1,
+          "active": false,
+          "duplicate_of": "2a9f8278-2145-4a14-95c0-d63d26db3056",
+          "question": "Welche Bedeutung hat ein weisses Blinksignal, das auf ein Luftfahrzeug im Flug gerichtet wird?",
+          "answers": {
+            "correct": "Auf diesem Flugplatz landen und zum Vorfeld rollen (Freigabe zum Landen und Rollen abwarten).",
+            "incorrect_1": "Auf diesem Flugplatz nicht landen.",
+            "incorrect_2": "Platzrunde fortsetzen.",
+            "incorrect_3": "Platzrunde verlassen."
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "8a1a171c-d8d7-48e6-982c-08613de0bf54",
+          "subject": 1,
+          "active": false,
+          "duplicate_of": "2a9f8278-2145-4a14-95c0-d63d26db3056",
+          "question": "Welche Bedeutung hat ein Blinkzeichen weiss an ein Luftfahrzeug im Fluge?",
+          "answers": {
+            "correct": "Landen Sie auf diesem Flugplatz und rollen Sie zur Abstellfläche",
+            "incorrect_1": "Kehren Sie zu Ihrem Startflugplatz zurück",
+            "incorrect_2": "Ungeachtet aller vorangegangenen Weisungen, landen Sie jetzt nicht",
+            "incorrect_3": "Weichen Sie einem anderen Flugzeug aus und bleiben Sie auf der Platzrunde"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "065f1f57-7d5a-4544-b68e-333f4c8cd3f9",
+          "subject": 1,
+          "active": true,
+          "duplicate_of": null,
+          "question": "Welche Bedeutung hat ein weiss blinkendes Lichtsignal, das einem Luftfahrzeug am Boden von der Flugsicherung gegeben wird?",
+          "answers": {
+            "correct": "Rollen Sie an Ihren Ausgangspunkt auf dem Flugplatz zurück",
+            "incorrect_1": "Bewilligung zum Rollen",
+            "incorrect_2": "Bewilligung zum Start",
+            "incorrect_3": "Rollen Sie von dem im Gebrauch stehenden Landebereich weg"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "2041d68a-a979-4cb5-86bb-f20df37306cd",
+          "subject": 1,
+          "active": true,
+          "duplicate_of": null,
+          "question": "Welche Bedeutung hat ein rotes Dauersignal, das auf ein Luftfahrzeug im Flug gerichtet wird?",
+          "answers": {
+            "correct": "Weichen Sie einem anderen Luftfahrzeug aus und bleiben sie auf der Platzrunde.",
+            "incorrect_1": "Nicht landen, Flugplatz unbenutzbar.",
+            "incorrect_2": "Ungeachtet aller früheren Anweisungen und Freigabe zur Zeit nicht landen.",
+            "incorrect_3": "Zwecks Landung zurückkehren oder Anflug fortsetzen."
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "2a9f8278-2145-4a14-95c0-d63d26db3056",
+          "subject": 9,
+          "active": true,
+          "duplicate_of": null,
+          "question": "Was bedeutet ein Blinkzeichen weiss an ein Luftfahrzeug in der Luft?",
+          "answers": {
+            "correct": "Landen Sie auf diesem Flugplatz und rollen sie zur Abstellfläche. Weitere Signale folgen später.",
+            "incorrect_1": "Landeverbot",
+            "incorrect_2": "Hat für ein Luftfahrzeug keine Bedeutung",
+            "incorrect_3": "Landebewilligung"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "326734e6-ec7f-4bf1-a2fe-932be6d214be",
+          "subject": 1,
+          "active": true,
+          "duplicate_of": null,
+          "question": "Welche Bedeutung hat ein Blinkzeichen rot an ein Luftfahrzeug im Fluge?",
+          "answers": {
+            "correct": "Landeverbot",
+            "incorrect_1": "Kehren Sie zu Ihrem Startflugplatz zurück",
+            "incorrect_2": "Weichen Sie einem anderen Luftfahrzeug aus und bleiben Sie auf der Platzrunde",
+            "incorrect_3": "Kehren Sie zurück zum Landen"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "62d99706-d0cb-4ad0-ba17-e09514f4a0aa",
+          "subject": 1,
+          "active": true,
+          "duplicate_of": null,
+          "question": "Welche Bedeutung hat ein rot blinkendes Lichtsignal, das einem Luftfahrzeug am Boden von der Flugsicherung gegeben wird?",
+          "answers": {
+            "correct": "Rollen Sie von dem in Gebrauch stehenden Landebereich weg",
+            "incorrect_1": "Rollen Sie an Ihren Ausgangspunkt auf dem Flugplatz zurück",
+            "incorrect_2": "Bewilligung zum Rollen",
+            "incorrect_3": "Halt"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "6ef0ee99-5937-4dfe-93c7-65a490efbe1e",
+          "subject": 1,
+          "active": true,
+          "duplicate_of": null,
+          "question": "Welche Bedeutung hat ein grünes Dauersignal, das auf ein Luftfahrzeug im Flug gerichtet wird?",
+          "answers": {
+            "correct": "Landung freigegeben.",
+            "incorrect_1": "Auf diesem Flugplatz landen und zum Vorfeld rollen.",
+            "incorrect_2": "Zum Startflugplatz zurückkehren.",
+            "incorrect_3": "Platzrunde fortsetzen, anderes Luftfahrzeug hat Vorrang."
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "788e5eab-7f94-4df0-a204-a8ae77df0a65",
+          "subject": 1,
+          "active": true,
+          "duplicate_of": null,
+          "question": "Welche Bedeutung hat ein grünes Dauersignal, das auf ein Luftfahrzeug am Boden gerichtet ist?",
+          "answers": {
+            "correct": "Start freigegeben.",
+            "incorrect_1": "Halt! Nicht weiterrollen.",
+            "incorrect_2": "Rollen freigegeben.",
+            "incorrect_3": "Zum Ausgangspunkt zurückkehren."
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "a006ead5-0b02-42e7-bf35-a2845bd521c4",
+          "subject": 1,
+          "active": true,
+          "duplicate_of": null,
+          "question": "Welche Bedeutung hat ein grünes Blinksignal, das auf ein Luftfahrzeug am Boden gerichtet wird?",
+          "answers": {
+            "correct": "Rollerlaubnis erteilt.",
+            "incorrect_1": "Start freigegeben.",
+            "incorrect_2": "Startbahn frei von Hindernissen.",
+            "incorrect_3": "Zum Ausgangspunkt zurückkehren."
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "c933e237-02cd-4315-a971-d6f785c6bcf0",
+          "subject": 1,
+          "active": true,
+          "duplicate_of": null,
+          "question": "Welche Bedeutung hat ein rotes Dauersignal, das auf ein Luftfahrzeug am Boden gerichtet ist?",
+          "answers": {
+            "correct": "Halt!",
+            "incorrect_1": "Benutzte Landefläche freimachen.",
+            "incorrect_2": "Rollbahn verlassen.",
+            "incorrect_3": "Start- und Landebahn verlassen."
+          },
+          "figures": [],
+          "figure_required": false
+        }
+      ]
+    },
+    {
+      "group_id": "G142",
+      "group_key": "97dfb7dbac1a6a98",
+      "category": "near_duplicate",
+      "status": "review",
+      "subjects": [
+        1,
+        2,
+        3,
+        6,
+        7,
+        8,
+        9
+      ],
+      "question_ids": [
+        "9d727905-4165-4059-879c-3c2e8e75ba52",
+        "678cac66-359f-4160-a280-3b859270bb1d",
+        "0deb5d61-ccc1-48a5-96cd-0319fe9d50c4",
+        "052c1e52-9d7b-45d9-8421-158c6778293c",
+        "0dbf022d-c71f-4087-8c21-ce42c55811e1",
+        "fabccd40-bc97-4050-8589-c9e0e98d6936",
+        "62d54767-524a-478f-8492-b31c9a8d958e",
+        "029953be-c4a0-456c-a0c3-c9fdb84f440e",
+        "10b1170f-af6a-4e70-8a9a-8c5931c0ac51",
+        "3fca40a5-6af5-4be7-a9fe-12d66ffcb2f3",
+        "fa289379-9d0b-47ba-88b8-5a85643c8571",
+        "209c67d2-aaee-45d0-8184-3246ad4a9b88",
+        "244bf2f3-220e-4353-92c4-fe05b510b9b6",
+        "027bd7de-b735-4aec-af13-228f68e51d80",
+        "19b28fa0-abb2-44ad-a89f-8b7987d9298a",
+        "2871586d-8945-4107-b470-bcbf3c2d6a01",
+        "2d479bc3-f4cf-416e-ab4a-bb459e052459",
+        "4f06abc1-c495-48db-a89a-451c05c609bc",
+        "60cea1be-e631-44fe-a801-b876e9e8c9cc",
+        "9471db07-fab7-418f-bff8-201a50e9857d",
+        "b4af2a85-b16d-4ddd-88a8-9e7644d81a85",
+        "ba47c0af-46c7-4e83-a1ec-40e6cc798624",
+        "cef1b15d-d922-40a0-a93b-690656114cab",
+        "f2631e3c-d0c1-49f4-a05e-d7e8f462bdb9"
+      ],
+      "decision": {
+        "action": "retire",
+        "keep": [
+          "027bd7de-b735-4aec-af13-228f68e51d80",
+          "19b28fa0-abb2-44ad-a89f-8b7987d9298a",
+          "2871586d-8945-4107-b470-bcbf3c2d6a01",
+          "2d479bc3-f4cf-416e-ab4a-bb459e052459",
+          "4f06abc1-c495-48db-a89a-451c05c609bc",
+          "60cea1be-e631-44fe-a801-b876e9e8c9cc",
+          "9471db07-fab7-418f-bff8-201a50e9857d",
+          "b4af2a85-b16d-4ddd-88a8-9e7644d81a85",
+          "ba47c0af-46c7-4e83-a1ec-40e6cc798624",
+          "cef1b15d-d922-40a0-a93b-690656114cab",
+          "f2631e3c-d0c1-49f4-a05e-d7e8f462bdb9"
+        ]
+      },
+      "notes": "User decision 2026-12-22 (red-flags.apkg batch 2, all confirmed + additional retirement of 244bf2f3 with keeper 2d479bc3). Cross-subject and wording-variant duplicates; 2d479bc3 and 19b28fa0 each absorb multiple cards.",
+      "questions": [
+        {
+          "id": "9d727905-4165-4059-879c-3c2e8e75ba52",
+          "subject": 1,
+          "active": false,
+          "duplicate_of": "60cea1be-e631-44fe-a801-b876e9e8c9cc",
+          "question": "Welches Recht haben Luftfahrzeuge, die nicht für den regelmässigen internationalen Luftverkehr bestimmt sind, laut des Abkommens von Chicago?",
+          "answers": {
+            "correct": "Das Recht für den Überflug und nichtkommerzielle Landungen",
+            "incorrect_1": "Das Recht zum Überflug",
+            "incorrect_2": "Das Recht für nicht kommerzielle Landungen",
+            "incorrect_3": "Das Recht mit Zollabfertigung kommerzielle Landungen machen zu dürfen"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "678cac66-359f-4160-a280-3b859270bb1d",
+          "subject": 1,
+          "active": false,
+          "duplicate_of": "f2631e3c-d0c1-49f4-a05e-d7e8f462bdb9",
+          "question": "Welche Bedeutung haben rote Feuerwerkskörper, die auf ein Luftfahrzeug im Flug gerichtet sind?",
+          "answers": {
+            "correct": "Ungeachtet aller früheren Anweisungen und Freigaben jetzt nicht landen.",
+            "incorrect_1": "Wegen Gefahr Platzrunde sofort verlassen.",
+            "incorrect_2": "Ohne Freigabe in ein Gefahrengebiet eingeflogen. Sofort verlassen.",
+            "incorrect_3": "Ohne Freigabe in ein Flugbeschränkungsgebiet eingeflogen. Sofort verlassen."
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "0deb5d61-ccc1-48a5-96cd-0319fe9d50c4",
+          "subject": 9,
+          "active": false,
+          "duplicate_of": "cef1b15d-d922-40a0-a93b-690656114cab",
+          "question": "Was bedeutet der Ausdruck QTE?",
+          "answers": {
+            "correct": "Rechtweisende Peilung",
+            "incorrect_1": "Höhenmesser zeigt Höhe über Meer",
+            "incorrect_2": "Luftdruck auf Flugplatzhöhe",
+            "incorrect_3": "Missweisende Richtung"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "052c1e52-9d7b-45d9-8421-158c6778293c",
+          "subject": 3,
+          "active": false,
+          "duplicate_of": "ba47c0af-46c7-4e83-a1ec-40e6cc798624",
+          "question": "Wie wird bei einer Aussenlandung die Windrichtung am zuverlässigsten festgestellt?",
+          "answers": {
+            "correct": "Durch die Versetzung beim Abkreisen",
+            "incorrect_1": "Durch die Beobachtung weidender Kühe",
+            "incorrect_2": "Durch das Beobachten der Wogen in Getreidefeldern",
+            "incorrect_3": "An der Bewegung der Blätter an den Bäumen"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "0dbf022d-c71f-4087-8c21-ce42c55811e1",
+          "subject": 3,
+          "active": false,
+          "duplicate_of": "9471db07-fab7-418f-bff8-201a50e9857d",
+          "question": "Wie verändert sich mit zunehmender Höhe die Geschwindigkeitsanzeige gegenüber der wahren Geschwindigkeit?",
+          "answers": {
+            "correct": "Sie nimmt ab",
+            "incorrect_1": "Sie nimmt zu",
+            "incorrect_2": "Sie verändert sich nicht",
+            "incorrect_3": "Die Veränderung ist nicht messbar"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "fabccd40-bc97-4050-8589-c9e0e98d6936",
+          "subject": 6,
+          "active": false,
+          "duplicate_of": "027bd7de-b735-4aec-af13-228f68e51d80",
+          "question": "Wann ist der Luvwinkel (WCA) negativ?",
+          "answers": {
+            "correct": "Wenn der Wind von links kommt",
+            "incorrect_1": "Wenn der Wind von rechts kommt",
+            "incorrect_2": "Wenn man auf der Südhalbkugel der Erde fliegt",
+            "incorrect_3": "Wenn in Richtung Norden geflogen wird"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "62d54767-524a-478f-8492-b31c9a8d958e",
+          "subject": 1,
+          "active": false,
+          "duplicate_of": "2871586d-8945-4107-b470-bcbf3c2d6a01",
+          "question": "Bei Luftfahrzeugen die beide schwerer als Luft sind, hat im Endanflug...",
+          "answers": {
+            "correct": "...das tiefer fliegende Luftfahrzeug Vorflugrecht.",
+            "incorrect_1": "...das höher fliegende Luftfahrzeug Vorflugrecht.",
+            "incorrect_2": "...das tiefer fliegende Luftfahrzeug eine lange Landung zu machen.",
+            "incorrect_3": "...in jedem Fall das schwerere Luftfahrzeug Vorflugrecht."
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "029953be-c4a0-456c-a0c3-c9fdb84f440e",
+          "subject": 8,
+          "active": false,
+          "duplicate_of": "19b28fa0-abb2-44ad-a89f-8b7987d9298a",
+          "question": "Welchem Zweck dient ein Differentialquerruder?",
+          "answers": {
+            "correct": "Zur teilweisen Aufhebung des negativen Wendemomentes beim Einleiten einer Kurve",
+            "incorrect_1": "Zur teilweisen Aufhebung des Beharrungsvermögens des Segelflugzeuges",
+            "incorrect_2": "Zur Verminderung des Kraftaufwandes beim Einleiten einer Kurve",
+            "incorrect_3": "Zur Aufhebung eines dauernden, durch eine Asymmetrie des Flugzustand hervorgerufenen Seitendruckes"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "10b1170f-af6a-4e70-8a9a-8c5931c0ac51",
+          "subject": 2,
+          "active": false,
+          "duplicate_of": "2d479bc3-f4cf-416e-ab4a-bb459e052459",
+          "question": "Im Cockpit eines Segelflugzeuges sind drei Elemente mit den Farben rot, blau und grün markiert.\nUm welche Bedienelemente handelt es sind?",
+          "answers": {
+            "correct": "Haubennotabwurf, Bremsklappen, Trimmung",
+            "incorrect_1": "Fahrwerk, Bremsklappen, Trimmung",
+            "incorrect_2": "Haubennotabwurf, Fahrwerk, Trimmung",
+            "incorrect_3": "Fahrwerk, Bremsklappen, Schleppseilklinke"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "3fca40a5-6af5-4be7-a9fe-12d66ffcb2f3",
+          "subject": 2,
+          "active": false,
+          "duplicate_of": "2d479bc3-f4cf-416e-ab4a-bb459e052459",
+          "question": "Welche drei Hebel im Cockpit eines Segelflugzeuges sind immer in den Farben rot, blau und grün gekennzeichnet? Die Hebel für die Bedienung von...",
+          "answers": {
+            "correct": "Haubennotabwurf, Bremsklappen, Trimmung",
+            "incorrect_1": "Fahrwerk, Bremsklappen und Trimmung",
+            "incorrect_2": "Bremsklappen, Haubenverriegelung, Fahrwerk",
+            "incorrect_3": "Bremsklappen, Schleppkupplung, Trimmung"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "fa289379-9d0b-47ba-88b8-5a85643c8571",
+          "subject": 2,
+          "active": false,
+          "duplicate_of": "b4af2a85-b16d-4ddd-88a8-9e7644d81a85",
+          "question": "Die Trimmanlage des Segelflugzeugs dient zur...",
+          "answers": {
+            "correct": "Verringerung der Steuerdrücke am Höhenruder.",
+            "incorrect_1": "Verringerung der Steuerdrücke am Querruder.",
+            "incorrect_2": "Verringerung der Steuerdrücke am Seitenruder.",
+            "incorrect_3": "Verringerung des negativen Wendemoments."
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "209c67d2-aaee-45d0-8184-3246ad4a9b88",
+          "subject": 1,
+          "active": false,
+          "duplicate_of": "4f06abc1-c495-48db-a89a-451c05c609bc",
+          "question": "Welcher Verkehr zählt alles zum Flugplatzverkehr?",
+          "answers": {
+            "correct": "Verkehr in der Platzrunde und auf dem Rollfeld",
+            "incorrect_1": "Verkehr in der Platzrunde",
+            "incorrect_2": "Verkehr auf dem Flugplatz",
+            "incorrect_3": "Verkehr auf der Start- und Landbahn"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "244bf2f3-220e-4353-92c4-fe05b510b9b6",
+          "subject": 2,
+          "active": false,
+          "duplicate_of": "2d479bc3-f4cf-416e-ab4a-bb459e052459",
+          "question": "Im Cockpit eines Segelflugzeugs befinden sich im besonderen drei Hebel mit den Farben rot, blau und grün. Welche Funktionen haben sie?",
+          "answers": {
+            "correct": "Haubenabwurfhebel, Sturzflugbremsen, Trimmung",
+            "incorrect_1": "Sturzflugbremsen, Seilklinke, Trimmung",
+            "incorrect_2": "Sturzflugbremsen, Capoteinstellung, Fahrwerk",
+            "incorrect_3": "Fahrwerk, Sturzflugbremsen, Pedalverstellung"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "027bd7de-b735-4aec-af13-228f68e51d80",
+          "subject": 6,
+          "active": true,
+          "duplicate_of": null,
+          "question": "Der Luvwinkel (WCA) ist negativ, wenn...",
+          "answers": {
+            "correct": "der Wind von links kommt.",
+            "incorrect_1": "der Wind von hinten kommt.",
+            "incorrect_2": "der Wind von rechts kommt.",
+            "incorrect_3": "Südkurs geflogen wird."
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "19b28fa0-abb2-44ad-a89f-8b7987d9298a",
+          "subject": 2,
+          "active": true,
+          "duplicate_of": null,
+          "question": "Was versteht man unter dem Begriff \"Differentialquerruder\"?",
+          "answers": {
+            "correct": "Ein nach oben grösserer Querruderausschlag als nach unten zur Reduktion des negativen Wendemomentes",
+            "incorrect_1": "Einrichtung zur Verbesserung der Ruderwirkung im Schnellflug",
+            "incorrect_2": "Einrichtung zur Reduktion des induzierten Widerstandes",
+            "incorrect_3": "Massnahme zur Vergrösserung der Rollwendigkeit"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "2871586d-8945-4107-b470-bcbf3c2d6a01",
+          "subject": 1,
+          "active": true,
+          "duplicate_of": null,
+          "question": "Welches Luftfahrzeug hat Vorrang, wenn sich gleichzeitig zwei oder mehr Luftfahrzeuge schwerer als Luft einem Flugplatz zur Landung nähern?",
+          "answers": {
+            "correct": "Das Luftfahrzeug, das sich in der niedrigeren Position im Anflug befindet",
+            "incorrect_1": "Das Luftfahrzeug mit der schlechteren Manövrierfähigkeit",
+            "incorrect_2": "Das Luftfahrzeug mit der höheren Geschwindigkeit, um Verzögerungen zu vermeiden",
+            "incorrect_3": "Das Luftfahrzeug, das sich in der höheren Position im Anflug befindet"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "2d479bc3-f4cf-416e-ab4a-bb459e052459",
+          "subject": 2,
+          "active": true,
+          "duplicate_of": null,
+          "question": "Im Cockpit eines Segelflugzeuges sind unter anderem drei Hebel mit Farben rot, blau und grün vorhanden. Welche Bauteile werden mit diesen bedient?",
+          "answers": {
+            "correct": "Haubennotabwurf, Bremsklappen, Trimmung",
+            "incorrect_1": "Bremsklappen, Schleppklinke, Trimmung",
+            "incorrect_2": "Bremsklappen, Haubenverriegelung, Fahrwerk",
+            "incorrect_3": "Fahrwerk, Bremsklappen, Pedalverstellung"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "4f06abc1-c495-48db-a89a-451c05c609bc",
+          "subject": 1,
+          "active": true,
+          "duplicate_of": null,
+          "question": "Der Begriff \"Flugplatzverkehr\" ist gemäss ICAO Anhang 2 definiert als...",
+          "answers": {
+            "correct": "der Verkehr von Luftfahrzeugen, die sich in der Platzrunde befinden, in diese einfliegen oder sie verlassen sowie der gesamte Verkehr auf dem Rollfeld.",
+            "incorrect_1": "der Verkehr von Luftfahrzeugen, die sich in der Platzrunde befinden, in diese einfliegen oder sie verlassen sowie der gesamte Verkehr auf dem Rollfeld und auf dem Vorfeld.",
+            "incorrect_2": "der Verkehr von Luftfahrzeugen, die in die Kontrollzone einfliegen oder sie verlassen sowie der gesamte Verkehr auf dem Rollfeld.",
+            "incorrect_3": "der Verkehr von Luftfahrzeugen, die sich in der Platzrunde befinden sowie der gesamte Verkehr auf dem Rollfeld."
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "60cea1be-e631-44fe-a801-b876e9e8c9cc",
+          "subject": 1,
+          "active": true,
+          "duplicate_of": null,
+          "question": "Welche Rechte stehen Luftfahrzeugen, die nicht für den regelmässigen internationalen Luftverkehr bestimmt sind, gemäss dem Abkommen von Chicago zu?",
+          "answers": {
+            "correct": "Die Rechte für den Überflug und für Landungen ohne kommerziellen Zweck",
+            "incorrect_1": "Ausschliesslich das Überflugrecht",
+            "incorrect_2": "Nur das Recht für Landungen ohne kommerziellen Zweck",
+            "incorrect_3": "Das Recht, ohne zollamtliche Abfertigung Landungen ohne kommerziellen Zweck durchführen zu können"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "9471db07-fab7-418f-bff8-201a50e9857d",
+          "subject": 2,
+          "active": true,
+          "duplicate_of": null,
+          "question": "Wie verändert sich mit zunehmender Höhe die Fahrtmesseranzeige (IAS) gegenüber der wahren Eigengeschwindigkeit (TAS)?",
+          "answers": {
+            "correct": "Sie nimmt ab",
+            "incorrect_1": "Sie nimmt zu",
+            "incorrect_2": "Sie bleibt gleich",
+            "incorrect_3": "Das variiert je nach Modell des Fahrtmesser"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "b4af2a85-b16d-4ddd-88a8-9e7644d81a85",
+          "subject": 2,
+          "active": true,
+          "duplicate_of": null,
+          "question": "Welche Funktion hat die Trimmung?",
+          "answers": {
+            "correct": "Anpassung der Steuerdrücke an den Flugzustand",
+            "incorrect_1": "Ausgleich des negativen Wendemoments",
+            "incorrect_2": "Einstellung des Wind-Vorhaltewinkels",
+            "incorrect_3": "Stabilisierung des Flugzeuges bei Turbulenzen"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "ba47c0af-46c7-4e83-a1ec-40e6cc798624",
+          "subject": 7,
+          "active": true,
+          "duplicate_of": null,
+          "question": "Wie können Sie bei einer Aussenlandung die Windrichtung ermitteln?",
+          "answers": {
+            "correct": "Durch das Versetzen beim Kreisen",
+            "incorrect_1": "Durch Bewegung von Bäumen, Getreide und anderen Pflanzen",
+            "incorrect_2": "Durch Vieh auf Weiden",
+            "incorrect_3": "Durch den Wetterbericht auf Ihrem Smartphone"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "cef1b15d-d922-40a0-a93b-690656114cab",
+          "subject": 9,
+          "active": true,
+          "duplicate_of": null,
+          "question": "Was bedeutet QTE?",
+          "answers": {
+            "correct": "rechtweisende Peilung des Segelflugzeuges von der Peilstation weg",
+            "incorrect_1": "rechtweisender Kurs zur Peilstation",
+            "incorrect_2": "missweisende Peilung des Segelflugzeuges von der Peilstation",
+            "incorrect_3": "missweisender Kurs zur Peilstation"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "f2631e3c-d0c1-49f4-a05e-d7e8f462bdb9",
+          "subject": 1,
+          "active": true,
+          "duplicate_of": null,
+          "question": "Welche Bedeutung hat das Abfeuern roter Feuerwerkskörper oder roter Leuchtsignale in Richtung eines Luftfahrzeugs im Flug?",
+          "answers": {
+            "correct": "Ungeachtet aller vorangegangenen Weisungen, landen Sie jetzt nicht",
+            "incorrect_1": "Weichen Sie einem anderen Flugzeug aus und bleiben Sie auf der Platzrunde",
+            "incorrect_2": "Flugplatz gefährlich, landen Sie nicht",
+            "incorrect_3": "Kehren Sie zurück zum Landen"
+          },
+          "figures": [],
+          "figure_required": false
+        }
+      ]
+    },
+    {
+      "group_id": "G143",
+      "group_key": "dc1482cd39dd8034",
+      "category": "near_duplicate",
+      "status": "review",
+      "subjects": [
+        1,
+        2,
+        8,
+        9
+      ],
+      "question_ids": [
+        "eb5d1ac3-85d9-4702-a216-841da284222a",
+        "f6d5c61b-525e-475f-af56-16382cb76277",
+        "411c2ae7-bdbb-4824-bddf-f340a4be630b",
+        "6c3d233a-522f-427a-ac38-27f4934aee98",
+        "6c1c9947-9edb-4591-9b11-311c76e258ee",
+        "5caf370e-29c0-4b5a-b64b-57648fbb2c3f",
+        "a4a58e51-9655-4099-bee9-337bbdc3a90f",
+        "4774f5d6-693d-4ab2-aeee-f7c3c434cb26",
+        "01cd8e76-4254-48ce-bfc2-10e69ac7ee0b",
+        "17a7d799-cc31-4285-9e07-38ffde973020",
+        "19b28fa0-abb2-44ad-a89f-8b7987d9298a",
+        "203fefab-aec8-4d09-a989-53ae66d842b0",
+        "263ae8f7-db7e-4986-8f7a-43670c168fbe",
+        "6657058c-8a6e-4e8c-a2fa-d1542f3ae3cb",
+        "bd3c8ea2-cd7a-4ae1-aec6-6b7492a7cddf",
+        "48f614e4-9a5d-4aa3-ba39-5f954837989c",
+        "ea9c40ca-14c2-44b3-afa6-00eb9e20c1c8"
+      ],
+      "decision": {
+        "action": "retire",
+        "keep": [
+          "01cd8e76-4254-48ce-bfc2-10e69ac7ee0b",
+          "17a7d799-cc31-4285-9e07-38ffde973020",
+          "19b28fa0-abb2-44ad-a89f-8b7987d9298a",
+          "203fefab-aec8-4d09-a989-53ae66d842b0",
+          "263ae8f7-db7e-4986-8f7a-43670c168fbe",
+          "6657058c-8a6e-4e8c-a2fa-d1542f3ae3cb",
+          "bd3c8ea2-cd7a-4ae1-aec6-6b7492a7cddf",
+          "ea9c40ca-14c2-44b3-afa6-00eb9e20c1c8"
+        ]
+      },
+      "notes": "User decision 2026-12-22 (red-flags.apkg batch 3, card by card): both grün-blink Base/Crosswind variants retired with bd3c8ea2 as keeper; Doppelkreuz 411c2ae7 -> 6657058c (double cross, no dumbbell); Werbeaufschriften 6c3d233a -> 203fefab; Dokumentation 6c1c9947 -> 17a7d799; Vorteil diff. Querruder 5caf370e -> 19b28fa0; Wann neg. Wendemoment a4a58e51 -> 01cd8e76; Einleitungsanruf 4774f5d6 -> 263ae8f7 (keeper proposed by user). 48f614e4 (Bodensignal/Hantel, 33rd red-flag card) -> ea9c40ca (same figure 7d277686.png).",
+      "questions": [
+        {
+          "id": "eb5d1ac3-85d9-4702-a216-841da284222a",
+          "subject": 1,
+          "active": false,
+          "duplicate_of": "bd3c8ea2-cd7a-4ae1-aec6-6b7492a7cddf",
+          "question": "Welche Bedeutung hat ein grünes Blinksignal, das auf ein Luftfahrzeug im Querabflug (Crosswind) gerichtet wird?",
+          "answers": {
+            "correct": "Zwecks Landung zurückkehren (Freigabe zum Landen und zum Rollen abwarten).",
+            "incorrect_1": "Anflug fortsetzen.",
+            "incorrect_2": "Landung freigegeben.",
+            "incorrect_3": "Auf diesem Flugplatz landen und zum Vorfeld rollen."
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "f6d5c61b-525e-475f-af56-16382cb76277",
+          "subject": 1,
+          "active": false,
+          "duplicate_of": "bd3c8ea2-cd7a-4ae1-aec6-6b7492a7cddf",
+          "question": "Welche Bedeutung hat ein grünes Blinksignal, das auf ein Luftfahrzeug im Queranflug (Base) gerichtet wird?",
+          "answers": {
+            "correct": "Anflug fortsetzen (Freigabe zum Landen und zum Rollen abwarten).",
+            "incorrect_1": "Landung freigegeben.",
+            "incorrect_2": "Auf diesem Flugplatz landen und zum Vorfeld rollen.",
+            "incorrect_3": "Zwecks Landung zurückkehren."
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "411c2ae7-bdbb-4824-bddf-f340a4be630b",
+          "subject": 1,
+          "active": false,
+          "duplicate_of": "6657058c-8a6e-4e8c-a2fa-d1542f3ae3cb",
+          "question": "Was bedeutet ein weisses, auf dem Signalplatz ausgelegtes Doppelkreuz?",
+          "answers": {
+            "correct": "Es herrscht Segelflugbetrieb",
+            "incorrect_1": "Flugplatz für längere Zeit geschlossen",
+            "incorrect_2": "Beim Anflug und der Landung ist besondere Vorsicht geboten",
+            "incorrect_3": "Zum Starten, Landen und Rollen dürfen nur Start- und Landebahnen bzw. Rollbahnen benutzt werden"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "6c3d233a-522f-427a-ac38-27f4934aee98",
+          "subject": 1,
+          "active": false,
+          "duplicate_of": "203fefab-aec8-4d09-a989-53ae66d842b0",
+          "question": "Unter welchen Voraussetzungen dürfen Luftfahrzeuge mit Werbeaufschriften oder anderen Beschriftungen versehen werden?",
+          "answers": {
+            "correct": "Solche Aufschriften sind zulässig, sofern sie die Sichtbarkeit der amtlichen Kennzeichen nicht beeinträchtigen und keine anderen Vorschriften verletzen.",
+            "incorrect_1": "Beschriftungen sind grundsätzlich bewilligungspflichtig.",
+            "incorrect_2": "Werbung auf Luftfahrzeugen ist nur bei gewerblichen Einsätzen erlaubt.",
+            "incorrect_3": "Werbeaufschriften sind unter keinen Umständen gestattet."
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "6c1c9947-9edb-4591-9b11-311c76e258ee",
+          "subject": 1,
+          "active": false,
+          "duplicate_of": "17a7d799-cc31-4285-9e07-38ffde973020",
+          "question": "Wie müssen Pilotinnen und Piloten ihre fliegerischen Tätigkeiten dokumentieren?",
+          "answers": {
+            "correct": "Vollständig und wahrheitsgemäss gemäss den geltenden luftrechtlichen Vorschriften",
+            "incorrect_1": "Keine der aufgeführten Antworten ist korrekt",
+            "incorrect_2": "Es bestehen keine gesetzlichen Anforderungen zur Dokumentation",
+            "incorrect_3": "Die Vorgehensweise und Erwartungen werden üblicherweise verbandsintern geregelt"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "5caf370e-29c0-4b5a-b64b-57648fbb2c3f",
+          "subject": 8,
+          "active": false,
+          "duplicate_of": "19b28fa0-abb2-44ad-a89f-8b7987d9298a",
+          "question": "Welches ist ein Vorteil des differenzierten Querruderausschlages?",
+          "answers": {
+            "correct": "Der Widerstand des nach unten ausgeschlagenen Querruders wird verringert und damit ist das negative Wendemoment kleiner",
+            "incorrect_1": "Das Verhältnis von Widerstandsbeiwert zu Auftriebsbeiwert wird erhöht",
+            "incorrect_2": "Das negative Wendemoment wird verstärkt",
+            "incorrect_3": "Der totale Auftrieb wird beim Querruderausschlag konstant gehalten"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "a4a58e51-9655-4099-bee9-337bbdc3a90f",
+          "subject": 8,
+          "active": false,
+          "duplicate_of": "01cd8e76-4254-48ce-bfc2-10e69ac7ee0b",
+          "question": "Wann wird ein negatives Wendemoment verursacht?",
+          "answers": {
+            "correct": "Beim Einleiten der Kurve",
+            "incorrect_1": "Im konstanten Kurvenflug",
+            "incorrect_2": "Beim Abfangen aus dem Stechflug",
+            "incorrect_3": "Durch Höhenruderausschläge"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "4774f5d6-693d-4ab2-aeee-f7c3c434cb26",
+          "subject": 9,
+          "active": false,
+          "duplicate_of": "263ae8f7-db7e-4986-8f7a-43670c168fbe",
+          "question": "Wie wird das Luftfahrzeug-Kennzeichen beim Einleitungsanruf übermittelt?",
+          "answers": {
+            "correct": "Vollständig mit allen Zeichen",
+            "incorrect_1": "Nur die ersten drei Zeichen",
+            "incorrect_2": "Nur die ersten beiden Zeichen",
+            "incorrect_3": "Nur die letzten beiden Zeichen"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "01cd8e76-4254-48ce-bfc2-10e69ac7ee0b",
+          "subject": 8,
+          "active": true,
+          "duplicate_of": null,
+          "question": "Was versteht man unter negativem Wendemoment?",
+          "answers": {
+            "correct": "Querruderbetätigung bewirkt durch den höheren Widerstand des nach unten ausgeschlagene Querruder eine Drehung um die Hochachse in die Gegenrichtung.",
+            "incorrect_1": "Querruderbetätigung bewirkt durch den höheren Widerstand des nach oben ausgeschlagene Querruder eine Drehung um die Hochachse in die Gegenrichtung.",
+            "incorrect_2": "Seitenruderbetätigung bewirkt an der vorauseilenden Tragfläche mehr Auftrieb und führt zu einer Rollbewegung in die Gegenrichtung.",
+            "incorrect_3": "Querruderbetätigung bewirkt durch den geringeren Widerstand des nach unten ausgeschlagene Querruder eine Drehung um die Hochachse in die gewünschte Richtung."
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "17a7d799-cc31-4285-9e07-38ffde973020",
+          "subject": 1,
+          "active": true,
+          "duplicate_of": null,
+          "question": "Ist der Inhaber einer Fluglizenz verpflichtet, seine fliegerische Tätigkeit zu dokumentieren?",
+          "answers": {
+            "correct": "Ja, alle Flüge müssen in einem persönlichen Flugbuch erfasst werden, unabhängig von ihrer Art und Zweck.",
+            "incorrect_1": "Nein, es besteht keine Verpflichtung zur Aufzeichnung von Flügen, es sei denn, es handelt sich um gewerbliche Flüge.",
+            "incorrect_2": "Nur Flüge mit Luftfahrzeugen über 2.000 kg müssen aufgezeichnet werden, Segelflüge sind davon ausgenommen.",
+            "incorrect_3": "Die Dokumentationspflicht besteht nur für Flüge, die zur Erneuerung einer Berechtigung oder zur Erfüllung von Stundenanforderungen notwendig sind."
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "19b28fa0-abb2-44ad-a89f-8b7987d9298a",
+          "subject": 2,
+          "active": true,
+          "duplicate_of": null,
+          "question": "Was versteht man unter dem Begriff \"Differentialquerruder\"?",
+          "answers": {
+            "correct": "Ein nach oben grösserer Querruderausschlag als nach unten zur Reduktion des negativen Wendemomentes",
+            "incorrect_1": "Einrichtung zur Verbesserung der Ruderwirkung im Schnellflug",
+            "incorrect_2": "Einrichtung zur Reduktion des induzierten Widerstandes",
+            "incorrect_3": "Massnahme zur Vergrösserung der Rollwendigkeit"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "203fefab-aec8-4d09-a989-53ae66d842b0",
+          "subject": 1,
+          "active": true,
+          "duplicate_of": null,
+          "question": "Ist es gestattet, ein Luftfahrzeug zu Werbezwecken mit einem Firmenlogo zu bemalen?",
+          "answers": {
+            "correct": "Ja, vorbehältlich der Bestimmungen der übrigen Bundesgesetzgebung. Hoheits- und Eintragungszeichen müssen aber in jedem Fall deutlich erkennbar bleiben.",
+            "incorrect_1": "Nein, Werbung auf Luftfahrzeugen ist generell verboten.",
+            "incorrect_2": "Ja, mit Bewilligung des Bundesamtes für Zivilluftfahrt, sofern keine politischen Zwecke verfolgt werden.",
+            "incorrect_3": "Ja, aber nur auf ganz bestimmten Teilen des Luftfahrzeuges."
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "263ae8f7-db7e-4986-8f7a-43670c168fbe",
+          "subject": 9,
+          "active": true,
+          "duplicate_of": null,
+          "question": "Was muss beim Erstellen von Funkverbindungen betreffend Rufzeichen der Bodenfunkstelle wie auch des Flugzeuges beachtet werden?",
+          "answers": {
+            "correct": "Es müssen die vollständigen Rufzeichen verwendet werden",
+            "incorrect_1": "Es dürfen bereits beim ersten Aufruf die abgekürzten Rufzeichen verwendet werden",
+            "incorrect_2": "Die Verwendung von abgekürzten Rufzeichen ist nie zulässig",
+            "incorrect_3": "Nur die Flugfunkstelle darf ihr Zeichen abkürzen"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "6657058c-8a6e-4e8c-a2fa-d1542f3ae3cb",
+          "subject": 1,
+          "active": true,
+          "duplicate_of": null,
+          "question": "Sie fliegen über einen Flugplatz. Sie sehen ein Bodensignal, das einen langen weissen Strich mit zwei kürzeren senkrecht dazu stehenden Strichen aufweist.\nWas bedeutet dieses Bodensignal?\nAnhang beachten!",
+          "answers": {
+            "correct": "Segelflugbetrieb",
+            "incorrect_1": "Rollen ist auf die vorgegebenen Rollwege beschränkt.",
+            "incorrect_2": "Rollen nicht ist auf die vorgegebenen Rollwege beschränkt.",
+            "incorrect_3": "Das kreuzen der Pistenachse im Flug ist untersagt."
+          },
+          "figures": [
+            "media/s01_6657058c-8a6e-4e8c-a2fa-d1542f3ae3cb_01_a6abd562.png"
+          ],
+          "figure_required": true
+        },
+        {
+          "id": "bd3c8ea2-cd7a-4ae1-aec6-6b7492a7cddf",
+          "subject": 1,
+          "active": true,
+          "duplicate_of": null,
+          "question": "Welche Bedeutung hat ein grün blinkendes Lichtsignal, das einem Luftfahrzeug im Flug gegeben wird?",
+          "answers": {
+            "correct": "Kehren Sie zurück zum Landen",
+            "incorrect_1": "Bewilligung zur Landung",
+            "incorrect_2": "Landen auf diesem Flugplatz und rollen Sie zur Abstellfläche",
+            "incorrect_3": "Flugplatz gefährlich, landen Sie nicht"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "48f614e4-9a5d-4aa3-ba39-5f954837989c",
+          "subject": 1,
+          "active": false,
+          "duplicate_of": "ea9c40ca-14c2-44b3-afa6-00eb9e20c1c8",
+          "question": "Was bedeutet das folgende Bodensignal, das auf einem Flugplatz ausgelegt sein kann?\nSiehe Abbildung.",
+          "answers": {
+            "correct": "Zum Starten und Landen dürfen nur Start- und Landebahnen benutzt werden; Rollbewegungen sind nicht auf Start- und Landebahnen oder Rollbahnen beschränkt.",
+            "incorrect_1": "Zum Starten, Landen und Rollen dürfen nur Start- und Landebahnen und Rollbahnen benutzt werden.",
+            "incorrect_2": "Am Flugplatz wird Segelflugbetrieb durchgeführt.",
+            "incorrect_3": "Getrennte Platzrunde für motorgetriebene Luftfahrzeuge und Segelflugzeuge. Nach dem Start und vor der Landung sind Richtungsänderungen für Motorflugzeuge nur in Pfeilrichtung, für Segelflugzeuge nur entgegengesetzt erlaubt."
+          },
+          "figures": [
+            "media/s01_48f614e4-9a5d-4aa3-ba39-5f954837989c_01_7d277686.png"
+          ],
+          "figure_required": true
+        },
+        {
+          "id": "ea9c40ca-14c2-44b3-afa6-00eb9e20c1c8",
+          "subject": 1,
+          "active": true,
+          "duplicate_of": null,
+          "question": "Sie fliegen über einen Flugplatz. Sie sehen ein Bodensignal, das die Form eines Knochen und zwei schwarze Streifen hat.\nWas bedeutet dieses Zeichen?\nAnhang beachten!",
+          "answers": {
+            "correct": "Start und Landung nur auf Pisten, das Rollen ist nicht auf die vorgegebenen Rollwege beschränkt.",
+            "incorrect_1": "Es herrscht Segelflugbetrieb.",
+            "incorrect_2": "Das Rollen ist auf die vorgegebenen Rollwege beschränkt.",
+            "incorrect_3": "Das Starten und Landen ist nicht auf die Start- und Landebahnen beschränkt."
+          },
+          "figures": [
+            "media/s01_ea9c40ca-14c2-44b3-afa6-00eb9e20c1c8_01_7d277686.png"
+          ],
+          "figure_required": true
         }
       ]
     }
