@@ -1125,7 +1125,7 @@
       "subject": 1,
       "question": "Ist für einen Flug nach Sichtflugregeln (VFR) im Luftraum G ein bestimmter Wolkenabstand vorgeschrieben?",
       "answers": {
-        "correct": "Nein, sofern das Luftfahrzeug weniger als 300 m AGL oder mit eingeschaltetem Transponder fliegt. Das Luftfahrzeug darf aber die Wolken nicht berühren.",
+        "correct": "Nein, sofern das Luftfahrzeug weniger als 600 m AGL oder mit eingeschaltetem Transponder fliegt. Das Luftfahrzeug darf aber die Wolken nicht berühren.",
         "incorrect_1": "Ja, mindestens 1,5 km in waagerechter Richtung",
         "incorrect_2": "Ja, mindestens 1,5 NM in waagerechter Richtung",
         "incorrect_3": "Ja, mindestens 1,5 km in waagerechter Richtung und mindestens 1000 ft in senkrechter Richtung"
