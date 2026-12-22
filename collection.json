@@ -20389,7 +20389,7 @@
     {
       "id": "4f6d3e40-7310-4b52-9686-5348e2f98479",
       "subject": 8,
-      "question": "Wie wird der Luftwiderstand eines dem Luftstrom ausgesetzten Körpers, wenn dessen grösster, senkrecht zur Strömung stehender Querschnitt 3 x vergrössert wird?",
+      "question": "Wie wird der Luftwiderstand eines dem Luftstrom ausgesetzten Körpers, wenn dessen grösste, senkrecht zur Strömung stehende Querschnittsfläche 3 x vergrössert wird?",
       "answers": {
         "correct": "3 mal grösser",
         "incorrect_1": "9 mal grösser",
