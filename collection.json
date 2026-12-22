@@ -23365,10 +23365,10 @@
       "subject": 9,
       "question": "Was bedeutet der Ausdruck QDM?",
       "answers": {
-        "correct": "Missweisende Peilung",
+        "correct": "Missweisende Peilung zur Station",
         "incorrect_1": "Rechtweisender Steuerkurs",
         "incorrect_2": "Luftdruck auf Meereshöhe",
-        "incorrect_3": "Missweisender Steuerkurs"
+        "incorrect_3": "Missweisende Peilung von der Station"
       },
       "figures": [],
       "figure_required": false,
@@ -23973,10 +23973,10 @@
       "subject": 9,
       "question": "Was bedeutet der Ausdruck QDR?",
       "answers": {
-        "correct": "Missweisende Peilung",
+        "correct": "Missweisende Peilung von der Station",
         "incorrect_1": "Rechtweisende Richtung",
         "incorrect_2": "Luftdruck auf Flugplatzhöhe",
-        "incorrect_3": "Höhe über Grund"
+        "incorrect_3": "Missweisende Peilung zur Station"
       },
       "figures": [],
       "figure_required": false,
