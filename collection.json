@@ -15063,10 +15063,10 @@
       "subject": 6,
       "question": "Welcher der hier aufgeführten Massstäbe ist der grösste?",
       "answers": {
-        "correct": "01:10",
+        "incorrect_3": "1:10",
         "incorrect_1": "1:250'000",
         "incorrect_2": "3.513888889",
-        "incorrect_3": "1 cm entspricht 5 km"
+        "correct": "1 cm entspricht 5 km"
       },
       "figures": [],
       "figure_required": false,
