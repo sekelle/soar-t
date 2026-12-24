@@ -33,14 +33,14 @@
     "instructions": "Edit decision only. This file is a review worklist; collection.json controls builds. For action=retire, set keep to the UUID that should remain active."
   },
   "summary": {
-    "groups": 143,
-    "questions_referenced": 339,
+    "groups": 146,
+    "questions_referenced": 518,
     "by_category": {
       "content_review": 1,
       "exact_duplicate_cross_subject": 27,
       "exact_duplicate_same_subject": 2,
       "figure_sibling": 3,
-      "near_duplicate": 15,
+      "near_duplicate": 16,
       "punctuation_variant_duplicate": 2,
       "same_answer_set_cross_subject": 6,
       "same_answer_set_same_subject": 52,
@@ -51,7 +51,7 @@
       "no_action": 4,
       "partially_resolved": 1,
       "resolved_retired": 3,
-      "review": 134
+      "review": 135
     }
   },
   "groups": [
@@ -8694,6 +8694,3486 @@
             "media/s01_ea9c40ca-14c2-44b3-afa6-00eb9e20c1c8_01_7d277686.png"
           ],
           "figure_required": true
+        }
+      ]
+    },
+    {
+      "group_id": "G144",
+      "group_key": "ae4e2f8d6fc1bf17",
+      "category": "near_duplicate",
+      "status": "review",
+      "subjects": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "question_ids": [
+        "0c8157f7-ff00-44d5-9ce9-1a5984f7f2c0",
+        "10892d88-db36-41f8-82f0-7b2dd5886579",
+        "162805c3-59f9-4b7f-8522-44580a9db633",
+        "231c912a-73a9-40be-a73a-ba3b238cae9f",
+        "23b4a484-8790-412a-a56f-d5add2ad12ec",
+        "254179bc-2294-40da-8d42-6b29e9768837",
+        "32851841-c0ca-4a5a-a836-2644f979f4e5",
+        "3659338c-6ca8-4f3b-9267-461b38b73ca7",
+        "44cffa4c-5bf8-4905-b7f8-be93ad1f717b",
+        "48758431-53d4-42ec-8731-d0757cc5c25b",
+        "4f4dcc45-a6e5-4434-9b54-f25ca0f6f1db",
+        "515e6c87-880c-45ff-823a-ab80e692c35c",
+        "54991e44-509a-4726-8fc0-cd421fd01bba",
+        "55028b10-165d-4c1a-acfa-dd7c657b9755",
+        "56652842-aa80-4823-8661-47c2b5d03606",
+        "58ad2057-c0b5-4d2c-8f5a-e5d8b711a902",
+        "6918672c-168f-4eea-965e-7b29e5bfa402",
+        "6b707c47-ba5e-45a4-aa6a-a5f11f2fab29",
+        "6d82aa8c-89b2-4dca-ba5f-4326d0a9d5db",
+        "70f0fc32-13a7-40f8-a2e1-5f9e7c9f7a40",
+        "72b408e9-4355-4d3d-bcee-27fbc5c2bebc",
+        "748e6a6a-a1f7-40ce-a018-3b4363d000ce",
+        "74d228bd-d284-4aec-9d4b-a02475d23ba5",
+        "77d9d7f5-c452-4823-b951-28d78857a801",
+        "7879fbd4-0614-4334-8ed1-995183e475a8",
+        "7e2a5993-0447-4f79-bf7e-4e0337a8bf7b",
+        "865aeadc-b547-470b-9d0b-6b921550f833",
+        "87bafc2a-f52b-4840-a8c2-e21a908fe2aa",
+        "880ef4ca-558b-49f3-9f30-250872f6089d",
+        "8e807108-b041-4ffc-b3f4-9b4594994b49",
+        "91138ff2-1798-41bc-a869-958fe04dc9fa",
+        "92d3519a-7093-45bc-9b2d-469a727f1d28",
+        "9471db07-fab7-418f-bff8-201a50e9857d",
+        "94873bef-48b5-4f6a-a6ab-7d92db84169e",
+        "95a6c979-56d9-4d1d-8699-1e7706dfd478",
+        "96677e8a-41a6-4dd8-a1f3-f07c27a41d3b",
+        "9943c9ed-9c99-405a-acd2-1c92d5f9a556",
+        "9bf3f198-f7de-4519-ad06-ad2f8efb65ac",
+        "9e013874-c0aa-4af6-9ca9-79a85413d193",
+        "a1e6ddd2-a73d-4e02-b777-374b6a6088c7",
+        "a472d657-9561-440e-bb3a-c18aae152a15",
+        "a4c8c351-e341-4e2a-9626-342efef114a9",
+        "a5817c1e-1eeb-4bc3-8767-9949d26b02ac",
+        "a705316e-e7a7-4d6d-acc7-0abbbb170f7c",
+        "a9a2b279-8527-462c-98db-42466e419a18",
+        "aa879fc8-74c2-4eb8-9da0-4375d8194a69",
+        "aff38e7d-7898-41e0-a4ec-b1383bc701eb",
+        "b2607b3e-c35f-4102-9a96-bddb3213217b",
+        "b2f3a3b1-062d-4b58-8ca5-9e60d242a758",
+        "bb1c11cd-ad71-4051-a79b-b8e7775da872",
+        "c13283c6-628b-47f6-854b-b9e96dac788b",
+        "c59cd6a5-eb87-44c0-9e3d-69c8b22aa65b",
+        "c6e21675-6361-4eb7-adb2-1de58e83cc8d",
+        "c6f6424e-91bd-4dfd-9548-625cd20da3d4",
+        "c76b3b31-4eea-4ec6-9a26-fd79faca8b49",
+        "c78822fb-5771-46e6-92b5-ceb4939715bd",
+        "cde5d55a-d91c-457c-89ef-f1ea83f1fa74",
+        "cf15d4ba-09a8-4540-b103-2430b982f39e",
+        "d11f3fb1-e67d-4fed-a2d2-861a4ce49e56",
+        "d18b2884-bca9-490c-ae2a-f7185984a71b",
+        "d329cb71-3a9a-49ef-98c9-0f07d9f04fcb",
+        "d45d415a-e27b-46b0-9523-4ff13e01b451",
+        "d7073657-1f0e-4538-873a-b02ce40c49ce",
+        "da0ab925-8912-4989-9047-69894507eaa9",
+        "db8b8967-5ff6-45ef-b9a2-eef1f85fdbeb",
+        "dcfbbea5-1041-4b84-81b4-f4cdd0a94f7e",
+        "e4440197-7a8b-4b84-86fc-ffb8452506c8",
+        "e47e3669-ff7d-44b8-a74f-87ff90d1f5ce",
+        "eec7f8c4-1934-4122-9a94-3d5596351610",
+        "ef3881f2-82c7-453b-940e-bcc4a1f2f94d",
+        "efafede9-fcb2-413c-965d-7066dfce8442",
+        "f287a1de-ab18-4f1e-b5a8-22385da9bbe3",
+        "f2e7f6dc-8039-44be-988b-c05b8e1043fc",
+        "f452e6dd-ac8f-4011-b867-e05aa5997e8a",
+        "f580a796-b859-4655-8704-0e340f2e1e3e",
+        "f68ca390-1c95-414b-b60c-0ab6b5c7bc84",
+        "f79e6452-5729-45f8-b278-dd6b0a77a32e",
+        "fbdea59e-0d16-4a1b-bb2c-9ffdd27824a6",
+        "fc801121-1bdd-4acc-ad5b-ff17893f89ca",
+        "00b4d3c8-f489-41bf-892c-9c7aac5734f1",
+        "0333dd90-a44b-4a27-9cac-830d1ac2f638",
+        "046c259a-ed3a-4e0e-a671-cada36589e80",
+        "093b24cf-2e4d-4466-9c05-a83ca7b9ae1b",
+        "0c65459c-f5c3-4e48-8bf4-482dd41e2e07",
+        "0cacb845-9244-4c9f-bd9a-6f0aa63aa158",
+        "0e17557e-8dc6-4db0-a9ff-e346cbca5df8",
+        "16e8b946-d9d9-426a-9438-284a6219cc58",
+        "1b5da31f-cf61-4065-bef6-9c11284cfc6a",
+        "1bdf7e18-65e2-4f22-9975-4c844e2e4743",
+        "20080325-1a16-43a3-98a5-7bbf17119948",
+        "258423ca-16e2-43f2-9cd2-65cabc0896a3",
+        "27e42316-5973-445f-8b24-04f99ce1f2c9",
+        "2866a158-2a20-44c7-b0b1-2988c4c3f44c",
+        "30bc1763-a31a-47b8-989c-c82754417af8",
+        "3689016c-b0e8-4234-8f0a-1f0fc95d00f0",
+        "37130048-42e8-4958-8613-fd786a7743cd",
+        "3937fc82-1eb1-4f68-ac0e-8ae1b6af4cab",
+        "405e8f8f-8b75-4269-9fb1-0a74690594a2",
+        "4326d31e-05d0-4245-862e-6d87199e24ab",
+        "455e11c4-136d-40f7-9f9e-0b7487d6b324",
+        "4770dc4b-8e9a-4a95-a1c8-b37359acd030",
+        "49deb8e2-2c98-4db5-a069-84824c3e0597",
+        "4b0b11ca-2071-4f87-aa42-5a5a87ffd908",
+        "4d8f03ed-5172-465a-a487-4d2dc28f3ea8",
+        "51e411fd-daec-4806-bbfb-291d3c8a3d55",
+        "5293867b-3a2d-49cb-b5e3-e4f585d1dd42",
+        "56b73dc5-5d45-412d-b9bd-3527e925d4a0",
+        "5a23c989-c3f1-478d-ad12-0f1a7fab8d47",
+        "5b57bff2-7825-4e95-82b5-4bd4391cacad",
+        "5b9d8631-e1f0-4fdb-a99f-f95332d5ed85",
+        "61a3cc3f-9e4f-400a-adff-d04b9b7bd5ed",
+        "6348f0b3-943e-42fb-9bfe-1bacaaf674ad",
+        "63fcd9e6-146e-40d1-baa0-ed97f865b910",
+        "68bb8347-9360-47ac-a39b-2a442c466763",
+        "6ed8ef04-2199-42cd-8f92-031869c72204",
+        "6fea8e19-bc53-4dc9-886a-aeede77a0f75",
+        "700aae7b-263f-4fbc-a176-ca625bc476e9",
+        "7b72bce4-887d-4182-a098-80286d058a65",
+        "7d38b71f-8d65-4ec7-bfbd-f8d86726999d",
+        "800a80f1-da6c-4aaa-9a56-1a330ed47e97",
+        "8bc932ed-f0c9-4cbc-a215-d71459f71c52",
+        "8fe12bcc-8451-43f3-a703-bf82491cbc98",
+        "918a4bb4-04d7-406f-9668-90e767b7f047",
+        "9bcfbadd-8a16-42ea-8a68-0ce68ccc37b5",
+        "aa9c6084-4993-406f-b88c-67b9737901a7",
+        "ac165c2f-63a2-4f85-8649-e42e766340a1",
+        "b06c0b75-d28b-46c9-b98e-3613edfdc011",
+        "b4d5a0b9-6055-4338-bca2-72db9f3d10f0",
+        "b9bbb7af-168e-4500-8782-3e40cc35041b",
+        "c7bfa3b9-d240-4cad-80e2-96069ee24a46",
+        "cbb645c2-5b2e-44b3-a1c5-3c82bc850ffe",
+        "cc3fad6d-3bb6-403f-9723-34111f9a433e",
+        "e806e6bd-7e97-4984-84a9-ed11b6c6c8ae",
+        "eb2bcc82-903e-4be8-97e7-96aeea7a3b74",
+        "efc560bd-44ac-49b0-b892-e2b31e0c9dc0",
+        "f0d55321-59d4-4f18-9e3c-142880ca1e6b",
+        "f0edc060-d532-4aea-b5b8-417323d94180",
+        "f35acc71-19f7-485f-b895-19cde90b9202"
+      ],
+      "decision": {
+        "action": "retire",
+        "keep": [
+          "00b4d3c8-f489-41bf-892c-9c7aac5734f1",
+          "0333dd90-a44b-4a27-9cac-830d1ac2f638",
+          "046c259a-ed3a-4e0e-a671-cada36589e80",
+          "093b24cf-2e4d-4466-9c05-a83ca7b9ae1b",
+          "0c65459c-f5c3-4e48-8bf4-482dd41e2e07",
+          "0cacb845-9244-4c9f-bd9a-6f0aa63aa158",
+          "0e17557e-8dc6-4db0-a9ff-e346cbca5df8",
+          "16e8b946-d9d9-426a-9438-284a6219cc58",
+          "1b5da31f-cf61-4065-bef6-9c11284cfc6a",
+          "1bdf7e18-65e2-4f22-9975-4c844e2e4743",
+          "20080325-1a16-43a3-98a5-7bbf17119948",
+          "258423ca-16e2-43f2-9cd2-65cabc0896a3",
+          "27e42316-5973-445f-8b24-04f99ce1f2c9",
+          "2866a158-2a20-44c7-b0b1-2988c4c3f44c",
+          "30bc1763-a31a-47b8-989c-c82754417af8",
+          "3689016c-b0e8-4234-8f0a-1f0fc95d00f0",
+          "37130048-42e8-4958-8613-fd786a7743cd",
+          "3937fc82-1eb1-4f68-ac0e-8ae1b6af4cab",
+          "405e8f8f-8b75-4269-9fb1-0a74690594a2",
+          "4326d31e-05d0-4245-862e-6d87199e24ab",
+          "455e11c4-136d-40f7-9f9e-0b7487d6b324",
+          "4770dc4b-8e9a-4a95-a1c8-b37359acd030",
+          "49deb8e2-2c98-4db5-a069-84824c3e0597",
+          "4b0b11ca-2071-4f87-aa42-5a5a87ffd908",
+          "4d8f03ed-5172-465a-a487-4d2dc28f3ea8",
+          "51e411fd-daec-4806-bbfb-291d3c8a3d55",
+          "5293867b-3a2d-49cb-b5e3-e4f585d1dd42",
+          "56b73dc5-5d45-412d-b9bd-3527e925d4a0",
+          "5a23c989-c3f1-478d-ad12-0f1a7fab8d47",
+          "5b57bff2-7825-4e95-82b5-4bd4391cacad",
+          "5b9d8631-e1f0-4fdb-a99f-f95332d5ed85",
+          "61a3cc3f-9e4f-400a-adff-d04b9b7bd5ed",
+          "6348f0b3-943e-42fb-9bfe-1bacaaf674ad",
+          "63fcd9e6-146e-40d1-baa0-ed97f865b910",
+          "68bb8347-9360-47ac-a39b-2a442c466763",
+          "6ed8ef04-2199-42cd-8f92-031869c72204",
+          "6fea8e19-bc53-4dc9-886a-aeede77a0f75",
+          "700aae7b-263f-4fbc-a176-ca625bc476e9",
+          "7b72bce4-887d-4182-a098-80286d058a65",
+          "7d38b71f-8d65-4ec7-bfbd-f8d86726999d",
+          "800a80f1-da6c-4aaa-9a56-1a330ed47e97",
+          "8bc932ed-f0c9-4cbc-a215-d71459f71c52",
+          "8fe12bcc-8451-43f3-a703-bf82491cbc98",
+          "918a4bb4-04d7-406f-9668-90e767b7f047",
+          "9bcfbadd-8a16-42ea-8a68-0ce68ccc37b5",
+          "aa9c6084-4993-406f-b88c-67b9737901a7",
+          "ac165c2f-63a2-4f85-8649-e42e766340a1",
+          "b06c0b75-d28b-46c9-b98e-3613edfdc011",
+          "b4d5a0b9-6055-4338-bca2-72db9f3d10f0",
+          "b9bbb7af-168e-4500-8782-3e40cc35041b",
+          "c7bfa3b9-d240-4cad-80e2-96069ee24a46",
+          "cbb645c2-5b2e-44b3-a1c5-3c82bc850ffe",
+          "cc3fad6d-3bb6-403f-9723-34111f9a433e",
+          "e806e6bd-7e97-4984-84a9-ed11b6c6c8ae",
+          "eb2bcc82-903e-4be8-97e7-96aeea7a3b74",
+          "efc560bd-44ac-49b0-b892-e2b31e0c9dc0",
+          "f0d55321-59d4-4f18-9e3c-142880ca1e6b",
+          "f0edc060-d532-4aea-b5b8-417323d94180",
+          "f35acc71-19f7-485f-b895-19cde90b9202"
+        ]
+      },
+      "notes": "User decision 2026-12-24 (red-flags.apkg round 2, batch A, all confirmed; corrections by user: fc801121 -> e806e6bd, db8b8967 -> 68bb8347).",
+      "questions": [
+        {
+          "id": "0c8157f7-ff00-44d5-9ce9-1a5984f7f2c0",
+          "subject": 1,
+          "active": false,
+          "duplicate_of": "5b57bff2-7825-4e95-82b5-4bd4391cacad",
+          "question": "Wofür steht die Abkürzung ATIS?",
+          "answers": {
+            "correct": "Automatic Terminal Information Service",
+            "incorrect_1": "Aerodrome Terminal Information Service",
+            "incorrect_2": "Aerodrome Technical Information Service",
+            "incorrect_3": "Automatic Terminal Information Station"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "10892d88-db36-41f8-82f0-7b2dd5886579",
+          "subject": 9,
+          "active": false,
+          "duplicate_of": "0e17557e-8dc6-4db0-a9ff-e346cbca5df8",
+          "question": "Das Flugzeug HB-KDM wird angewiesen, die Frequenz 128.525 MHz, auf welcher das ATIS ausgestrahlt wird, abzuhören. Wie wird diese Anweisung quittiert?",
+          "answers": {
+            "correct": "Monitor 128.525, HB-KDM",
+            "incorrect_1": "Standby on 128.525, HB-KDM",
+            "incorrect_2": "Contact 128.525, HB-KDM",
+            "incorrect_3": "Maintain 128.525, HB-KDM"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "162805c3-59f9-4b7f-8522-44580a9db633",
+          "subject": 9,
+          "active": false,
+          "duplicate_of": "1bdf7e18-65e2-4f22-9975-4c844e2e4743",
+          "question": "Wo liegt das VHF-COM-Band?",
+          "answers": {
+            "correct": "118 MHz - 137 MHz",
+            "incorrect_1": "108 MHz - 118 MHz",
+            "incorrect_2": "100 MHz - 118 MHz",
+            "incorrect_3": "121 MHz - 137 MHz"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "231c912a-73a9-40be-a73a-ba3b238cae9f",
+          "subject": 5,
+          "active": false,
+          "duplicate_of": "6fea8e19-bc53-4dc9-886a-aeede77a0f75",
+          "question": "Sie stellen Ihren Höhenmesser auf QNH.\nWelche Höhe zeigt er Ihnen nun an?",
+          "answers": {
+            "correct": "Höhe über MSL",
+            "incorrect_1": "Höhe über GND",
+            "incorrect_2": "Höhe über Standarddruck",
+            "incorrect_3": "Höhe in Flight Levels"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "23b4a484-8790-412a-a56f-d5add2ad12ec",
+          "subject": 5,
+          "active": false,
+          "duplicate_of": "0cacb845-9244-4c9f-bd9a-6f0aa63aa158",
+          "question": "Wie gross ist der trockenadiabatische Temperaturgradient?",
+          "answers": {
+            "correct": "1,0°C / 100 m",
+            "incorrect_1": "0,65°C / 100 m",
+            "incorrect_2": "1,0°C / 100 ft",
+            "incorrect_3": "1,0°C / 1000 ft"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "254179bc-2294-40da-8d42-6b29e9768837",
+          "subject": 6,
+          "active": false,
+          "duplicate_of": "4326d31e-05d0-4245-862e-6d87199e24ab",
+          "question": "Im Segelflugzeug wird der Kompass durch Metallteile und elektrische Geräte abgelenkt. Wie nennt man diese Abweichung?",
+          "answers": {
+            "correct": "Deviation",
+            "incorrect_1": "Inklination",
+            "incorrect_2": "Variation",
+            "incorrect_3": "Nordfehler"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "32851841-c0ca-4a5a-a836-2644f979f4e5",
+          "subject": 4,
+          "active": false,
+          "duplicate_of": "20080325-1a16-43a3-98a5-7bbf17119948",
+          "question": "Wie viel Alkohol baut sich bei einem Erwachsenen ungefähr pro Stunde ab?",
+          "answers": {
+            "correct": "0,1 Promille",
+            "incorrect_1": "0,3 Promille",
+            "incorrect_2": "1,0 Promille",
+            "incorrect_3": "3,0 Promille"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "3659338c-6ca8-4f3b-9267-461b38b73ca7",
+          "subject": 5,
+          "active": false,
+          "duplicate_of": "0333dd90-a44b-4a27-9cac-830d1ac2f638",
+          "question": "Was ist der Standardluftdruck laut ISA?",
+          "answers": {
+            "correct": "1013,25 hPa",
+            "incorrect_1": "29.92 hPa",
+            "incorrect_2": "1013,25 Hg",
+            "incorrect_3": "1000,00 hPa"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "44cffa4c-5bf8-4905-b7f8-be93ad1f717b",
+          "subject": 3,
+          "active": false,
+          "duplicate_of": "56b73dc5-5d45-412d-b9bd-3527e925d4a0",
+          "question": "Welche Schwerpunktlage ist bei einem Segelflugzeug gefährlich und muss vermieden werden?",
+          "answers": {
+            "correct": "Weit hinten",
+            "incorrect_1": "Weit vorne",
+            "incorrect_2": "Hoch",
+            "incorrect_3": "Unterhalb der Profilsehne"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "48758431-53d4-42ec-8731-d0757cc5c25b",
+          "subject": 8,
+          "active": false,
+          "duplicate_of": "c7bfa3b9-d240-4cad-80e2-96069ee24a46",
+          "question": "Wo findet man Über- und wo Unterdruck an einer Tragfläche in einer normalen Fluglage?",
+          "answers": {
+            "correct": "Oberseite: Unterdruck & Unterseite: Überdruck",
+            "incorrect_1": "Oberseite: Überdruck & Unterseite: Unterdruck",
+            "incorrect_2": "Oberseite: Überdruck & Unterseite: Überdruck",
+            "incorrect_3": "Oberseite: Unterdruck & Unterseite: Unterdruck"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "4f4dcc45-a6e5-4434-9b54-f25ca0f6f1db",
+          "subject": 2,
+          "active": false,
+          "duplicate_of": "4770dc4b-8e9a-4a95-a1c8-b37359acd030",
+          "question": "Welches Bordinstrument ist an das Staurohr angeschlossen?",
+          "answers": {
+            "correct": "Fahrtmesser",
+            "incorrect_1": "Variometer",
+            "incorrect_2": "Magnetkompass",
+            "incorrect_3": "Höhenmesser"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "515e6c87-880c-45ff-823a-ab80e692c35c",
+          "subject": 2,
+          "active": false,
+          "duplicate_of": "56b73dc5-5d45-412d-b9bd-3527e925d4a0",
+          "question": "Welche Schwerpunktlage ist bei einem Segelflugzeug am gefährlichsten?",
+          "answers": {
+            "correct": "zu weit hinten",
+            "incorrect_1": "zu weit vorne",
+            "incorrect_2": "zu tief",
+            "incorrect_3": "zu hoch"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "54991e44-509a-4726-8fc0-cd421fd01bba",
+          "subject": 2,
+          "active": false,
+          "duplicate_of": "16e8b946-d9d9-426a-9438-284a6219cc58",
+          "question": "Welche Bedeutung hat der weisse Bogen am Fahrtmesser?",
+          "answers": {
+            "correct": "Geschwindigkeitsbereich für positive Wölbklappenstellungen",
+            "incorrect_1": "Geschwindigkeitsbereich in ruhiger Luft",
+            "incorrect_2": "Geschwindigkeitsbereich in böiger Luft",
+            "incorrect_3": "Gefahrenbereich, der nicht überschritten werden darf"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "55028b10-165d-4c1a-acfa-dd7c657b9755",
+          "subject": 2,
+          "active": false,
+          "duplicate_of": "1b5da31f-cf61-4065-bef6-9c11284cfc6a",
+          "question": "Was zeigt die Libelle im Kurvenflug?",
+          "answers": {
+            "correct": "Die Richtung des Scheinlots",
+            "incorrect_1": "Die Querlage",
+            "incorrect_2": "Die Längsneigung des Flugzeuges",
+            "incorrect_3": "Die seitliche Beschleunigung"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "56652842-aa80-4823-8661-47c2b5d03606",
+          "subject": 2,
+          "active": false,
+          "duplicate_of": "918a4bb4-04d7-406f-9668-90e767b7f047",
+          "question": "Durch welches Ruder wird eine Bewegung um die Längsachse primär eingeleitet?",
+          "answers": {
+            "correct": "Das Querruder",
+            "incorrect_1": "Das Seitenruder",
+            "incorrect_2": "Das Höhenruder",
+            "incorrect_3": "Das Trimmruder"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "58ad2057-c0b5-4d2c-8f5a-e5d8b711a902",
+          "subject": 9,
+          "active": false,
+          "duplicate_of": "800a80f1-da6c-4aaa-9a56-1a330ed47e97",
+          "question": "Was beeinflusst die Empfangsqualität der UKW (Flugfunkfrequenzen)?",
+          "answers": {
+            "correct": "Flughöhe und topographische Verhältnisse",
+            "incorrect_1": "Gewitter",
+            "incorrect_2": "Atmosphärische Störungen",
+            "incorrect_3": "Tag- und Nachteffekt"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "6918672c-168f-4eea-965e-7b29e5bfa402",
+          "subject": 2,
+          "active": false,
+          "duplicate_of": "cc3fad6d-3bb6-403f-9723-34111f9a433e",
+          "question": "Was bedeutet das gelbe Dreieck auf dem Geschwindigkeitsmesser?",
+          "answers": {
+            "correct": "Empfohlene Landeanfluggeschwindigkeit bei ruhiger Luft",
+            "incorrect_1": "Maximal zulässige Geschwindigkeit bei ruhiger Luft",
+            "incorrect_2": "Abrissgeschwindigkeit",
+            "incorrect_3": "Geschwindigkeit für das geringste Sinken"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "6b707c47-ba5e-45a4-aa6a-a5f11f2fab29",
+          "subject": 2,
+          "active": false,
+          "duplicate_of": "49deb8e2-2c98-4db5-a069-84824c3e0597",
+          "question": "Die im Beladeplan angegebene Mindestzuladung wird nicht erreicht. Welche Massnahme ist einzuleiten?",
+          "answers": {
+            "correct": "Fehlende Zuladung durch Ballast ergänzen",
+            "incorrect_1": "Einstellwinkel des Höhenruders verkleinern",
+            "incorrect_2": "Trimmhebel auf \"kopflastig\" stellen",
+            "incorrect_3": "Sitzposition des Piloten durch Rückenkissen verschieben"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "6d82aa8c-89b2-4dca-ba5f-4326d0a9d5db",
+          "subject": 3,
+          "active": false,
+          "duplicate_of": "68bb8347-9360-47ac-a39b-2a442c466763",
+          "question": "Wie muss sich ein Luftfahrzeugführer verhalten, wenn er mit seinem Segelflugzeug in starke Turbulenzen kommt?",
+          "answers": {
+            "correct": "Er muss die Geschwindigkeit seines Flugzeuges im grünen Bereich des Fahrtmessers halten.",
+            "incorrect_1": "Er muss die Geschwindigkeit seines Flugzeuges im gelben Bereich des Fahrtmessers halten.",
+            "incorrect_2": "Er muss seine Geschwindigkeit auf die Geschwindigkeit des besten Gleitens verringern.",
+            "incorrect_3": "Er muss die Turbulenzen mit vollen Ruderausschlägen ausgleichen."
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "70f0fc32-13a7-40f8-a2e1-5f9e7c9f7a40",
+          "subject": 3,
+          "active": false,
+          "duplicate_of": "aa9c6084-4993-406f-b88c-67b9737901a7",
+          "question": "Die resultierende Gewichtskraft eines Luftfahrzeuges wirkt vertikal durch den...",
+          "answers": {
+            "correct": "Schwerpunkt.",
+            "incorrect_1": "Staupunkt.",
+            "incorrect_2": "Druckpunkt.",
+            "incorrect_3": "Neutralpunkt."
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "72b408e9-4355-4d3d-bcee-27fbc5c2bebc",
+          "subject": 6,
+          "active": false,
+          "duplicate_of": "b4d5a0b9-6055-4338-bca2-72db9f3d10f0",
+          "question": "Wie nennt man die Linie mit der Ortsmissweisung 0 Grad?",
+          "answers": {
+            "correct": "Agone",
+            "incorrect_1": "Isogone",
+            "incorrect_2": "Isokline",
+            "incorrect_3": "Akline"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "748e6a6a-a1f7-40ce-a018-3b4363d000ce",
+          "subject": 9,
+          "active": false,
+          "duplicate_of": "63fcd9e6-146e-40d1-baa0-ed97f865b910",
+          "question": "Was ist die Abkürzung für ein Gefahrengebiet?",
+          "answers": {
+            "correct": "LS-D",
+            "incorrect_1": "LS-R",
+            "incorrect_2": "LS-P",
+            "incorrect_3": "LS-Z"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "74d228bd-d284-4aec-9d4b-a02475d23ba5",
+          "subject": 8,
+          "active": false,
+          "duplicate_of": "c7bfa3b9-d240-4cad-80e2-96069ee24a46",
+          "question": "Welche Druckverhältnisse treffen für ein Flügelprofil im normalen Flug zu?",
+          "answers": {
+            "correct": "Unterdruck Oberseite, Überdruck Unterseite",
+            "incorrect_1": "Überdruck Oberseite, Unterdruck Unterseite",
+            "incorrect_2": "Unterdruck an beiden Seiten",
+            "incorrect_3": "Überdruck an beiden Seiten"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "77d9d7f5-c452-4823-b951-28d78857a801",
+          "subject": 6,
+          "active": false,
+          "duplicate_of": "4326d31e-05d0-4245-862e-6d87199e24ab",
+          "question": "Wie nennt man den Kompassfehler, der durch Magnetfelder und Metallteile des Luftfahrzeuges entsteht?",
+          "answers": {
+            "correct": "Deviation",
+            "incorrect_1": "Inklination",
+            "incorrect_2": "Isogone",
+            "incorrect_3": "Agone"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "7879fbd4-0614-4334-8ed1-995183e475a8",
+          "subject": 1,
+          "active": false,
+          "duplicate_of": "405e8f8f-8b75-4269-9fb1-0a74690594a2",
+          "question": "Was bedeutet eine Folge von Leuchtgeschossen, die in Abständen von 10 Sekunden abgefeuert werden und sich in rote und grüne Sterne zerlegt?",
+          "answers": {
+            "correct": "Dass sich ein Luftfahrzeug in einem Gefahrengebiet aufhält, unbefugt in ein Gebiet mit Flugbeschränkung oder in ein Luftsperrgebiet geflogen ist.",
+            "incorrect_1": "Ein Notsignal",
+            "incorrect_2": "Ein Dringlichkeitssignal",
+            "incorrect_3": "Dass ein Luftfahrzeug ein militärisches Manöver überfliegt. Die Signale haben keine weitere Bedeutung."
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "7e2a5993-0447-4f79-bf7e-4e0337a8bf7b",
+          "subject": 2,
+          "active": false,
+          "duplicate_of": "cbb645c2-5b2e-44b3-a1c5-3c82bc850ffe",
+          "question": "Wodurch entsteht bei einem normalen einplätzigen Segelflugzeug eine Verschiebung des Schwerpunktes?",
+          "answers": {
+            "correct": "Durch das Ändern der Zuladung",
+            "incorrect_1": "Durch Verstellen der Trimmung",
+            "incorrect_2": "Durch eine Einstellwinkeländerung",
+            "incorrect_3": "Durch eine Anstellwinkeländerung"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "865aeadc-b547-470b-9d0b-6b921550f833",
+          "subject": 6,
+          "active": false,
+          "duplicate_of": "093b24cf-2e4d-4466-9c05-a83ca7b9ae1b",
+          "question": "Was versteht man unter der Abkürzung kt in der Luftfahrt?",
+          "answers": {
+            "correct": "NM/h",
+            "incorrect_1": "ML/h",
+            "incorrect_2": "km/h",
+            "incorrect_3": "m/h"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "87bafc2a-f52b-4840-a8c2-e21a908fe2aa",
+          "subject": 9,
+          "active": false,
+          "duplicate_of": "5a23c989-c3f1-478d-ad12-0f1a7fab8d47",
+          "question": "Wie lautet das Dringlichkeitssignal?",
+          "answers": {
+            "correct": "PAN PAN",
+            "incorrect_1": "MAYDAY",
+            "incorrect_2": "Security",
+            "incorrect_3": "Distress traffic"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "880ef4ca-558b-49f3-9f30-250872f6089d",
+          "subject": 9,
+          "active": false,
+          "duplicate_of": "1bdf7e18-65e2-4f22-9975-4c844e2e4743",
+          "question": "Zu welchem Frequenzband gehören die Sprechfunkfrequenzen 118.000 bis 136,975 MHz?",
+          "answers": {
+            "correct": "UKW / VHF",
+            "incorrect_1": "LW / LF",
+            "incorrect_2": "KW / HF",
+            "incorrect_3": "MW / MF"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "8e807108-b041-4ffc-b3f4-9b4594994b49",
+          "subject": 2,
+          "active": false,
+          "duplicate_of": "8bc932ed-f0c9-4cbc-a215-d71459f71c52",
+          "question": "Was wird mit dem Pitot-Rohr gemessen?",
+          "answers": {
+            "correct": "Gesamtdruck",
+            "incorrect_1": "Unterdruck",
+            "incorrect_2": "Statischer Druck",
+            "incorrect_3": "Überdruck"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "91138ff2-1798-41bc-a869-958fe04dc9fa",
+          "subject": 3,
+          "active": false,
+          "duplicate_of": "b06c0b75-d28b-46c9-b98e-3613edfdc011",
+          "question": "Was ist bei einer Landung in starkem Regen zu beachten?",
+          "answers": {
+            "correct": "Die Anfluggeschwindigkeit muss erhöht werden",
+            "incorrect_1": "Der Anflugwinkel muss kleiner/flacher sein",
+            "incorrect_2": "Die Anfluggeschwindigkeit muss veridert werden",
+            "incorrect_3": "Die Bremsklappen dürfen nicht voll ausgefahren werden"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "92d3519a-7093-45bc-9b2d-469a727f1d28",
+          "subject": 9,
+          "active": false,
+          "duplicate_of": "8fe12bcc-8451-43f3-a703-bf82491cbc98",
+          "question": "READY",
+          "answers": {
+            "correct": "Bereit",
+            "incorrect_1": "Verstanden",
+            "incorrect_2": "Sofort",
+            "incorrect_3": "Warten"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "9471db07-fab7-418f-bff8-201a50e9857d",
+          "subject": 2,
+          "active": false,
+          "duplicate_of": "37130048-42e8-4958-8613-fd786a7743cd",
+          "question": "Wie verändert sich mit zunehmender Höhe die Fahrtmesseranzeige (IAS) gegenüber der wahren Eigengeschwindigkeit (TAS)?",
+          "answers": {
+            "correct": "Sie nimmt ab",
+            "incorrect_1": "Sie nimmt zu",
+            "incorrect_2": "Sie bleibt gleich",
+            "incorrect_3": "Das variiert je nach Modell des Fahrtmesser"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "94873bef-48b5-4f6a-a6ab-7d92db84169e",
+          "subject": 2,
+          "active": false,
+          "duplicate_of": "49deb8e2-2c98-4db5-a069-84824c3e0597",
+          "question": "Was kann unternommen werden, wenn der Pilot oder die Pilotin das minimal zulässige Gewicht nicht erreichen?",
+          "answers": {
+            "correct": "Fehlendes Gewicht durch Zusatzballast ergänzen",
+            "incorrect_1": "Sauerstoffanlage ausbauen",
+            "incorrect_2": "Kopflastig trimmen",
+            "incorrect_3": "Höhensteuerausschläge entsprechend einstellen"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "95a6c979-56d9-4d1d-8699-1e7706dfd478",
+          "subject": 6,
+          "active": false,
+          "duplicate_of": "ac165c2f-63a2-4f85-8649-e42e766340a1",
+          "question": "Eine \"Agone\" ist eine Linie...",
+          "answers": {
+            "correct": "die alle Punkte mit der Variation 0° verbindet.",
+            "incorrect_1": "die alle Punkte mit der Inklination 0° verbindet.",
+            "incorrect_2": "die alle Punkte mit dem Kartenkurs 0° verbindet.",
+            "incorrect_3": "die alle Punkte mit der Deviation 0° verbindet."
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "96677e8a-41a6-4dd8-a1f3-f07c27a41d3b",
+          "subject": 2,
+          "active": false,
+          "duplicate_of": "eb2bcc82-903e-4be8-97e7-96aeea7a3b74",
+          "question": "Wie ändert sich die angezeigte, maximal zulässige Geschwindigkeit VNE eines Segelflugzeuges mit zunehmender Höhe?",
+          "answers": {
+            "correct": "Sie reduziert sich mit zunehmender Höhe",
+            "incorrect_1": "Sie bleibt gleich",
+            "incorrect_2": "Sie nimmt zu",
+            "incorrect_3": "Die Veränderung ist von der Temperatur abhängig"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "9943c9ed-9c99-405a-acd2-1c92d5f9a556",
+          "subject": 1,
+          "active": false,
+          "duplicate_of": "0333dd90-a44b-4a27-9cac-830d1ac2f638",
+          "question": "Was ist als mittlerer Luftdruck auf Meereshöhe in der Standardatmosphäre definiert?",
+          "answers": {
+            "correct": "1013,25 hPa",
+            "incorrect_1": "29,92 hPa",
+            "incorrect_2": "1013,25 HG",
+            "incorrect_3": "1000,00 hPa"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "9bf3f198-f7de-4519-ad06-ad2f8efb65ac",
+          "subject": 1,
+          "active": false,
+          "duplicate_of": "7d38b71f-8d65-4ec7-bfbd-f8d86726999d",
+          "question": "Gebiete mit Flugbeschränkung sind Gebiete, in denen der Durchflug...",
+          "answers": {
+            "correct": "...Beschränkungen unterworfen ist.",
+            "incorrect_1": "...durch eine Flugverkehrskontrollstelle kontrolliert wird.",
+            "incorrect_2": "...durch die Armee behindert wird.",
+            "incorrect_3": "...verboten ist."
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "9e013874-c0aa-4af6-9ca9-79a85413d193",
+          "subject": 2,
+          "active": false,
+          "duplicate_of": "4326d31e-05d0-4245-862e-6d87199e24ab",
+          "question": "Der durch magnetische Ablenkung im Luftfahrzeug verursachte Kompassfehler heisst...",
+          "answers": {
+            "correct": "Deviation.",
+            "incorrect_1": "Variation.",
+            "incorrect_2": "Inklination.",
+            "incorrect_3": "Deklination."
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "a1e6ddd2-a73d-4e02-b777-374b6a6088c7",
+          "subject": 6,
+          "active": false,
+          "duplicate_of": "700aae7b-263f-4fbc-a176-ca625bc476e9",
+          "question": "Eine \"Isogone\" ist eine Linie...",
+          "answers": {
+            "correct": "die alle Punkte mit derselben Variation verbindet.",
+            "incorrect_1": "die alle Punkte mit derselben Inklination verbindet.",
+            "incorrect_2": "die alle Punkte mit demselben Steuerkurs verbindet.",
+            "incorrect_3": "die alle Punkte mit derselben Deviation verbindet."
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "a472d657-9561-440e-bb3a-c18aae152a15",
+          "subject": 9,
+          "active": false,
+          "duplicate_of": "5a23c989-c3f1-478d-ad12-0f1a7fab8d47",
+          "question": "Welches Dringlichkeitssignal sollte zu Beginn einer Dringlichkeitssendung vorzugsweise dreimal übermittelt werden?",
+          "answers": {
+            "correct": "Pan Pan",
+            "incorrect_1": "Hilfe",
+            "incorrect_2": "Dringend",
+            "incorrect_3": "Mayday"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "a4c8c351-e341-4e2a-9626-342efef114a9",
+          "subject": 1,
+          "active": false,
+          "duplicate_of": "7b72bce4-887d-4182-a098-80286d058a65",
+          "question": "Welcher der nachfolgenden Ausdrücke ist per Funk übermittelt ein Notsignal?",
+          "answers": {
+            "correct": "MAYDAY",
+            "incorrect_1": "PAN PAN",
+            "incorrect_2": "BREAK BREAK",
+            "incorrect_3": "EXPEDITE"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "a5817c1e-1eeb-4bc3-8767-9949d26b02ac",
+          "subject": 7,
+          "active": false,
+          "duplicate_of": "4d8f03ed-5172-465a-a487-4d2dc28f3ea8",
+          "question": "Wie ist eine Notwasserung in Ufernähe bei Windstille durchzuführen, wenn das Ufer zum Landen nicht geeignet ist?",
+          "answers": {
+            "correct": "Parallel zum Ufer",
+            "incorrect_1": "Rechtwinklig zum Ufer gegen die offene See",
+            "incorrect_2": "Rechtwinklig zum Ufer gegen das Land",
+            "incorrect_3": "Gegen die Strömung,um den Reibungswiderstand zu erhöhen"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "a705316e-e7a7-4d6d-acc7-0abbbb170f7c",
+          "subject": 6,
+          "active": false,
+          "duplicate_of": "efc560bd-44ac-49b0-b892-e2b31e0c9dc0",
+          "question": "Welches ist der Erdumfang am Äquator?",
+          "answers": {
+            "correct": "40'077 km",
+            "incorrect_1": "ca. 41'077 km",
+            "incorrect_2": "ca. 40'000 NM",
+            "incorrect_3": "ca. 24'000 km"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "a9a2b279-8527-462c-98db-42466e419a18",
+          "subject": 2,
+          "active": false,
+          "duplicate_of": "4770dc4b-8e9a-4a95-a1c8-b37359acd030",
+          "question": "Welches Instrument ist am Staurohr angeschlossen?",
+          "answers": {
+            "correct": "Fahrtmesser",
+            "incorrect_1": "Wendezeiger",
+            "incorrect_2": "Höhenmesser",
+            "incorrect_3": "Variometer"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "aa879fc8-74c2-4eb8-9da0-4375d8194a69",
+          "subject": 1,
+          "active": false,
+          "duplicate_of": "258423ca-16e2-43f2-9cd2-65cabc0896a3",
+          "question": "Welche Bedeutung hat ein rotes Quadrat mit gelbem Diagonalstreifen, das auf dem Signalplatz eines Flugplatzes liegt?",
+          "answers": {
+            "correct": "Vorsicht bei Anflug und Landung",
+            "incorrect_1": "Landeverbot",
+            "incorrect_2": "Rollfeld nicht nutzbar",
+            "incorrect_3": "Es herrscht Segelflugbetrieb"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "aff38e7d-7898-41e0-a4ec-b1383bc701eb",
+          "subject": 9,
+          "active": false,
+          "duplicate_of": "5293867b-3a2d-49cb-b5e3-e4f585d1dd42",
+          "question": "In welche Meldungsart gehören Meldungen betreffend Betrieb und Unterhalt von Einrichtungen, welche für die Sicherheit und Regelmässigkeit des Flugbetriebes notwendig sind?",
+          "answers": {
+            "correct": "Flugbetriebsmeldungen",
+            "incorrect_1": "Dringlichkeitsmeldungen",
+            "incorrect_2": "Sicherheitsmeldungen",
+            "incorrect_3": "Flugsicherheitsmeldungen"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "b2607b3e-c35f-4102-9a96-bddb3213217b",
+          "subject": 8,
+          "active": false,
+          "duplicate_of": "3937fc82-1eb1-4f68-ac0e-8ae1b6af4cab",
+          "question": "Welche Auswirkungen hat eine abnehmende Fluggeschwindigkeit auf den induzierten Widerstand im ungestörten Reiseflug (Horizontalflug)?",
+          "answers": {
+            "correct": "Er nimmt zu",
+            "incorrect_1": "Er nimmt leicht ab",
+            "incorrect_2": "Er bleibt konstant",
+            "incorrect_3": "Er bricht zusammen"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "b2f3a3b1-062d-4b58-8ca5-9e60d242a758",
+          "subject": 9,
+          "active": false,
+          "duplicate_of": "5b9d8631-e1f0-4fdb-a99f-f95332d5ed85",
+          "question": "In welchem Zeitsystem werden im Sprechfunkverkehr Uhrzeiten übermittelt?",
+          "answers": {
+            "correct": "UTC",
+            "incorrect_1": "Standardzeit",
+            "incorrect_2": "Zonenzeit",
+            "incorrect_3": "Lokale Ortszeit"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "bb1c11cd-ad71-4051-a79b-b8e7775da872",
+          "subject": 2,
+          "active": false,
+          "duplicate_of": "455e11c4-136d-40f7-9f9e-0b7487d6b324",
+          "question": "Was Bedeutet der Begriff (Flügel-) Schränkung?",
+          "answers": {
+            "correct": "Konstruktive Verwindung der Tragfläche",
+            "incorrect_1": "Verhältnis zwischen Spannweite und Flügeltiefe",
+            "incorrect_2": "Nach unten gebogener Randbogen am äusseren Ende der Tragfäche",
+            "incorrect_3": "Versteifung der Tragfläche mit einer Nasenbeplankung zur Verminderung der Torsion"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "c13283c6-628b-47f6-854b-b9e96dac788b",
+          "subject": 7,
+          "active": false,
+          "duplicate_of": "30bc1763-a31a-47b8-989c-c82754417af8",
+          "question": "Welchen seitlichen Hangabstand müssen Sie mit einem Segelflugzeug einhalten?",
+          "answers": {
+            "correct": "Es gibt keine Zahlenmässige Vorschrift. Es muss aber stets ein genügender seitlicher Sicherheitsabstand eingehalten werden.",
+            "incorrect_1": "60 m",
+            "incorrect_2": "150 m",
+            "incorrect_3": "300 m"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "c59cd6a5-eb87-44c0-9e3d-69c8b22aa65b",
+          "subject": 7,
+          "active": false,
+          "duplicate_of": "3689016c-b0e8-4234-8f0a-1f0fc95d00f0",
+          "question": "Wirbelschleppen entstehen beim Start, sobald das Luftfahrzeug...",
+          "answers": {
+            "correct": "mit dem Bugrad abhebt.",
+            "incorrect_1": "eine Höhe von 15 ft erreicht.",
+            "incorrect_2": "beschleunigt.",
+            "incorrect_3": "mit dem Hauptfahrwerk abhebt."
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "c6e21675-6361-4eb7-adb2-1de58e83cc8d",
+          "subject": 1,
+          "active": false,
+          "duplicate_of": "4b0b11ca-2071-4f87-aa42-5a5a87ffd908",
+          "question": "Unter welchem Winkel zur Symmetrieebene eines Luftfahrzeugs gilt eine Annäherung von hinten als Überholen?",
+          "answers": {
+            "correct": "Weniger als 70° zur Symmetrieebene",
+            "incorrect_1": "Weniger als 140° zur Symmetrieebene",
+            "incorrect_2": "Weniger als 90° zur Symmetrieebene",
+            "incorrect_3": "Weniger als 110° zur Symmetrieebene"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "c6f6424e-91bd-4dfd-9548-625cd20da3d4",
+          "subject": 7,
+          "active": false,
+          "duplicate_of": "b9bbb7af-168e-4500-8782-3e40cc35041b",
+          "question": "Um welche Zeit müssen Sie am Abend spätestens gelandet sein?",
+          "answers": {
+            "correct": "Vor Ende der bürgerlichen Abenddämmerung",
+            "incorrect_1": "Vor Beginn der bürgerlichen Abenddämmerung",
+            "incorrect_2": "Vor Sonnenuntergang",
+            "incorrect_3": "Im Betriebshandbuch nachsehen"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "c76b3b31-4eea-4ec6-9a26-fd79faca8b49",
+          "subject": 7,
+          "active": false,
+          "duplicate_of": "27e42316-5973-445f-8b24-04f99ce1f2c9",
+          "question": "Welches Instrument kann von einem Blitzeinschlag im Flugzeug beeinflusst werden?",
+          "answers": {
+            "correct": "Magnetkompass",
+            "incorrect_1": "Fahrtmesser",
+            "incorrect_2": "Höhenmesser",
+            "incorrect_3": "Wendezeiger"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "c78822fb-5771-46e6-92b5-ceb4939715bd",
+          "subject": 1,
+          "active": false,
+          "duplicate_of": "4b0b11ca-2071-4f87-aa42-5a5a87ffd908",
+          "question": "Ein Luftfahrzeug überholt ein anderes, wenn es sich von hinten in einer Flugrichtung nähert, die einen Winkel von weniger als _______ zur Flugrichtung des anderen bildet.",
+          "answers": {
+            "correct": "70°",
+            "incorrect_1": "120°",
+            "incorrect_2": "110°",
+            "incorrect_3": "90°"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "cde5d55a-d91c-457c-89ef-f1ea83f1fa74",
+          "subject": 9,
+          "active": false,
+          "duplicate_of": "5b57bff2-7825-4e95-82b5-4bd4391cacad",
+          "question": "Was bedeutet ATIS?",
+          "answers": {
+            "correct": "Automatic Terminal Information Service",
+            "incorrect_1": "Automatic Aerodrome Information Service",
+            "incorrect_2": "Aerodrome Terminal Information Service",
+            "incorrect_3": "Automatische Ausstrahlung von Landeinformationen"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "cf15d4ba-09a8-4540-b103-2430b982f39e",
+          "subject": 9,
+          "active": false,
+          "duplicate_of": "9bcfbadd-8a16-42ea-8a68-0ce68ccc37b5",
+          "question": "HOLDING BAY",
+          "answers": {
+            "correct": "Haltebucht",
+            "incorrect_1": "Haltelinie",
+            "incorrect_2": "Haltepunkt",
+            "incorrect_3": "Rollweg"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "d11f3fb1-e67d-4fed-a2d2-861a4ce49e56",
+          "subject": 8,
+          "active": false,
+          "duplicate_of": "c7bfa3b9-d240-4cad-80e2-96069ee24a46",
+          "question": "Was wird durch die Luftströmung auf der Flügelunterseite im Normalflug erzeugt?",
+          "answers": {
+            "correct": "Ein Überdruckgebiet",
+            "incorrect_1": "Bedeutende Druckschwankungen",
+            "incorrect_2": "Bedeutende Wirbelbildung",
+            "incorrect_3": "Ein Unterdruckgebiet"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "d18b2884-bca9-490c-ae2a-f7185984a71b",
+          "subject": 6,
+          "active": false,
+          "duplicate_of": "efc560bd-44ac-49b0-b892-e2b31e0c9dc0",
+          "question": "Wie gross ist der Erdumfang am Äquator?",
+          "answers": {
+            "correct": "40077 km",
+            "incorrect_1": "Ungefähr 41077 km",
+            "incorrect_2": "Ungefähr 40000 NM",
+            "incorrect_3": "Ungefähr 24000 km"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "d329cb71-3a9a-49ef-98c9-0f07d9f04fcb",
+          "subject": 8,
+          "active": false,
+          "duplicate_of": "046c259a-ed3a-4e0e-a671-cada36589e80",
+          "question": "Ihr Segelflugzeug hat eine Gleitzahl von 44.\nWas bedeutet das?",
+          "answers": {
+            "correct": "Aus 1 km Höhe können 44 km Strecke zurückgelegt werden.",
+            "incorrect_1": "Für das geringste Sinken muss ein Anstellwinkel von 44° geflogen werden.",
+            "incorrect_2": "Aus 44 km Höhe kann 1 km Strecke zurückgelegt werden.",
+            "incorrect_3": "Das geringste Sinken liegt bei 44 km/h."
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "d45d415a-e27b-46b0-9523-4ff13e01b451",
+          "subject": 6,
+          "active": false,
+          "duplicate_of": "61a3cc3f-9e4f-400a-adff-d04b9b7bd5ed",
+          "question": "Die Endpunkte der gedachten Erdachse werden bezeichnet als...",
+          "answers": {
+            "correct": "geographischer Nordpol und geographischer Südpol.",
+            "incorrect_1": "Nordpol und magnetischer Nordpol.",
+            "incorrect_2": "magnetischer Nordpol und magnetischer Südpol.",
+            "incorrect_3": "Äquator-Halbkugel."
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "d7073657-1f0e-4538-873a-b02ce40c49ce",
+          "subject": 4,
+          "active": false,
+          "duplicate_of": "20080325-1a16-43a3-98a5-7bbf17119948",
+          "question": "Wie rasch wird der Alkohol im Blut abgebaut?",
+          "answers": {
+            "correct": "Abnahme mit ca. 0,1 Promille/Stunde",
+            "incorrect_1": "Hängt von der Stärke des Alkohols ab",
+            "incorrect_2": "Durch den Konsum von Kaffee erfolgt der Abbau rascher",
+            "incorrect_3": "Hängt von der Art des Alkohols ab"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "da0ab925-8912-4989-9047-69894507eaa9",
+          "subject": 7,
+          "active": false,
+          "duplicate_of": "4d8f03ed-5172-465a-a487-4d2dc28f3ea8",
+          "question": "Welche Landerichtung wählen Sie für eine Notlandung auf einem ruhigen See in der Nähe des Ufers?",
+          "answers": {
+            "correct": "Parallel zum Ufer",
+            "incorrect_1": "Rechtwinklig zum Ufer gegen den offenen See",
+            "incorrect_2": "Rechtwinklig zum Ufer gegen das Land",
+            "incorrect_3": "Diagonal zur Strandlinie"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "db8b8967-5ff6-45ef-b9a2-eef1f85fdbeb",
+          "subject": 8,
+          "active": false,
+          "duplicate_of": "68bb8347-9360-47ac-a39b-2a442c466763",
+          "question": "In starker Turbulenz muss mit welcher Geschwindigkeit geflogen werden?",
+          "answers": {
+            "correct": "Manövergeschwindigkeit V(A)",
+            "incorrect_1": "Im gelben Bereich des Fahrtmessers",
+            "incorrect_2": "V(A) bis V(NE)",
+            "incorrect_3": "Maximalgeschwindigkeit V(NE)"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "dcfbbea5-1041-4b84-81b4-f4cdd0a94f7e",
+          "subject": 7,
+          "active": false,
+          "duplicate_of": "0c65459c-f5c3-4e48-8bf4-482dd41e2e07",
+          "question": "Wie ist eine Notlandung im bergigen Gelände durchzuführen?",
+          "answers": {
+            "correct": "Nach Möglichkeit hangaufwärts landen, Verwirbelung und Leewirkung beachten",
+            "incorrect_1": "Gegen den Wind anfliegen und landen, auf Hindernisse achten",
+            "incorrect_2": "Quer zum Hang landen, ohne Rücksicht auf die Windrichtung",
+            "incorrect_3": "Mit Mindesfahrt hangabwärts landen und danach Höhenruder drücken"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "e4440197-7a8b-4b84-86fc-ffb8452506c8",
+          "subject": 8,
+          "active": false,
+          "duplicate_of": "00b4d3c8-f489-41bf-892c-9c7aac5734f1",
+          "question": "Was ist der Anstellwinkel?",
+          "answers": {
+            "correct": "Winkel zwischen Strömungsrichtung und Profilsehne",
+            "incorrect_1": "Winkel zwischen Flugzeuglängsachse und Profilsehne",
+            "incorrect_2": "Winkel zwischen Flugzeuglängsachse und Horizontlinie",
+            "incorrect_3": "Winkel zwischen Strömungsrichtung und Horizontlinie"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "e47e3669-ff7d-44b8-a74f-87ff90d1f5ce",
+          "subject": 8,
+          "active": false,
+          "duplicate_of": "918a4bb4-04d7-406f-9668-90e767b7f047",
+          "question": "Mit welchem Ruder dreht sich ein Flugzeug um seine Längsachse?",
+          "answers": {
+            "correct": "Querruder",
+            "incorrect_1": "Seitenruder",
+            "incorrect_2": "Höhenruder",
+            "incorrect_3": "Bremsklappen"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "eec7f8c4-1934-4122-9a94-3d5596351610",
+          "subject": 9,
+          "active": false,
+          "duplicate_of": "f35acc71-19f7-485f-b895-19cde90b9202",
+          "question": "Ab wann darf ein Flugzeug sein abgekürztes Rufzeichen verwenden",
+          "answers": {
+            "correct": "Wenn es von der Bodenfunkstelle mit dem abgekürzten Rufzeichen angesprochen wird",
+            "incorrect_1": "In Verbindung mit Ground und Information",
+            "incorrect_2": "Wenn ein Flugplan ausgefüllt wurde",
+            "incorrect_3": "Es darf nicht abgekürzt werden"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "ef3881f2-82c7-453b-940e-bcc4a1f2f94d",
+          "subject": 3,
+          "active": false,
+          "duplicate_of": "37130048-42e8-4958-8613-fd786a7743cd",
+          "question": "Wie verändert sich die Fahrtmesseranzeige (IAS) mit zunehmender Höhe gegenüber der wahren Fluggeschwindigkeit (TAS)?",
+          "answers": {
+            "correct": "Sie nimmt ab.",
+            "incorrect_1": "Sie verändert sich nicht.",
+            "incorrect_2": "Sie nimmt zu.",
+            "incorrect_3": "Sie ist nicht messbar."
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "efafede9-fcb2-413c-965d-7066dfce8442",
+          "subject": 9,
+          "active": false,
+          "duplicate_of": "2866a158-2a20-44c7-b0b1-2988c4c3f44c",
+          "question": "Welches ist im Flugfunk die internationale Notfrequenz?",
+          "answers": {
+            "correct": "121.5 MHz",
+            "incorrect_1": "119.7 MHz",
+            "incorrect_2": "123.45 MHz",
+            "incorrect_3": "770 MHz"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "f287a1de-ab18-4f1e-b5a8-22385da9bbe3",
+          "subject": 8,
+          "active": false,
+          "duplicate_of": "00b4d3c8-f489-41bf-892c-9c7aac5734f1",
+          "question": "Was verstehen Sie unter dem Begriff Anstellwinkel?",
+          "answers": {
+            "correct": "Den durch die Flügelprofilsehne und die Anströmrichtung gebildeten Winkel",
+            "incorrect_1": "Den durch die Flugzeuglängsachse und die Horizontlinie gebildeten Winkel",
+            "incorrect_2": "Den durch die Flügelprofilsehne und die Horizontlinie gebildeten Winkel",
+            "incorrect_3": "Den durch die Flugzeuglängsachse und die Flügelprofilsehne gebildete Winkel"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "f2e7f6dc-8039-44be-988b-c05b8e1043fc",
+          "subject": 1,
+          "active": false,
+          "duplicate_of": "6ed8ef04-2199-42cd-8f92-031869c72204",
+          "question": "Luftfahrzeuge dürfen nur innerhalb bestimmter Betriebsgrenzen betrieben werden.\nWo sind die Angaben zu den Betriebsgrenzen zu finden?",
+          "answers": {
+            "correct": "Im Flugzeughandbuch (AFM)",
+            "incorrect_1": "Im Bordbuch",
+            "incorrect_2": "Im Lufttüchtigkeitszeugnis",
+            "incorrect_3": "Im VFR-Manual"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "f452e6dd-ac8f-4011-b867-e05aa5997e8a",
+          "subject": 1,
+          "active": false,
+          "duplicate_of": "6348f0b3-943e-42fb-9bfe-1bacaaf674ad",
+          "question": "Dürfen Gegenstände im Flug aus dem Luftfahrzeug abgeworfen werden?",
+          "answers": {
+            "correct": "Grundsätzlich nein, es gibt jedoch bestimmte Ausnahmen",
+            "incorrect_1": "Nein",
+            "incorrect_2": "Ja",
+            "incorrect_3": "Nur Werbebanner"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "f580a796-b859-4655-8704-0e340f2e1e3e",
+          "subject": 8,
+          "active": false,
+          "duplicate_of": "3937fc82-1eb1-4f68-ac0e-8ae1b6af4cab",
+          "question": "Welche Aussage über den induzierten Widerstand im ungestörten Reiseflug (Horizontalflug) ist zutreffend?",
+          "answers": {
+            "correct": "Er sinkt mit zunehmender Fluggeschwindigkeit",
+            "incorrect_1": "Er ist minimal bei einer bestimmten Geschwindigkeit, darüber und darunter nimmt er zu",
+            "incorrect_2": "Er ist maximal bei einer bestimmten Geschwindigkeit, darüber und darunter nimmt er ab",
+            "incorrect_3": "Er steigt mit zunehmender Fluggeschwindigkeit"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "f68ca390-1c95-414b-b60c-0ab6b5c7bc84",
+          "subject": 1,
+          "active": false,
+          "duplicate_of": "51e411fd-daec-4806-bbfb-291d3c8a3d55",
+          "question": "Ist das Tragen eines Rettungsfallschirms beim Segelflug vorgeschrieben?",
+          "answers": {
+            "correct": "Nein, es besteht keine generelle Pflicht zum Tragen eines Rettungsfallschirms",
+            "incorrect_1": "Ja, bei allen Flügen über 300 m/AGL",
+            "incorrect_2": "Ja, bei Schulungsflügen und Passagierflügen",
+            "incorrect_3": "Ja, es ist durch die ICAO vorgeschrieben"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "f79e6452-5729-45f8-b278-dd6b0a77a32e",
+          "subject": 9,
+          "active": false,
+          "duplicate_of": "f0d55321-59d4-4f18-9e3c-142880ca1e6b",
+          "question": "Welche Höhe zeigt ein Höhenmesser an, wenn das QFE eingestellt ist?",
+          "answers": {
+            "correct": "Die Höhe bezogen auf den Luftdruck am Referenzflugplatz",
+            "incorrect_1": "Die Höhe bezogen auf die höchste Erhebung im Umkreis von 10 km",
+            "incorrect_2": "Die Höhe bezogen auf die Druckfläche 1.013,25 hPa",
+            "incorrect_3": "Die Höhe bezogen auf den mittleren Meeresspiegel"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "fbdea59e-0d16-4a1b-bb2c-9ffdd27824a6",
+          "subject": 7,
+          "active": false,
+          "duplicate_of": "f0edc060-d532-4aea-b5b8-417323d94180",
+          "question": "Sie sind im Endanflug auf Ihr Aussenlandefeld. Plötzlich zeigt Ihnen Ihr Variometer 5 m/s Steigen an.\nWas machen Sie?",
+          "answers": {
+            "correct": "Bremsklappen ausfahren, Anflug fortsetzen",
+            "incorrect_1": "Bremsklappen einfahren, Aufwind nutzen, um zu steigen",
+            "incorrect_2": "Anflug normal fortsetzen. Nach jedem Aufwind kommt ein Abwind",
+            "incorrect_3": "Anflug normal fortsetzen. Das Variometer hat wahrscheinlich einen Fehler"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "fc801121-1bdd-4acc-ad5b-ff17893f89ca",
+          "subject": 3,
+          "active": false,
+          "duplicate_of": "e806e6bd-7e97-4984-84a9-ed11b6c6c8ae",
+          "question": "Welches Verhältnis bezeichnet nicht die Gleitzahl eines Flugzeuges?",
+          "answers": {
+            "correct": "Das Verhältnis von Gewichtskraft und Sinkgeschwindigkeit im Horizontalflug",
+            "incorrect_1": "Das Verhältnis von aerodynamischem Auftrieb und Luftwiderstand",
+            "incorrect_2": "Das Verhältnis von Wegstrecke und Höhenverlust im Gleitflug",
+            "incorrect_3": "Das Verhältnis von Horizontal- und Sinkgeschwindigkeit im Gleitflug"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "00b4d3c8-f489-41bf-892c-9c7aac5734f1",
+          "subject": 8,
+          "active": true,
+          "duplicate_of": null,
+          "question": "Der Anstellwinkel ist der Winkel zwischen...",
+          "answers": {
+            "correct": "der Profilsehne und dem ungestörten Luftstrom.",
+            "incorrect_1": "dem Flügel und dem Rumpf eines Luftfahrzeuges.",
+            "incorrect_2": "der anströmenden Luft und der Längsachse eines Luftfahrzeuges.",
+            "incorrect_3": "der Profilsehne und der Längsachse eines Luftfahrzeuges."
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "0333dd90-a44b-4a27-9cac-830d1ac2f638",
+          "subject": 5,
+          "active": true,
+          "duplicate_of": null,
+          "question": "Wie gross ist der mittlere Luftdruck (Standard auf Meereshöhe)?",
+          "answers": {
+            "correct": "1013,25 hPa",
+            "incorrect_1": "1013,25 mmHg",
+            "incorrect_2": "29,92 hPa",
+            "incorrect_3": "29,92 mmHg"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "046c259a-ed3a-4e0e-a671-cada36589e80",
+          "subject": 3,
+          "active": true,
+          "duplicate_of": null,
+          "question": "Was bedeutet es, wenn für ein Flugzeug die Gleitzahl 48 angegeben wird?",
+          "answers": {
+            "correct": "Auf 1 km Höhenverlust kann im Gleitflug ohne Wind eine Strecke von 48 km zurückgelegt werden",
+            "incorrect_1": "Der Winkel zwischen Flügelprofilsehne und der Horizontalen beträgt 48°",
+            "incorrect_2": "Im Gleitflug beträgt der Winkel zwischen Flugzeuglängsachse und Horizontlinie 48°",
+            "incorrect_3": "Um im Gleitflug die grösste Distanz zurückzulegen muss die Mindestgeschw. um 1/48 erhöht werden"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "093b24cf-2e4d-4466-9c05-a83ca7b9ae1b",
+          "subject": 6,
+          "active": true,
+          "duplicate_of": null,
+          "question": "Was versteht man unter der Einheit „Knoten“ in der Luftfahrt?",
+          "answers": {
+            "correct": "Nautische Meilen pro Stunde",
+            "incorrect_1": "Kilometer pro Stunde",
+            "incorrect_2": "Fuss pro Minute",
+            "incorrect_3": "Fuss pro Stunde"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "0c65459c-f5c3-4e48-8bf4-482dd41e2e07",
+          "subject": 7,
+          "active": true,
+          "duplicate_of": null,
+          "question": "Wie ist eine Notlandung an einem Hang durchzuführen?",
+          "answers": {
+            "correct": "Mit Rückenwind hangaufwärts",
+            "incorrect_1": "Gegen den Wind hangabwärts",
+            "incorrect_2": "Quer zum Hang mit Seitenwind von rechts",
+            "incorrect_3": "Quer zum Hang mit Seitenwind von links"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "0cacb845-9244-4c9f-bd9a-6f0aa63aa158",
+          "subject": 5,
+          "active": true,
+          "duplicate_of": null,
+          "question": "Der trockenadiabatische Temperaturgradient beträgt...",
+          "answers": {
+            "correct": "1,0 °C / 100 m.",
+            "incorrect_1": "0,6 °C / 100 m.",
+            "incorrect_2": "2 °C / 1.000 ft.",
+            "incorrect_3": "0,65 °C / 100 m."
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "0e17557e-8dc6-4db0-a9ff-e346cbca5df8",
+          "subject": 9,
+          "active": true,
+          "duplicate_of": null,
+          "question": "Das Flugzeug HB-3407 wird angewiesen, die Frequenz 128.525 MHz, auf welcher das ATIS ausgestrahlt wird, abzuhören. Wie wird diese Anweisung quittiert?",
+          "answers": {
+            "correct": "Monitor 128.525, HB-3407",
+            "incorrect_1": "Contact 128.525, HB-3407",
+            "incorrect_2": "Monitor ATIS, HB-3407",
+            "incorrect_3": "Maintain 128.525, HB-3407"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "16e8b946-d9d9-426a-9438-284a6219cc58",
+          "subject": 2,
+          "active": true,
+          "duplicate_of": null,
+          "question": "Welchen Bereich zeigt der weisse Kreisbogen am Geschwindigkeitsmesser eines Segelflugzeuges?",
+          "answers": {
+            "correct": "Geschwindigkeitsbereich für positive Wölbklappenstellungen",
+            "incorrect_1": "Den Bereich der vollen Manövrierfähigkeit",
+            "incorrect_2": "Die Manövergeschwindigkeit",
+            "incorrect_3": "Vorsichtsbereich"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "1b5da31f-cf61-4065-bef6-9c11284cfc6a",
+          "subject": 2,
+          "active": true,
+          "duplicate_of": null,
+          "question": "Was zeigt die Libelle an?",
+          "answers": {
+            "correct": "Richtung des Scheinlots",
+            "incorrect_1": "Vertikale Geschwindigkeit",
+            "incorrect_2": "Drehgeschwindigkeit",
+            "incorrect_3": "Anstellwinkel"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "1bdf7e18-65e2-4f22-9975-4c844e2e4743",
+          "subject": 9,
+          "active": true,
+          "duplicate_of": null,
+          "question": "In welchen Frequenzbereich gehören die Frequenzen 118.000- 136.975 MHz des Beweglichen Flugfunkdienstes?",
+          "answers": {
+            "correct": "VHF/UKW-Bereich",
+            "incorrect_1": "Mittelwellen-Bereich",
+            "incorrect_2": "Kurz- und Mittelwellenband",
+            "incorrect_3": "UHF"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "20080325-1a16-43a3-98a5-7bbf17119948",
+          "subject": 4,
+          "active": true,
+          "duplicate_of": null,
+          "question": "Wie gross ist ungefähr der Alkoholabbau eines Menschen pro Stunde?",
+          "answers": {
+            "correct": "0,1 Promille pro Stunde",
+            "incorrect_1": "0,5 Promille pro Stunde",
+            "incorrect_2": "0,05 Promille pro Stunde",
+            "incorrect_3": "0,3 Promille pro Stunde"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "258423ca-16e2-43f2-9cd2-65cabc0896a3",
+          "subject": 1,
+          "active": true,
+          "duplicate_of": null,
+          "question": "Was bedeutet ein auf dem Signalplatz ausgelegtes quadratisches rotes Feld mit einem gelben Diagonalstreifen?",
+          "answers": {
+            "correct": "Besondere Vorsicht bei Anflug und Landung",
+            "incorrect_1": "Landeverbot für längere Zeit",
+            "incorrect_2": "Rollende Luftfahrzeuge kreuzen die aktive Piste",
+            "incorrect_3": "Rollfeld nicht nutzbar"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "27e42316-5973-445f-8b24-04f99ce1f2c9",
+          "subject": 7,
+          "active": true,
+          "duplicate_of": null,
+          "question": "Welches der nachstehenden Instrumente wird durch Blitzschlag beeinflusst?",
+          "answers": {
+            "correct": "Magnetkompass",
+            "incorrect_1": "Höhenmesser",
+            "incorrect_2": "Künstlicher Horizont",
+            "incorrect_3": "Kurskreisel"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "2866a158-2a20-44c7-b0b1-2988c4c3f44c",
+          "subject": 9,
+          "active": true,
+          "duplicate_of": null,
+          "question": "Welches ist im beweglichen Flugfunkdienst die Notfrequenz?",
+          "answers": {
+            "correct": "121,500 MHz",
+            "incorrect_1": "121,850 MHz",
+            "incorrect_2": "118,100 MHz",
+            "incorrect_3": "133,900 MHz"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "30bc1763-a31a-47b8-989c-c82754417af8",
+          "subject": 1,
+          "active": true,
+          "duplicate_of": null,
+          "question": "Welcher seitliche Mindestabstand zum Gelände ist beim Hangflug mit einem Segelflugzeug einzuhalten?",
+          "answers": {
+            "correct": "Es gibt keinen konkret definierten Minimalabstand. Es muss aber ein genügender seitlicher Sicherheitsabstand eingehalten werden um jederzeit vom Hang abdrehen zu können.",
+            "incorrect_1": "50 m",
+            "incorrect_2": "60 m",
+            "incorrect_3": "150 m"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "3689016c-b0e8-4234-8f0a-1f0fc95d00f0",
+          "subject": 7,
+          "active": true,
+          "duplicate_of": null,
+          "question": "Wirbelschleppen beim Start eines Grossflugzeuges entstehen, wenn dieses:",
+          "answers": {
+            "correct": "mit dem Bugrad abhebt (rotiert)",
+            "incorrect_1": "den Startlauf beginnt",
+            "incorrect_2": "die Flügelnasenklappen ausfährt",
+            "incorrect_3": "mit dem Hauptfahrwerk abhebt"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "37130048-42e8-4958-8613-fd786a7743cd",
+          "subject": 3,
+          "active": true,
+          "duplicate_of": null,
+          "question": "Wie verändert sich mit zunehmender Höhe die Fahrtmesseranzeige gegenüber der wahren Geschwindigkeit",
+          "answers": {
+            "correct": "Nimmt ab",
+            "incorrect_1": "Nimmt zu",
+            "incorrect_2": "ist nicht messbar",
+            "incorrect_3": "verändert sich nicht"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "3937fc82-1eb1-4f68-ac0e-8ae1b6af4cab",
+          "subject": 8,
+          "active": true,
+          "duplicate_of": null,
+          "question": "Wie ändern sich schädlicher und induzierter Widerstand mit zunehmender Fluggeschwindigkeit im ungestörten Reiseflug (Horizontalflug)?",
+          "answers": {
+            "correct": "Der induzierte Widerstand sinkt und der schädliche Widerstand steigt",
+            "incorrect_1": "Der schädliche Widerstand sinkt und der induzierte Widerstand steigt",
+            "incorrect_2": "Der induzierte Widerstand steigt und der schädliche Widerstand steigt",
+            "incorrect_3": "Der schädliche Widerstand sinkt und der induzierte Widerstand sinkt"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "405e8f8f-8b75-4269-9fb1-0a74690594a2",
+          "subject": 1,
+          "active": true,
+          "duplicate_of": null,
+          "question": "Was bedeutet eine in Abständen von etwa 10 Sekunden gegen ein Luftfahrzeug abgefeuerte Reihe von pyrotechnischen Geschossen, die sich jeweils in grüne und rote Sterne oder Lichter zerlegen?",
+          "answers": {
+            "correct": "Warnsignal an ein Luftfahrzeug, das möglicherweise unberechtigt den Luftraum benutzt",
+            "incorrect_1": "Hinweis auf ein bevorstehendes Flugbeschränkungsgebiet, das umflogen werden soll",
+            "incorrect_2": "Umgehend auf dem nächstgelegenen Flugplatz landen",
+            "incorrect_3": "Sie werden in Kürze von zwei Abfangjägern der Luftwaffe abgefangen"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "4326d31e-05d0-4245-862e-6d87199e24ab",
+          "subject": 2,
+          "active": true,
+          "duplicate_of": null,
+          "question": "Wie heisst der Kompassfehler, der durch andere Metallteile und Magnetfelder des Luftfahrzeuges erzeugt wird?",
+          "answers": {
+            "correct": "Deviation",
+            "incorrect_1": "Inklination",
+            "incorrect_2": "Variation",
+            "incorrect_3": "Nord-Süd-Fehler"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "455e11c4-136d-40f7-9f9e-0b7487d6b324",
+          "subject": 8,
+          "active": true,
+          "duplicate_of": null,
+          "question": "Was versteht man unter dem Begriff Flügelschränkung?",
+          "answers": {
+            "correct": "Der Veränderung der Flügeleinstellwinkels vom Rumpf gegen die Flügelenden",
+            "incorrect_1": "Die pfeilförmige Anordnung der Flügel",
+            "incorrect_2": "Die gleichmässige Abnahme der Flügeldicke vom Rumpf gegen die Flügelspitzen",
+            "incorrect_3": "Die Zunahme des Anstellwinkels vom Rumpf gegen die Flügelspitzen"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "4770dc4b-8e9a-4a95-a1c8-b37359acd030",
+          "subject": 2,
+          "active": true,
+          "duplicate_of": null,
+          "question": "Welches Instrument ist an das Staurohr angeschlossen?",
+          "answers": {
+            "correct": "Fahrtmesser",
+            "incorrect_1": "Höhenmesser",
+            "incorrect_2": "Dosenvariometer",
+            "incorrect_3": "Stauscheibenvariometer"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "49deb8e2-2c98-4db5-a069-84824c3e0597",
+          "subject": 2,
+          "active": true,
+          "duplicate_of": null,
+          "question": "Die Mindestbeladung des Luftfahrzeugs wird nicht erfüllt.\nWas kann dagegen unternommen werden?",
+          "answers": {
+            "correct": "Das fehlende Gewicht durch Ballast ergänzen",
+            "incorrect_1": "Kopflastig trimmen",
+            "incorrect_2": "Schwanzlastig trimmen",
+            "incorrect_3": "Die Zuladung vor den zulässigen Bereich verschieben"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "4b0b11ca-2071-4f87-aa42-5a5a87ffd908",
+          "subject": 1,
+          "active": true,
+          "duplicate_of": null,
+          "question": "Ab wann gilt eine Annäherung zweier Luftfahrzeuge als Überholen?",
+          "answers": {
+            "correct": "Wenn sich ein schnelleres Luftfahrzeug von hinten in einem Winkel von weniger als 70° nähert.",
+            "incorrect_1": "Wenn sich ein schnelleres Luftfahrzeug von hinten in einem Winkel von weniger als 90° nähert.",
+            "incorrect_2": "Wenn sich ein schnelleres Luftfahrzeug von hinten nähert.",
+            "incorrect_3": "Sobald sich zwei Flugzeuge auf gleicher Höhe nähern, gilt dies als Überholen."
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "4d8f03ed-5172-465a-a487-4d2dc28f3ea8",
+          "subject": 7,
+          "active": true,
+          "duplicate_of": null,
+          "question": "Sie müssen auf einem See notlanden.\nWie landen Sie?",
+          "answers": {
+            "correct": "Parallel zum Ufer",
+            "incorrect_1": "Rechtwinklig zum Ufer auf den See hinaus",
+            "incorrect_2": "Rechtwinklig zum Ufer in Richtung Land",
+            "incorrect_3": "Diagonal zum Ufer"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "51e411fd-daec-4806-bbfb-291d3c8a3d55",
+          "subject": 7,
+          "active": true,
+          "duplicate_of": null,
+          "question": "Ist die Verwendung des Rettungsfallschirmes in Segelflugzeugen vorgeschrieben?",
+          "answers": {
+            "correct": "Nein",
+            "incorrect_1": "Nur bei Höhenflügen über 4600 m/AMSL (FL 150)",
+            "incorrect_2": "Ja",
+            "incorrect_3": "Nur für Alpensegelfüge"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "5293867b-3a2d-49cb-b5e3-e4f585d1dd42",
+          "subject": 9,
+          "active": true,
+          "duplicate_of": null,
+          "question": "In welche Meldungsart gehören Meldungen, welche den Unterhaltsdienst (Wartung an Flugzeugen) sowie Material und Ersatzteile, die ein Flugzeug dringend braucht, betreffen?",
+          "answers": {
+            "correct": "Flugbetriebsmeldungen",
+            "incorrect_1": "Flugsicherheitsmeldungen",
+            "incorrect_2": "Betriebsmeldungen",
+            "incorrect_3": "Dringlichkeitsmeldungen"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "56b73dc5-5d45-412d-b9bd-3527e925d4a0",
+          "subject": 8,
+          "active": true,
+          "duplicate_of": null,
+          "question": "Welche Schwerpunktlage ist bei einem Segelflugzeug hinsichtlich der Längsstabilität am gefährlichsten?",
+          "answers": {
+            "correct": "Eine grosse Rücklage jenseits der hinteren Schwerpunktgrenze",
+            "incorrect_1": "Eine grosse Rücklage innerhalb des zulässigen Schwerpunktbereichs",
+            "incorrect_2": "Eine zu grosse seitliche Ablage ausserhalb des zulässigen Bereichs",
+            "incorrect_3": "Eine grosse Vorlage jenseits der vorderen Schwerpunktgrenze"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "5a23c989-c3f1-478d-ad12-0f1a7fab8d47",
+          "subject": 9,
+          "active": true,
+          "duplicate_of": null,
+          "question": "Wie heisst das Dringlichkeitszeichen in Radiotelefonie?",
+          "answers": {
+            "correct": "PAN PAN",
+            "incorrect_1": "MAYDAY",
+            "incorrect_2": "HELP HELP",
+            "incorrect_3": "EMERGENCY"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "5b57bff2-7825-4e95-82b5-4bd4391cacad",
+          "subject": 9,
+          "active": true,
+          "duplicate_of": null,
+          "question": "Was bedeutet die Abkürzung ATIS?",
+          "answers": {
+            "correct": "Automatic Terminal Information Service",
+            "incorrect_1": "Aerodrome Traffic Information Sender",
+            "incorrect_2": "Aeroport Traffic Information Service",
+            "incorrect_3": "Actual Traffic Information Service"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "5b9d8631-e1f0-4fdb-a99f-f95332d5ed85",
+          "subject": 9,
+          "active": true,
+          "duplicate_of": null,
+          "question": "Wie heisst die Zeit, die weltweit in den Diensten der Flugsicherung und des Fernmeldeverkehrs verwendet wird?",
+          "answers": {
+            "correct": "UTC",
+            "incorrect_1": "ZERO",
+            "incorrect_2": "MEZ",
+            "incorrect_3": "GMT"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "61a3cc3f-9e4f-400a-adff-d04b9b7bd5ed",
+          "subject": 6,
+          "active": true,
+          "duplicate_of": null,
+          "question": "Wie heissen die zwei Enden der gedachten Erdachse?",
+          "answers": {
+            "correct": "geographischer Nord- und Südpol",
+            "incorrect_1": "magnetischer Nord- und Südpol",
+            "incorrect_2": "Nord- und Südpol",
+            "incorrect_3": "Äquator"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "6348f0b3-943e-42fb-9bfe-1bacaaf674ad",
+          "subject": 1,
+          "active": true,
+          "duplicate_of": null,
+          "question": "Ist es in der Schweiz zulässig, während eines Flugs Gegenstände aus einem Luftfahrzeug abzuwerfen?",
+          "answers": {
+            "correct": "Nein, das Abwerfen ist grundsätzlich verboten – es sei denn, es liegt eine ausdrücklich geregelte Ausnahme vor.",
+            "incorrect_1": "Nein, das Abwerfen von Gegenständen ist grundsätzlich verboten.",
+            "incorrect_2": "Nein, es sei denn, es handelt sich um einen Notfall oder militärischen Einsatz.",
+            "incorrect_3": "Ja, sofern dadurch weder Personen noch Sachen gefährdet werden."
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "63fcd9e6-146e-40d1-baa0-ed97f865b910",
+          "subject": 9,
+          "active": true,
+          "duplicate_of": null,
+          "question": "Wie lautet die Bezeichnung für ein Gefahrengebiet in der Schweiz?",
+          "answers": {
+            "correct": "LS-D",
+            "incorrect_1": "LS-R",
+            "incorrect_2": "LS-G",
+            "incorrect_3": "LS-P"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "68bb8347-9360-47ac-a39b-2a442c466763",
+          "subject": 3,
+          "active": true,
+          "duplicate_of": null,
+          "question": "Wie hat sich ein Segelflieger zu verhalten, wenn im Gleitflug eine starke Turbulenz durchflogen werden muss? Die Geschwindigkeit wird:",
+          "answers": {
+            "correct": "im grünen Bereich des Fahrtmessers gehalten",
+            "incorrect_1": "erhöht und im gelben Bereich des Fahrtmessers gehalten",
+            "incorrect_2": "erhöht und die Landeklappen zur Hälfte ausgefahren",
+            "incorrect_3": "verringert und die Landeklappen ganz ausgefahren"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "6ed8ef04-2199-42cd-8f92-031869c72204",
+          "subject": 2,
+          "active": true,
+          "duplicate_of": null,
+          "question": "Wo finden Sie die amtlichen Angaben über Betriebsgrenzen, Beladung und Bedienung ihres Segelflugzeuges?",
+          "answers": {
+            "correct": "Im Luftfahrzeugflughandbuch (AFM)",
+            "incorrect_1": "Im Bordbuch",
+            "incorrect_2": "In den technischen Akten",
+            "incorrect_3": "Im Lufttüchtigkeitszeugnis"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "6fea8e19-bc53-4dc9-886a-aeede77a0f75",
+          "subject": 2,
+          "active": true,
+          "duplicate_of": null,
+          "question": "Ihr Flugzeug befindet sich auf einem Flugplatz am Boden. Sie stellen das QNH des Flugplatzes ein.\nWelche Höhe zeigt der Höhenmesser nun an?",
+          "answers": {
+            "correct": "Die Flugplatzhöhe AMSL",
+            "incorrect_1": "0 ft (oder Meter) GND",
+            "incorrect_2": "Die Druckhöhe",
+            "incorrect_3": "Die gegebenen Angaben reichen nicht aus, um die Frage beantworten zu können."
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "700aae7b-263f-4fbc-a176-ca625bc476e9",
+          "subject": 6,
+          "active": true,
+          "duplicate_of": null,
+          "question": "Was ist eine Isogone?",
+          "answers": {
+            "correct": "Eine Linie gleicher Ortsmissweisung",
+            "incorrect_1": "Eine Linie mit 0° Ortsmissweisung",
+            "incorrect_2": "Ein Kompassfehler",
+            "incorrect_3": "Der Winkel zwischen der geographischen Nordrichtung und der magnetischen Nordrichtung"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "7b72bce4-887d-4182-a098-80286d058a65",
+          "subject": 9,
+          "active": true,
+          "duplicate_of": null,
+          "question": "Wie lautet das Sprechfunk-Notsignal?",
+          "answers": {
+            "correct": "MAYDAY",
+            "incorrect_1": "PAN PAN",
+            "incorrect_2": "Securite",
+            "incorrect_3": "Distress"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "7d38b71f-8d65-4ec7-bfbd-f8d86726999d",
+          "subject": 1,
+          "active": true,
+          "duplicate_of": null,
+          "question": "Was versteht man in der Luftfahrt unter einem Flugbeschränkungsgebiet (Restricted Area; LS-R)?",
+          "answers": {
+            "correct": "Einen festgelegten Luftraum über dem Hoheitsgebiet eines Staates, in dem Flüge von Luftfahrzeugen zeitweilig oder dauerhaft Beschränkungen unterliegen",
+            "incorrect_1": "Einen kontrollierten Luftraum, der sich von der Erdoberfläche nach oben bis zu einer festgelegten oberen Begrenzung erstreckt",
+            "incorrect_2": "Einen festgelegten Luftraum über dem Hoheitsgebiet eines Staates, in dem Flüge von Luftfahrzeugen verboten sind",
+            "incorrect_3": "Einen festgelegten Luftraum, in dem zeitweilig oder dauerhaft Aktivitäten stattfinden, die eine Gefahr für Luftfahrzeuge darstellen"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "800a80f1-da6c-4aaa-9a56-1a330ed47e97",
+          "subject": 9,
+          "active": true,
+          "duplicate_of": null,
+          "question": "Welche Phänomene können beim Flugfunk die Empfangsqualität der UKW beeinflussen?",
+          "answers": {
+            "correct": "Die Flughöhe des Luftfahrzeugen und die topografischen Verhältnisse",
+            "incorrect_1": "Die Ionosphäre",
+            "incorrect_2": "Der Tag- und Nachteffekt",
+            "incorrect_3": "Atmosphärische Störungen bei Gewittern"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "8bc932ed-f0c9-4cbc-a215-d71459f71c52",
+          "subject": 2,
+          "active": true,
+          "duplicate_of": null,
+          "question": "Welcher Druck wird durch das Pitotrohr aufgenommen?",
+          "answers": {
+            "correct": "Gesamtdruck",
+            "incorrect_1": "Statischer Luftdruck",
+            "incorrect_2": "Kabinendruck",
+            "incorrect_3": "Staudruck"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "8fe12bcc-8451-43f3-a703-bf82491cbc98",
+          "subject": 9,
+          "active": true,
+          "duplicate_of": null,
+          "question": "Was bedeutet READY?",
+          "answers": {
+            "correct": "Bereit",
+            "incorrect_1": "Verstanden",
+            "incorrect_2": "Sofort",
+            "incorrect_3": "Verständlich"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "918a4bb4-04d7-406f-9668-90e767b7f047",
+          "subject": 8,
+          "active": true,
+          "duplicate_of": null,
+          "question": "Mit welchem Ruder wird eine Drehung des Flugzeuges um seine Längsachse bewirkt?",
+          "answers": {
+            "correct": "Querruder",
+            "incorrect_1": "Seitenruder",
+            "incorrect_2": "Höhenruder",
+            "incorrect_3": "Wölbklappe"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "9bcfbadd-8a16-42ea-8a68-0ce68ccc37b5",
+          "subject": 9,
+          "active": true,
+          "duplicate_of": null,
+          "question": "Was bedeutet der Begriff HOLDING BAY?",
+          "answers": {
+            "correct": "Haltebucht",
+            "incorrect_1": "Haltelinie",
+            "incorrect_2": "Rollhalt",
+            "incorrect_3": "Rollweg"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "aa9c6084-4993-406f-b88c-67b9737901a7",
+          "subject": 8,
+          "active": true,
+          "duplicate_of": null,
+          "question": "Wie nennt man den Angriffspunkt der resultierenden Gewichtskraft, das heisst des Gesamtgewichtes an einem Flugzeug?",
+          "answers": {
+            "correct": "Schwerpunkt",
+            "incorrect_1": "Neutralpunkt",
+            "incorrect_2": "Druckpunkt",
+            "incorrect_3": "Widerstandspunkt"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "ac165c2f-63a2-4f85-8649-e42e766340a1",
+          "subject": 6,
+          "active": true,
+          "duplicate_of": null,
+          "question": "Was ist eine Agone?",
+          "answers": {
+            "correct": "Verbindungslinie mit Orten mit Deklination = 0°",
+            "incorrect_1": "Kürzeste Verbindung zwischen zwei Punkten auf einer Kugeloberfläche",
+            "incorrect_2": "Verbindungslinie zwischen Punkten mit gleicher Inklination",
+            "incorrect_3": "Verbindungslinie von Punkten auf einem Grosskreis"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "b06c0b75-d28b-46c9-b98e-3613edfdc011",
+          "subject": 3,
+          "active": true,
+          "duplicate_of": null,
+          "question": "Was ist bei der Landung in starkem Regen zu beachten?",
+          "answers": {
+            "correct": "Die Anfluggeschwindigkeit muss erhöht werden",
+            "incorrect_1": "Es muss ein flacherer Anflugwinkel gewählt werden",
+            "incorrect_2": "Langsamer anfliegen",
+            "incorrect_3": "Keine Bremsklappen verwenden"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "b4d5a0b9-6055-4338-bca2-72db9f3d10f0",
+          "subject": 6,
+          "active": true,
+          "duplicate_of": null,
+          "question": "Wie heisst eine Linie mit einer Ortsmissweisung von 0°?",
+          "answers": {
+            "correct": "Agone",
+            "incorrect_1": "Isogone",
+            "incorrect_2": "Deviation",
+            "incorrect_3": "Inklination"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "b9bbb7af-168e-4500-8782-3e40cc35041b",
+          "subject": 7,
+          "active": true,
+          "duplicate_of": null,
+          "question": "Wann müssen Sie abends spätestens gelandet sein?",
+          "answers": {
+            "correct": "Vor Ende der bürgerlichen Abenddämmerung",
+            "incorrect_1": "Vor Beginn der bürgerlichen Abenddämmerung",
+            "incorrect_2": "Spätestens 15 Minuten nach Beginn der bürgerlichen Abenddämmerung",
+            "incorrect_3": "Spätesten 15 Minuten nach Ende der bürgerlichen Abenddämmerung"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "c7bfa3b9-d240-4cad-80e2-96069ee24a46",
+          "subject": 8,
+          "active": true,
+          "duplicate_of": null,
+          "question": "Welche Druckverhältnisse bestehen bei positiven Anstellwinkeln an einem Tragflügelprofil, das Auftrieb erzeugt?",
+          "answers": {
+            "correct": "Auf der Oberseite wird Unterdruck, auf der Unterseite Überdruck erzeugt",
+            "incorrect_1": "Der Druck auf der Unterseite ändert sich nicht, auf der Oberseite wird Überdruck erzeugt",
+            "incorrect_2": "Auf der Oberseite wird Überdruck, auf der Unterseite Unterdruck erzeugt",
+            "incorrect_3": "Der Druck auf der Oberseite ändert sich nicht, auf der Unterseite wird Überdruck erzeugt"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "cbb645c2-5b2e-44b3-a1c5-3c82bc850ffe",
+          "subject": 3,
+          "active": true,
+          "duplicate_of": null,
+          "question": "Wodurch ergibt sich eine Verschiebung des Schwerpunktes?",
+          "answers": {
+            "correct": "Durch Verschieben der Zuladung",
+            "incorrect_1": "Durch eine Änderung des Flügeleinstellwinkels",
+            "incorrect_2": "Durch eine Änderung des Anstellwinkels",
+            "incorrect_3": "Durch Verschieben des Druckpunktes"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "cc3fad6d-3bb6-403f-9723-34111f9a433e",
+          "subject": 2,
+          "active": true,
+          "duplicate_of": null,
+          "question": "Was bedeutet das gelbe Dreieck am Geschwindigkeitsmesser eines Segelflugzeuges?",
+          "answers": {
+            "correct": "Empfohlene Anfluggeschwindigkeit in ruhiger Luft",
+            "incorrect_1": "Höchstzulässige Geschwindigkeit bei ruhiger Luft",
+            "incorrect_2": "Die Abkippgeschwindigkeit",
+            "incorrect_3": "Geschwindigkeit des geringsten Sinkens"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "e806e6bd-7e97-4984-84a9-ed11b6c6c8ae",
+          "subject": 8,
+          "active": true,
+          "duplicate_of": null,
+          "question": "Welches Verhältnis beschreibt nicht die Gleitzahl eines Segelflugzeuges?",
+          "answers": {
+            "correct": "Verhältnis von Sinkgeschwindigkeit und Höhenverlust",
+            "incorrect_1": "Verhältnis von Auftriebs- und Widerstandskraft",
+            "incorrect_2": "Verhältnis von Horizontal- und Sinkgeschwindigkeit",
+            "incorrect_3": "Verhältnis von Wegstrecke und Höhenverlust"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "eb2bcc82-903e-4be8-97e7-96aeea7a3b74",
+          "subject": 3,
+          "active": true,
+          "duplicate_of": null,
+          "question": "Wie verändert sich die angezeigte höchstzulässige Geschwindigkeit VNE mit zunehmender Höhe?",
+          "answers": {
+            "correct": "Sie nimmt ab",
+            "incorrect_1": "Sie bleibt gleich",
+            "incorrect_2": "Sie nimmt zu",
+            "incorrect_3": "Sie bleibt gleich, der Geschwindigkeitsmesser ist entsprechend kompensiert."
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "efc560bd-44ac-49b0-b892-e2b31e0c9dc0",
+          "subject": 6,
+          "active": true,
+          "duplicate_of": null,
+          "question": "Wie viel beträgt der Umfang der Erde am Äquator?",
+          "answers": {
+            "correct": "ca. 40'075 km",
+            "incorrect_1": "ca. 40'075 NM",
+            "incorrect_2": "ca. 13'000 km",
+            "incorrect_3": "ca. 13'000 NM"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "f0d55321-59d4-4f18-9e3c-142880ca1e6b",
+          "subject": 5,
+          "active": true,
+          "duplicate_of": null,
+          "question": "Welche Höhe zeigt der Höhenmesser bei der Einstellung \"QFE\" an?",
+          "answers": {
+            "correct": "Höhe über der Druckfläche in Platzhöhe (\"height\")",
+            "incorrect_1": "Wahre Höhe über MSL (\"true altitude\")",
+            "incorrect_2": "Höhe über der Druckfläche 1.013,25 hPa (\"standard\")",
+            "incorrect_3": "Höhe über MSL (\"altitude\")"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "f0edc060-d532-4aea-b5b8-417323d94180",
+          "subject": 7,
+          "active": true,
+          "duplicate_of": null,
+          "question": "Im Endanflug auf ein Aussenlandefeld geraten Sie in einen starken Aufwind. Was tun Sie?",
+          "answers": {
+            "correct": "Ich fahre die Bremsklappen vollständig aus und halte die Geschwindigkeit konstant.",
+            "incorrect_1": "Ich erhöhe die Geschwindigkeit und drücke so das Steigen weg.",
+            "incorrect_2": "Ich fahre die Bremsklappen ein und versuche mit flachen Kreisen den Aufwind auszufliegen, um die Aussenlandung zu vermeiden.",
+            "incorrect_3": "Ich führe meinen Anflug normal weiter. Nach einem Aufwind kommt meist ein Abwind."
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "f35acc71-19f7-485f-b895-19cde90b9202",
+          "subject": 9,
+          "active": true,
+          "duplicate_of": null,
+          "question": "Wann darf der Pilot das Kennzeichen des eigenen Luftfahrzeuges abkürzen?",
+          "answers": {
+            "correct": "Nachdem die Bodenstation es abgekürzt hat",
+            "incorrect_1": "Innerhalb des kontrollierten Luftraums",
+            "incorrect_2": "Nachdem der erste Meldepunkt überflogen wurde",
+            "incorrect_3": "Bei nur wenig Verkehr in der Platzrunde"
+          },
+          "figures": [],
+          "figure_required": false
+        }
+      ]
+    },
+    {
+      "group_id": "G145",
+      "group_key": "7ec4ba2bf71a855a",
+      "category": "near_duplicate",
+      "status": "review",
+      "subjects": [
+        1,
+        3,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "question_ids": [
+        "aec2c84f-a546-44ed-b9ee-86e633ccca99",
+        "e4773363-fa38-4785-9779-f57063a8f934",
+        "ba47c0af-46c7-4e83-a1ec-40e6cc798624",
+        "50637f23-34ca-4e03-8d2c-1cc3f1519a5d",
+        "42e58932-c8d6-4fc3-9f60-9c7fc22b7609",
+        "6be01b03-92be-4d96-a2cf-21eb1ecd8c76",
+        "f0fc7bc9-4c45-4b65-b2d0-a263ab0ddad8",
+        "dc1c0068-9f2d-4086-a733-ff9e76306770",
+        "8f8c4c96-3dcf-43de-a45d-6820b91f314d",
+        "addfae9a-c75b-439c-af40-11f0e871d7d1",
+        "b4ef6002-ba80-4349-9229-f79ed686eb6e",
+        "9f39b65f-eadf-4751-ae96-db1b09d7c714",
+        "afd04589-3d40-4fb8-9c73-2f6fc7a510b6",
+        "bb131165-6bba-4ab4-bc62-40a0eeb3b11b",
+        "acc2c6a5-e4b9-48b8-a18e-82353177ed58",
+        "0556795a-b8e1-4372-9734-3915465beb08",
+        "0966ce73-88fa-47e1-9d10-2adece5aa9d9",
+        "248d8e1b-d77c-4c4b-bbf7-0abfc56a3e85",
+        "3307ecda-df0e-4e47-8793-4f8726911e2b",
+        "3b2aadba-262e-41e6-89c9-13f3dfec78c1",
+        "474f4838-d6e5-48cf-87f6-e3aa13770a12",
+        "725f7bb5-56d7-45e9-b8b1-2ba7bb7ead7a",
+        "73695f1e-cdf3-4ba1-8a15-e5941202f439",
+        "8d962ec5-0a7b-44d8-a4b5-948f94bddb7e",
+        "a54aa083-8785-499c-b98a-062394fac2b3",
+        "b0fc2c76-fdf2-4eac-a820-a04709c20f51",
+        "b4ef8fc9-7aa6-48b2-94eb-5ebd830928a7",
+        "c13e3097-4a39-4961-8eb4-b3c1559c2304",
+        "c4ef125f-e717-4d6b-90f6-4f8501832bfb",
+        "fe3b149a-3140-4328-9089-18dff0fb3421"
+      ],
+      "decision": {
+        "action": "retire",
+        "keep": [
+          "0556795a-b8e1-4372-9734-3915465beb08",
+          "0966ce73-88fa-47e1-9d10-2adece5aa9d9",
+          "248d8e1b-d77c-4c4b-bbf7-0abfc56a3e85",
+          "3307ecda-df0e-4e47-8793-4f8726911e2b",
+          "3b2aadba-262e-41e6-89c9-13f3dfec78c1",
+          "474f4838-d6e5-48cf-87f6-e3aa13770a12",
+          "725f7bb5-56d7-45e9-b8b1-2ba7bb7ead7a",
+          "73695f1e-cdf3-4ba1-8a15-e5941202f439",
+          "8d962ec5-0a7b-44d8-a4b5-948f94bddb7e",
+          "a54aa083-8785-499c-b98a-062394fac2b3",
+          "b0fc2c76-fdf2-4eac-a820-a04709c20f51",
+          "b4ef8fc9-7aa6-48b2-94eb-5ebd830928a7",
+          "c13e3097-4a39-4961-8eb4-b3c1559c2304",
+          "c4ef125f-e717-4d6b-90f6-4f8501832bfb",
+          "fe3b149a-3140-4328-9089-18dff0fb3421"
+        ]
+      },
+      "notes": "User decision 2026-12-24 (red-flags round 2, batch B): acc2c6a5 (windshear climb-out) retired with keeper 8d962ec5, a7cefc29 retirement cancelled (stays active); bb131165 keeper 73695f1e; 42e58932 keeper 3307ecda; b4ef6002 keeper b4ef8fc9 whose own retirement was cancelled (stays active as keeper, deck member by exception); aec2c84f keeper c13e3097 (G137 pair, deck member by exception).",
+      "questions": [
+        {
+          "id": "aec2c84f-a546-44ed-b9ee-86e633ccca99",
+          "subject": 9,
+          "active": false,
+          "duplicate_of": "c13e3097-4a39-4961-8eb4-b3c1559c2304",
+          "question": "Was ist nicht Aufgabe der Verkehrsdienste der Flugsicherung?",
+          "answers": {
+            "correct": "Überwachung und Unterhalt der technischen Anlagen",
+            "incorrect_1": "Vermeiden von Zusammenstössen zwischen Luftfahrzeugen im Flug",
+            "incorrect_2": "Gewährleistung eines flüssigen Verkehrsablaufs",
+            "incorrect_3": "Erteilen der für einen sicheren Flug benötigten Informationen"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "e4773363-fa38-4785-9779-f57063a8f934",
+          "subject": 3,
+          "active": false,
+          "duplicate_of": "c4ef125f-e717-4d6b-90f6-4f8501832bfb",
+          "question": "Warum ist es beim Landeanflug sehr gefährlich, die vollständig ausgefahrenen Landeklappen wieder einzufahren?",
+          "answers": {
+            "correct": "Weil der Auftrieb wesentlich abnimmt und das Flugzeug durchsackt",
+            "incorrect_1": "Weil der Widerstand zunimmt und dadurch die Geschwindigkeit zu stark abnimmt",
+            "incorrect_2": "Weil die Geschwindigkeit zunimmt und das Flugzeug dadurch wieder steigt",
+            "incorrect_3": "Weil die Querruder stark an Wirkung verlieren"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "ba47c0af-46c7-4e83-a1ec-40e6cc798624",
+          "subject": 7,
+          "active": false,
+          "duplicate_of": "0966ce73-88fa-47e1-9d10-2adece5aa9d9",
+          "question": "Wie können Sie bei einer Aussenlandung die Windrichtung ermitteln?",
+          "answers": {
+            "correct": "Durch das Versetzen beim Kreisen",
+            "incorrect_1": "Durch Bewegung von Bäumen, Getreide und anderen Pflanzen",
+            "incorrect_2": "Durch Vieh auf Weiden",
+            "incorrect_3": "Durch den Wetterbericht auf Ihrem Smartphone"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "50637f23-34ca-4e03-8d2c-1cc3f1519a5d",
+          "subject": 1,
+          "active": false,
+          "duplicate_of": "725f7bb5-56d7-45e9-b8b1-2ba7bb7ead7a",
+          "question": "Welche Gültigkeit hat ein medizinisches Tauglichkeitszeugnis der Klasse 2, wenn der Pilot 62 Jahre alt ist?",
+          "answers": {
+            "correct": "12 Monate",
+            "incorrect_1": "60 Monate",
+            "incorrect_2": "48 Monate",
+            "incorrect_3": "24 Monate"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "42e58932-c8d6-4fc3-9f60-9c7fc22b7609",
+          "subject": 5,
+          "active": false,
+          "duplicate_of": "3307ecda-df0e-4e47-8793-4f8726911e2b",
+          "question": "Welche Druckangabe (im Q-Code) wird in den meteorologischen Bodenkarten eingetragen?",
+          "answers": {
+            "correct": "QFF",
+            "incorrect_1": "QFE",
+            "incorrect_2": "QNH",
+            "incorrect_3": "QNE"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "6be01b03-92be-4d96-a2cf-21eb1ecd8c76",
+          "subject": 6,
+          "active": false,
+          "duplicate_of": "a54aa083-8785-499c-b98a-062394fac2b3",
+          "question": "Südöstlich vom Flugplatz Zweisimmen (LSTZ) befindet sich auf Ihrer Luftfahrtkarte ein Gebiet das mit LS-D14 bezeichnet ist.\nWorum handelt es sich hierbei?",
+          "answers": {
+            "correct": "Ein Gefahrengebiet",
+            "incorrect_1": "Ein Luftsperrgebiet",
+            "incorrect_2": "Ein Flugbeschränkungsgebiet",
+            "incorrect_3": "Eine Luftstrasse"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "f0fc7bc9-4c45-4b65-b2d0-a263ab0ddad8",
+          "subject": 6,
+          "active": false,
+          "duplicate_of": "248d8e1b-d77c-4c4b-bbf7-0abfc56a3e85",
+          "question": "Auf Ihrem Flug fliegen Sie in ein mit LS-D7 bezeichnetes Gebiet ein. Es handelt sich dabei um...",
+          "answers": {
+            "correct": "ein Gefahrengebiet.",
+            "incorrect_1": "einen Kontrollbezirk.",
+            "incorrect_2": "eine Flugplatzverkehrszone.",
+            "incorrect_3": "eine Kontrollzone."
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "dc1c0068-9f2d-4086-a733-ff9e76306770",
+          "subject": 8,
+          "active": false,
+          "duplicate_of": "b0fc2c76-fdf2-4eac-a820-a04709c20f51",
+          "question": "Wenn ein Flugzeug richtungsstabil ist, dann ist es besonders stabil um welche Achse?",
+          "answers": {
+            "correct": "Hochachse",
+            "incorrect_1": "Längsachse",
+            "incorrect_2": "Querachse",
+            "incorrect_3": "Hoch- und Längsachse"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "8f8c4c96-3dcf-43de-a45d-6820b91f314d",
+          "subject": 9,
+          "active": false,
+          "duplicate_of": "474f4838-d6e5-48cf-87f6-e3aa13770a12",
+          "question": "Haben Luftfahrzeuge in einer Notlage Priorität beim Funken gegenüber anderen Luftfahrzeugen?",
+          "answers": {
+            "correct": "Ja",
+            "incorrect_1": "Nur mit Transpondercode 7700",
+            "incorrect_2": "Nur auf 121.500 MHz",
+            "incorrect_3": "Nein"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "addfae9a-c75b-439c-af40-11f0e871d7d1",
+          "subject": 9,
+          "active": false,
+          "duplicate_of": "0556795a-b8e1-4372-9734-3915465beb08",
+          "question": "Wie heisst der Zustand, der die Sicherheit eines Luftfahrzeuges, eines anderen Fahrzeuges oder von Personen an Bord oder in Sichtweite betrifft, bei dem jedoch keine sofortige Hilfe notwendig ist?",
+          "answers": {
+            "correct": "Dringlichkeit",
+            "incorrect_1": "Notstand",
+            "incorrect_2": "Notverkehr",
+            "incorrect_3": "Sicherheit"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "b4ef6002-ba80-4349-9229-f79ed686eb6e",
+          "subject": 3,
+          "active": false,
+          "duplicate_of": "b4ef8fc9-7aa6-48b2-94eb-5ebd830928a7",
+          "question": "Sie befinden sich auf einem Streckenflug. Plötzlich bemerken Sie, dass Sie die Orientierung verloren haben.\nWas müssen Sie tun?",
+          "answers": {
+            "correct": "Mit gleichem Kurs weiterfliegen, bis Sie auf eine eindeutig identifizierbare Auffanglinie stossen.",
+            "incorrect_1": "Per Funk ATC kontaktieren und nach der aktuellen Position fragen.",
+            "incorrect_2": "Auf einem Feld aussenlanden und den Notsender (ELT) aktivieren.",
+            "incorrect_3": "Mit Ihrem Feldstecher schauen Sie aus dem Cockpit und versuchen ein Bahnhofsschild zu lesen."
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "9f39b65f-eadf-4751-ae96-db1b09d7c714",
+          "subject": 9,
+          "active": false,
+          "duplicate_of": "fe3b149a-3140-4328-9089-18dff0fb3421",
+          "question": "Hat der Dringlichkeitsverkehr vor jedem anderen Funkverkehr Vorrang?",
+          "answers": {
+            "correct": "Nein",
+            "incorrect_1": "Ja",
+            "incorrect_2": "Nur im kontrollierten Luftraum",
+            "incorrect_3": "Nur wenn das Flugzeug mit Tranponder ausgerüstet ist"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "afd04589-3d40-4fb8-9c73-2f6fc7a510b6",
+          "subject": 9,
+          "active": false,
+          "duplicate_of": "3b2aadba-262e-41e6-89c9-13f3dfec78c1",
+          "question": "Dringlichkeitsmeldungen sind Meldungen...",
+          "answers": {
+            "correct": "die die Sicherheit eines Luftfahrzeugs, eines Wasserfahrzeugs, eines anderen Fahrzeugs oder einer Person betreffen.",
+            "incorrect_1": "über Luftfahrzeuge und deren Insassen, die von schwerer und unmittelbarer Gefahr bedroht sind und sofortiger Hilfe bedürfen.",
+            "incorrect_2": "über den Betrieb oder die Wartung von Einrichtungen, die für die Sicherheit oder Regelmässigkeit des Flugbetriebs wichtig sind.",
+            "incorrect_3": "von Luftfahrzeugführern oder Luftfahrzeughaltern, die für im Flug befindliche Luftfahrzeuge von unmittelbarer Bedeutung sind."
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "bb131165-6bba-4ab4-bc62-40a0eeb3b11b",
+          "subject": 1,
+          "active": false,
+          "duplicate_of": "73695f1e-cdf3-4ba1-8a15-e5941202f439",
+          "question": "Was ist die Mindestflughöhe über besiedeltem Gebiet?",
+          "answers": {
+            "correct": "300 m",
+            "incorrect_1": "150 m",
+            "incorrect_2": "60 m",
+            "incorrect_3": "100 m"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "acc2c6a5-e4b9-48b8-a18e-82353177ed58",
+          "subject": 7,
+          "active": false,
+          "duplicate_of": "8d962ec5-0a7b-44d8-a4b5-948f94bddb7e",
+          "question": "Nach dem Start gerät ein Luftfahrzeug in eine Windscherung (windshear) mit abnehmendem Gegenwind. Welches sind die Auswirkungen auf das Luftfahrzeug?",
+          "answers": {
+            "correct": "Das Luftfahrzeug fliegt unterhalb des vorgesehenen Steigpfades",
+            "incorrect_1": "Die Geschwindigkeit über Grund (groundspeed - GS) nimmt ab",
+            "incorrect_2": "Das Luftfahrzeug fliegt oberhalb des vorgesehenen Steigpfades",
+            "incorrect_3": "Die wahre Eigengeschwindigkeit (true airspeed - TAS) steigt an"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "0556795a-b8e1-4372-9734-3915465beb08",
+          "subject": 9,
+          "active": true,
+          "duplicate_of": null,
+          "question": "In welche Meldungsart gehören Meldungen, welche die Sicherheit eines Luftfahrzeuges, eines anderen Fahrzeuges oder einer Person an Bord betreffen, wo jedoch keine sofortige Hilfe notwendig ist?",
+          "answers": {
+            "correct": "Dringlichkeitsmeldungen",
+            "incorrect_1": "Notmeldungen",
+            "incorrect_2": "Flugsicherheitsmeldungen",
+            "incorrect_3": "Flugbetriebsmeldungen"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "0966ce73-88fa-47e1-9d10-2adece5aa9d9",
+          "subject": 7,
+          "active": true,
+          "duplicate_of": null,
+          "question": "Wie können Sie die Windrichtung in der Luft feststellen?",
+          "answers": {
+            "correct": "Ich fliege Kreise mit gleichbleibender Querlage und stelle die Windrichtung aufgrund des Versatzes gegenüber dem Boden fest.",
+            "incorrect_1": "Ich fliege ein Viereck und schätze auf jedem Schenkel die Geschwindigkeit gegenüber dem Boden ab und bestimme so die Windrichtung.",
+            "incorrect_2": "Durch Beobachtung der Wolkenschatten",
+            "incorrect_3": "Ich entnehme die Windrichtung der Wetterprognose für den heutigen Tag."
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "248d8e1b-d77c-4c4b-bbf7-0abfc56a3e85",
+          "subject": 1,
+          "active": true,
+          "duplicate_of": null,
+          "question": "Nordwestlich von Saanen (LSGK) befindet sich LS-D7.\nWas ist LS-D7?",
+          "answers": {
+            "correct": "Gefahrengebiet",
+            "incorrect_1": "Sperrgebiet",
+            "incorrect_2": "Flugbeschränkungsgebiet",
+            "incorrect_3": "Militärflugplatz"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "3307ecda-df0e-4e47-8793-4f8726911e2b",
+          "subject": 5,
+          "active": true,
+          "duplicate_of": null,
+          "question": "Was stellt eine Isobare auf einer meteorologischen Bodenkarte dar?",
+          "answers": {
+            "correct": "Eine Linie, welche die Punkte mit dem gleichen QFF verbindet",
+            "incorrect_1": "Eine Linie, welche Punkte gleicher Temperatur verbindet",
+            "incorrect_2": "Eine Linie, auf welcher der Wind immer die gleiche Stärke aufweist",
+            "incorrect_3": "Eine Linie, welche die Punkte mit dem gleichen QFE verbindet"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "3b2aadba-262e-41e6-89c9-13f3dfec78c1",
+          "subject": 9,
+          "active": true,
+          "duplicate_of": null,
+          "question": "Was sind Dringlichkeitsmeldungen?",
+          "answers": {
+            "correct": "Meldungen, welche die Sicherheit eines Flugzeuges betreffen",
+            "incorrect_1": "distress-signals",
+            "incorrect_2": "Notsignale",
+            "incorrect_3": "MAYDAY"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "474f4838-d6e5-48cf-87f6-e3aa13770a12",
+          "subject": 9,
+          "active": true,
+          "duplicate_of": null,
+          "question": "Hat der Notverkehr Priorität über den anderen Funkverkehr?",
+          "answers": {
+            "correct": "Er hat absolute Priorität",
+            "incorrect_1": "Nein",
+            "incorrect_2": "Nur mit Transpondercode 7600",
+            "incorrect_3": "Nur auf der Notfrequenz"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "725f7bb5-56d7-45e9-b8b1-2ba7bb7ead7a",
+          "subject": 1,
+          "active": true,
+          "duplicate_of": null,
+          "question": "Wie lange ist ein medizinisches Tauglichkeitszeugnis (Medical) der Klasse 2 für Privat- oder Segelflugpiloten gültig?",
+          "answers": {
+            "correct": "Bis zum Alter von 40 Jahren: 5 Jahre; ab dem 40. Lebensjahr: 2 Jahre; ab dem 50. Lebensjahr: 1 Jahr",
+            "incorrect_1": "Bis zum Alter von 40 Jahren: 5 Jahre; danach 1 Jahr",
+            "incorrect_2": "Bis zum Alter von 40 Jahren: 5 Jahre; danach 5 Jahre, sofern fliegerärztlich bestätigt",
+            "incorrect_3": "Bis zum Alter von 50 Jahren: unbegrenzt gültig; danach 5 Jahre"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "73695f1e-cdf3-4ba1-8a15-e5941202f439",
+          "subject": 1,
+          "active": true,
+          "duplicate_of": null,
+          "question": "Welche Mindestflughöhe ist über dicht besiedelten Gebieten einzuhalten?",
+          "answers": {
+            "correct": "300 m über dem höchsten Hindernis im Umkreis von 600 m um das Luftfahrzeug",
+            "incorrect_1": "600 m/AGL",
+            "incorrect_2": "Es muss ausserhalb der Ortschaft gelandet werden können",
+            "incorrect_3": "300 m/AGL"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "8d962ec5-0a7b-44d8-a4b5-948f94bddb7e",
+          "subject": 7,
+          "active": true,
+          "duplicate_of": null,
+          "question": "Während des Anfluges gerät das Luftfahrzeug in eine Windscherung (windshear) mit abnehmendem Rückenwind. Wie ändern sich der Anflugpfad und die angezeigte Geschwindigkeit (IAS), wenn der Pilot keine Korrekturen vornimmt?",
+          "answers": {
+            "correct": "Anflugpfad wird höher. IAS wird zunehmen.",
+            "incorrect_1": "Anflugpfad wird tiefer. IAS wird abnehmen.",
+            "incorrect_2": "Anflugpfad wird tiefer. IAS wird zunehmen.",
+            "incorrect_3": "Anflugpfad wird höher. IAS wird abnehmen."
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "a54aa083-8785-499c-b98a-062394fac2b3",
+          "subject": 6,
+          "active": true,
+          "duplicate_of": null,
+          "question": "Nördlich vom Flugplatz Bex (LSGB) ist in Ihrer Luftfahrtkarte ein Gebiet mit der Bezeichnung LS-R7 eingezeichnet.\nUm was handelt es sich hierbei?",
+          "answers": {
+            "correct": "Ein Flugbeschränkungsgebiet",
+            "incorrect_1": "Ein Gefahrengebiet",
+            "incorrect_2": "Ein Flugsperrgebiet",
+            "incorrect_3": "Ein Segelflugraum"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "b0fc2c76-fdf2-4eac-a820-a04709c20f51",
+          "subject": 8,
+          "active": true,
+          "duplicate_of": null,
+          "question": "Ein Flugzeug mit guter Richtungsstabilität ist stabil um folgende Achsen:",
+          "answers": {
+            "correct": "Um Längs- und Hochachse",
+            "incorrect_1": "Nur um die Hochachse",
+            "incorrect_2": "Um die Querachse",
+            "incorrect_3": "Um Längs- und Querachse"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "b4ef8fc9-7aa6-48b2-94eb-5ebd830928a7",
+          "subject": 3,
+          "active": true,
+          "duplicate_of": null,
+          "question": "Was ist zu tun, wenn Sie im Sichtflug die Orientierung verloren haben und aus diesem Grunde nicht mehr wissen, wo Sie sind?",
+          "answers": {
+            "correct": "Sie fliegen auf Kurs weiter, bis Sie eine Standlinie finden, die auf Karte eindeutig zu identifizieren ist",
+            "incorrect_1": "Sie fliegen bei einem Bahnhof tief hinunter um den Ortschaftsnamen abzulesen",
+            "incorrect_2": "Sie landen auf einem Feld und erkundigen sich wo Sie sind",
+            "incorrect_3": "Sie landen auf einem Feld und schalten den Notsender ein (crash beacon)"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "c13e3097-4a39-4961-8eb4-b3c1559c2304",
+          "subject": 9,
+          "active": true,
+          "duplicate_of": null,
+          "question": "Was ist nicht Aufgabe der Verkehrsdienste der Flugsicherung?",
+          "answers": {
+            "correct": "Einhalten der Verkehrsregeln",
+            "incorrect_1": "Vermeiden von Zusammenstössen von Luftfahrzeugen in der Luft",
+            "incorrect_2": "Ausüben des Luftfahrtinformationsdienstes",
+            "incorrect_3": "Unterstützen von Luftfahrzeugen in Not"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "c4ef125f-e717-4d6b-90f6-4f8501832bfb",
+          "subject": 8,
+          "active": true,
+          "duplicate_of": null,
+          "question": "Sie befinden sich mit Ihrem Segelflugzeug im Endanflug. Ihre Wölbklappen sind voll ausgefahren.\nWeshalb wäre es gefährlich, diese jetzt wieder einzufahren?",
+          "answers": {
+            "correct": "Sie würden stark an Auftrieb verlieren.",
+            "incorrect_1": "Sie würden stark an Geschwindigkeit verlieren.",
+            "incorrect_2": "Der Schwerpunkt würde sich gefährlich verschieben.",
+            "incorrect_3": "Der Luftwiderstand würde stark zunehmen."
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "fe3b149a-3140-4328-9089-18dff0fb3421",
+          "subject": 9,
+          "active": true,
+          "duplicate_of": null,
+          "question": "Hat der Dringlichkeitsverkehr Priorität über den anderen Funkverkehr?",
+          "answers": {
+            "correct": "Ja, ausser über den Notverkehr",
+            "incorrect_1": "Nein",
+            "incorrect_2": "Ja",
+            "incorrect_3": "Nur mit SSR-Code 7600"
+          },
+          "figures": [],
+          "figure_required": false
+        }
+      ]
+    },
+    {
+      "group_id": "G146",
+      "group_key": "8e50cfe30108c432",
+      "category": "near_duplicate",
+      "status": "review",
+      "subjects": [
+        1,
+        2,
+        3,
+        5,
+        7,
+        8,
+        9
+      ],
+      "question_ids": [
+        "23c57e05-61a8-4c6d-8a4c-1d593d4a51c4",
+        "2d8ab1d1-4fda-4f81-99c0-3df9f4a33a6e",
+        "7128c4ca-8b48-4a9c-8a2b-5e29fc329806",
+        "69a9aca4-8ca0-4451-a5a4-3cf5535eb294",
+        "d1e187a0-d047-46da-adef-3fd1d6f0d3b3",
+        "8f0e1963-3cdb-44f8-9235-3ae507ffca72",
+        "06fd083f-d489-4092-9f34-7f89ad455971",
+        "ae7380fb-bfd5-41ab-acb7-e2ff7e902ccc",
+        "e82eb18e-4eba-4257-b88b-454b6fb08cea",
+        "f4e19bac-f99c-4c1c-9888-1923e5929946",
+        "d57418b0-bcd3-4f85-b988-097786656170",
+        "955c93ae-7274-4250-8138-ec49a5356b68",
+        "d5f3c5d9-926c-4689-b44a-103bf85f5740",
+        "410e36de-5207-451d-af02-cc2271834706",
+        "4579c9c0-e97a-4627-b40b-2ab875411050",
+        "4ac0ef43-3d86-48fa-a50d-d24e9df7d0e1",
+        "84768d4b-5bca-4efe-83c1-1eb86bd7555f",
+        "848d4925-dbff-43f6-bd79-0271a4815f01",
+        "d9cde148-1690-4ce3-9482-6a6c332c3326",
+        "e330ceb0-6e83-4d09-b2cd-9e805772a8e6",
+        "14e1fd24-3da3-4a4e-9151-9ce5c3b5e165",
+        "1eaaa449-559a-44f0-b53f-fbac38716b42",
+        "2428c622-cd37-4c33-9c72-4bc7eb73b438",
+        "24f0ea40-4f34-49fc-9278-65ca731ba24e",
+        "27fe46d3-b93f-4f1c-bc51-eaaf6f57ae86",
+        "4477f642-402f-4409-b30e-08d79581dbe3",
+        "46529e2a-a538-44c6-adf3-957f9469b0fa",
+        "4883041e-d937-41c5-ae66-bb9fdcf64f15",
+        "57d7a41a-4aee-4929-b8cc-55476d225fce",
+        "5eb65b50-0e58-4966-b462-c8f9d2331fcf",
+        "6185b27c-30fe-4e8f-bd0d-6b97e656e6dd",
+        "874f8b8c-0259-4422-bdf8-79463dcd9de0",
+        "aeb27463-b62c-492f-936b-38f7e840f1a0",
+        "baee61ff-be6a-4268-bf02-0e38a6139b34",
+        "c2551b50-2491-45b6-80ef-7339a372af4e",
+        "d86e3b54-1961-4308-8b14-97c487ef1312",
+        "de5033da-6581-4cd1-8881-dd43d54b0518",
+        "146d2b19-2833-4d88-951e-ebc00c55153a",
+        "e90ea4e7-2515-498d-b6a6-5f9b432e6995"
+      ],
+      "decision": {
+        "action": "retire",
+        "keep": [
+          "146d2b19-2833-4d88-951e-ebc00c55153a",
+          "14e1fd24-3da3-4a4e-9151-9ce5c3b5e165",
+          "1eaaa449-559a-44f0-b53f-fbac38716b42",
+          "2428c622-cd37-4c33-9c72-4bc7eb73b438",
+          "24f0ea40-4f34-49fc-9278-65ca731ba24e",
+          "27fe46d3-b93f-4f1c-bc51-eaaf6f57ae86",
+          "4477f642-402f-4409-b30e-08d79581dbe3",
+          "46529e2a-a538-44c6-adf3-957f9469b0fa",
+          "4883041e-d937-41c5-ae66-bb9fdcf64f15",
+          "57d7a41a-4aee-4929-b8cc-55476d225fce",
+          "5eb65b50-0e58-4966-b462-c8f9d2331fcf",
+          "6185b27c-30fe-4e8f-bd0d-6b97e656e6dd",
+          "874f8b8c-0259-4422-bdf8-79463dcd9de0",
+          "aeb27463-b62c-492f-936b-38f7e840f1a0",
+          "baee61ff-be6a-4268-bf02-0e38a6139b34",
+          "c2551b50-2491-45b6-80ef-7339a372af4e",
+          "d86e3b54-1961-4308-8b14-97c487ef1312"
+        ]
+      },
+      "notes": "User decision 2026-12-24 (red-flags round 2, batch C): 23c57e05 -> baee61ff (Trudeln pair; baee61ff is a deck member kept as keeper per user decision); Variometer principle 2d8ab1d1/7128c4ca -> 27fe46d3; Fahrtmesser principle 69a9aca4/d1e187a0/8f0e1963 -> aeb27463; 06fd083f -> 14e1fd24; ae7380fb -> c2551b50; e82eb18e -> 2428c622; f4e19bac -> c2551b50; d57418b0 -> 874f8b8c; 955c93ae -> 24f0ea40; d5f3c5d9 -> 5eb65b50; 410e36de -> 6185b27c; 4579c9c0 -> 4477f642; 4ac0ef43 -> 1eaaa449; 84768d4b -> d86e3b54; 848d4925 -> 4883041e; d9cde148 -> 57d7a41a; e330ceb0 -> 46529e2a; fe762847 retirement cancelled (stays active). de5033da (distress definition) -> 146d2b19 (Notmeldungen definition), added after batch C. e90ea4e7 (Notmeldungen definition) -> 146d2b19, added after batch C.",
+      "questions": [
+        {
+          "id": "23c57e05-61a8-4c6d-8a4c-1d593d4a51c4",
+          "subject": 7,
+          "active": false,
+          "duplicate_of": "baee61ff-be6a-4268-bf02-0e38a6139b34",
+          "question": "Wie wird ein normales Trudeln beendet, wenn keine anderslautenden Massnahmen im Flughandbuch angegeben sind?",
+          "answers": {
+            "correct": "Querruder neutral, Seitenruder entgegen der Drehrichtung, Höhenruder in Mittelstellung",
+            "incorrect_1": "Höhenruder ziehen, Querruder entgegen der Drehrichtung",
+            "incorrect_2": "Höhenruder normal, Querruder in Drehrichtung",
+            "incorrect_3": "Seitenruder in Drehrichtung, Querruder entgegen Drehrichtung, Höhenruder normal"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "2d8ab1d1-4fda-4f81-99c0-3df9f4a33a6e",
+          "subject": 2,
+          "active": false,
+          "duplicate_of": "27fe46d3-b93f-4f1c-bc51-eaaf6f57ae86",
+          "question": "Das Prinzip eines Variometers beruht auf Messung der Differenz von...",
+          "answers": {
+            "correct": "momentanem statischem Druck und vorigem statischem Druck.",
+            "incorrect_1": "Gesamtdruck und statischem Druck.",
+            "incorrect_2": "momentanem Gesamtdruck und vorigem Gesamtdruck",
+            "incorrect_3": "dynamischen Druck und Gesamtdruck"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "7128c4ca-8b48-4a9c-8a2b-5e29fc329806",
+          "subject": 2,
+          "active": false,
+          "duplicate_of": "27fe46d3-b93f-4f1c-bc51-eaaf6f57ae86",
+          "question": "Ein Variometer misst die Druckdifferenz zwischen...",
+          "answers": {
+            "correct": "dem momentanen statischen Druck und dem statischen Druck eines vorherigen Moments.",
+            "incorrect_1": "dem momentanen Gesamtdruck und dem Gesamtdruck eines vorherigen Moments.",
+            "incorrect_2": "dem momentanen dynamischen Druck und dem statischen Druck eines vorherigen Moments.",
+            "incorrect_3": "dem momentanen dynamischen Druck und dem dynamischen Druck eines vorherigen Moments."
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "69a9aca4-8ca0-4451-a5a4-3cf5535eb294",
+          "subject": 2,
+          "active": false,
+          "duplicate_of": "aeb27463-b62c-492f-936b-38f7e840f1a0",
+          "question": "Nach welchem Prinzip funktioniert ein Fahrtmesser?",
+          "answers": {
+            "correct": "Vergleich des Gesamtdrucks mit dem statischen Luftdruck",
+            "incorrect_1": "Vergleich des statischen Luftdrucks mit dem Umgebungsdruck",
+            "incorrect_2": "Direkte Anzeige des Gesamtdrucks (Staudruck und statischer Druck)",
+            "incorrect_3": "Messung der Änderungsrate des umgebenden statischen Drucks"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "d1e187a0-d047-46da-adef-3fd1d6f0d3b3",
+          "subject": 8,
+          "active": false,
+          "duplicate_of": "aeb27463-b62c-492f-936b-38f7e840f1a0",
+          "question": "Welche Druckdifferenz wird zur Bestimmung der angezeigten Geschwindigkeit verwendet?",
+          "answers": {
+            "correct": "Der Unterschied zwischen dem statischen Druck und dem Gesamtdruck",
+            "incorrect_1": "Der Unterschied zwischen dem statischen Druck und dem Unterdruck",
+            "incorrect_2": "Der Unterschied zwischen dem Kabinendruck und dem Aussendruck",
+            "incorrect_3": "Der Unterschied zwischen dem statischen Druck und dem dynamischen Druck"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "8f0e1963-3cdb-44f8-9235-3ae507ffca72",
+          "subject": 2,
+          "active": false,
+          "duplicate_of": "aeb27463-b62c-492f-936b-38f7e840f1a0",
+          "question": "Was wird zur Bestimmung der Geschwindigkeit am Fahrtmesser (IAS) benötigt?",
+          "answers": {
+            "correct": "Die Differenz aus Gesamtdruck und statischem Druck",
+            "incorrect_1": "Die Differenz aus Standarddruck und Gesamtdruck",
+            "incorrect_2": "Die Differenz aus dynamischem Druck und statischem Druck",
+            "incorrect_3": "Die Differenz aus Gesamtdruck und dynamischem Druck"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "06fd083f-d489-4092-9f34-7f89ad455971",
+          "subject": 9,
+          "active": false,
+          "duplicate_of": "14e1fd24-3da3-4a4e-9151-9ce5c3b5e165",
+          "question": "Eine Flugfunkstelle kann die Verbindung mit der zuständigen Bodenfunkstelle auf der Arbeitsfrequenz nicht herstellen. Auf welcher anderen Frequenz soll sie den Kontakt mit der Bodenstation versuchen?",
+          "answers": {
+            "correct": "Auf der Notfrequenz 121,5 MHz",
+            "incorrect_1": "123,45 MHz",
+            "incorrect_2": "Auf der Ausweichfrequenz",
+            "incorrect_3": "REGA-Frequenz"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "ae7380fb-bfd5-41ab-acb7-e2ff7e902ccc",
+          "subject": 9,
+          "active": false,
+          "duplicate_of": "c2551b50-2491-45b6-80ef-7339a372af4e",
+          "question": "Was bedeutet die Antwort \"Verstehe Sie 5\"?",
+          "answers": {
+            "correct": "Laut und klar",
+            "incorrect_1": "Unverständlich",
+            "incorrect_2": "Schwer verständlich",
+            "incorrect_3": "Unterbrochen"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "e82eb18e-4eba-4257-b88b-454b6fb08cea",
+          "subject": 9,
+          "active": false,
+          "duplicate_of": "2428c622-cd37-4c33-9c72-4bc7eb73b438",
+          "question": "Was bedeutet folgender Ausdruck?\n„Verstehe Sie drei.“",
+          "answers": {
+            "correct": "Ich verstehe Sie, jedoch mit Schwierigkeiten.",
+            "incorrect_1": "Ich verstehe Sie sehr gut.",
+            "incorrect_2": "Sie sind unverständlich.",
+            "incorrect_3": "Ich verstehe Sie gut."
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "f4e19bac-f99c-4c1c-9888-1923e5929946",
+          "subject": 9,
+          "active": false,
+          "duplicate_of": "c2551b50-2491-45b6-80ef-7339a372af4e",
+          "question": "Was bedeutet folgender Ausdruck?\n„Verstehe Sie fünf.“",
+          "answers": {
+            "correct": "Ich verstehe Sie sehr gut.",
+            "incorrect_1": "Ich verstehe Sie.",
+            "incorrect_2": "Ich verstehe Sie, jedoch mit Schwierigkeiten.",
+            "incorrect_3": "Sie sind unverständlich."
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "d57418b0-bcd3-4f85-b988-097786656170",
+          "subject": 9,
+          "active": false,
+          "duplicate_of": "874f8b8c-0259-4422-bdf8-79463dcd9de0",
+          "question": "Ist die Priorität der Meldung \"request QDM\" gleich, höher oder tiefer als die Meldung \"cleared for take off\"?",
+          "answers": {
+            "correct": "tiefer",
+            "incorrect_1": "höher",
+            "incorrect_2": "gleich",
+            "incorrect_3": "Es bestehen keine Vorschriften"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "955c93ae-7274-4250-8138-ec49a5356b68",
+          "subject": 3,
+          "active": false,
+          "duplicate_of": "24f0ea40-4f34-49fc-9278-65ca731ba24e",
+          "question": "Wie verändert der Wind (keine Vertikalkomponente) den Gleitwinkel eines Segelflugzeuges?",
+          "answers": {
+            "correct": "Bei Gegenwind vergrössert sich der Gleitwinkel",
+            "incorrect_1": "Bei Rückenwind vergrössert sich der Gleitwinkel",
+            "incorrect_2": "Bei Gegenwind verkleinert sich der Gleitwinkel",
+            "incorrect_3": "Der Wind hat keinen Einfluss auf den Gleitwinkel"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "d5f3c5d9-926c-4689-b44a-103bf85f5740",
+          "subject": 8,
+          "active": false,
+          "duplicate_of": "5eb65b50-0e58-4966-b462-c8f9d2331fcf",
+          "question": "Wie verschiebt sich der Druckpunkt an einem Flugzeug, wenn der Anstellwinkel des Flügels vergrössert wird?",
+          "answers": {
+            "correct": "Zunächst nach vorne",
+            "incorrect_1": "Zunächst seitlich in Richtung Rumpf",
+            "incorrect_2": "Zunächst nach hinten",
+            "incorrect_3": "Zunächst seitlich in Richtung Flügelspitze"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "410e36de-5207-451d-af02-cc2271834706",
+          "subject": 5,
+          "active": false,
+          "duplicate_of": "6185b27c-30fe-4e8f-bd0d-6b97e656e6dd",
+          "question": "Welche Höhe zeigt der barometrische Höhenmesser an?",
+          "answers": {
+            "correct": "Die Höhe über der eingestellten Bezugsdruckfläche",
+            "incorrect_1": "Die Höhe über MSL (\"altitude\")",
+            "incorrect_2": "Die Höhe über der Standarddruckfläche 1.013,25 hPa",
+            "incorrect_3": "Die Höhe über Grund (AGL)"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "4579c9c0-e97a-4627-b40b-2ab875411050",
+          "subject": 2,
+          "active": false,
+          "duplicate_of": "4477f642-402f-4409-b30e-08d79581dbe3",
+          "question": "Während eines Fluges in kälterer Luft als ISA ist die angezeigte Höhe...",
+          "answers": {
+            "correct": "höher als die wahre Höhe.",
+            "incorrect_1": "niedriger als die wahre Höhe.",
+            "incorrect_2": "gleich der wahren Höhe.",
+            "incorrect_3": "gleich der Standardhöhe."
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "4ac0ef43-3d86-48fa-a50d-d24e9df7d0e1",
+          "subject": 2,
+          "active": false,
+          "duplicate_of": "1eaaa449-559a-44f0-b53f-fbac38716b42",
+          "question": "Wozu dient der Massenausgleich bei Querrudern?",
+          "answers": {
+            "correct": "Verminderung von Flattererscheinungen.",
+            "incorrect_1": "Bessere Kurveneigenschaften.",
+            "incorrect_2": "Harmonische Ruderabstimmung.",
+            "incorrect_3": "Geringere Ruderkräfte."
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "84768d4b-5bca-4efe-83c1-1eb86bd7555f",
+          "subject": 3,
+          "active": false,
+          "duplicate_of": "d86e3b54-1961-4308-8b14-97c487ef1312",
+          "question": "Was ist bei der Landung auf einem ansteigenden Feld bei leichtem Rückenwind zu beachten?",
+          "answers": {
+            "correct": "Mit der empfohlenen Anfluggeschwindigkeit (gelbes Dreieck) anfliegen",
+            "incorrect_1": "Schneller anfliegen",
+            "incorrect_2": "Langsamer anfliegen",
+            "incorrect_3": "Früher abflachen und höher durchziehen"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "848d4925-dbff-43f6-bd79-0271a4815f01",
+          "subject": 9,
+          "active": false,
+          "duplicate_of": "4883041e-d937-41c5-ae66-bb9fdcf64f15",
+          "question": "Wann sind Sichtwerte in Kilometern zu übermitteln?",
+          "answers": {
+            "correct": "Ab 5 Kilometer",
+            "incorrect_1": "Bis 5 Kilometer",
+            "incorrect_2": "Ab 10 Kilometer",
+            "incorrect_3": "Bis 10 Kilometer"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "d9cde148-1690-4ce3-9482-6a6c332c3326",
+          "subject": 1,
+          "active": false,
+          "duplicate_of": "57d7a41a-4aee-4929-b8cc-55476d225fce",
+          "question": "Ein Funkgerät darf an Bord eines Luftfahrzeugs mitgeführt und benutzt werden …",
+          "answers": {
+            "correct": "… nur, wenn eine entsprechende Bewilligung vorliegt und die Bedienung durch eine berechtigte Person erfolgt.",
+            "incorrect_1": "... nur, wenn das Funkgerät einen Kanalabstand von mindestens 0.083 MHz aufweist und die Flugbesatzungsmitglieder entsprechend berechtigt sind.",
+            "incorrect_2": "... nur, wenn die Bewilligung zum Einbau und zum Betrieb des Funkgerätes ausgestellt worden ist und die Flugbesatzungsmitglieder im Umgang mit dem Funkgerät geschult sind.",
+            "incorrect_3": "... nur, wenn das Funkgerät über eine Monitor-Funktion verfügt, sodass zwei Frequenzen gleichzeitig überwacht werden können."
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "e330ceb0-6e83-4d09-b2cd-9e805772a8e6",
+          "subject": 1,
+          "active": false,
+          "duplicate_of": "46529e2a-a538-44c6-adf3-957f9469b0fa",
+          "question": "Was ist die Mindestflughöhe im Hangflug?",
+          "answers": {
+            "correct": "60 m",
+            "incorrect_1": "100 m",
+            "incorrect_2": "50 m",
+            "incorrect_3": "Es gibt keine Mindestflughöhe im Hangflug. Die Flügelspitzen müssen einen Abstand von mindesten 10 m zum Berg einhalten."
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "14e1fd24-3da3-4a4e-9151-9ce5c3b5e165",
+          "subject": 9,
+          "active": true,
+          "duplicate_of": null,
+          "question": "Eine Flugfunkstelle kann weder auf der Arbeitsfrequenz noch auf der Ausweichfrequenz mit der zuständigen Bodenfunkstelle in Verbindung treten. Was soll unternommen werden?",
+          "answers": {
+            "correct": "Notfrequenz (121.5 MHz) aufrufen",
+            "incorrect_1": "Notfrequenz (118.1 MHz) aufrufen",
+            "incorrect_2": "123.450 MHz aufrufen",
+            "incorrect_3": "Blindübermittlungen auf der Arbeitsfrequenz senden"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "1eaaa449-559a-44f0-b53f-fbac38716b42",
+          "subject": 2,
+          "active": true,
+          "duplicate_of": null,
+          "question": "Warum braucht ein Querruder einen Massenausgleich?",
+          "answers": {
+            "correct": "Zur Verminderung der Flatterneigung im Schnellflug",
+            "incorrect_1": "Die Steuerwirkung ist besser",
+            "incorrect_2": "Zur Verbesserung der Langsamflugeigenschaften",
+            "incorrect_3": "Verminderung des induzierten Widerstandes"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "2428c622-cd37-4c33-9c72-4bc7eb73b438",
+          "subject": 9,
+          "active": true,
+          "duplicate_of": null,
+          "question": "Was bedeutet die Funktest-Verständlichkeit 3?",
+          "answers": {
+            "correct": "Die Übermittlung ist schwer verständlich",
+            "incorrect_1": "Die Übermittlung ist sehr gut verständlich",
+            "incorrect_2": "Die Übermittlung ist unverständlich",
+            "incorrect_3": "Die Übermittlung ist zeitweise verständlich"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "24f0ea40-4f34-49fc-9278-65ca731ba24e",
+          "subject": 3,
+          "active": true,
+          "duplicate_of": null,
+          "question": "Wie verändert der Wind (keine Vertikalkomponente) die Gleitzahl eines Segelflugzeuges?",
+          "answers": {
+            "correct": "Bei Gegenwind verkleinert sich die Gleitzahl",
+            "incorrect_1": "Bei Rückenwind verkleinert sich die Gleitzahl",
+            "incorrect_2": "Bei Gegenwind vergrössert sich die Gleitzahl",
+            "incorrect_3": "Der Wind hat keinen Einfluss auf die Gleitzahl"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "27fe46d3-b93f-4f1c-bc51-eaaf6f57ae86",
+          "subject": 2,
+          "active": true,
+          "duplicate_of": null,
+          "question": "Nach welchem Prinzip funktioniert ein Variometer?",
+          "answers": {
+            "correct": "Anzeige der Änderungsrate des statischen Drucks mit Hilfe stark verengter Druckausgleichsöffnungen (Kapillare)",
+            "incorrect_1": "Vergleich des Gesamtdrucks mit dem statischen Druck mit Hilfe stark verengter Druckausgleichsöffnungen (Kapillare)",
+            "incorrect_2": "Anzeige der Änderungsrate des statischen Drucks durch Vergleich des Staudrucks mit dem statischen Druck",
+            "incorrect_3": "Anzeige des statischen Drucks mit Hilfe stark verengter Druckausgleichsöffnungen (Kapillare)"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "4477f642-402f-4409-b30e-08d79581dbe3",
+          "subject": 2,
+          "active": true,
+          "duplicate_of": null,
+          "question": "Welche Auswirkungen hat eine Temperatur, die unterhalb der ISA-Standardtemperatur liegt, auf die Höhenmesseranzeige?",
+          "answers": {
+            "correct": "Eine zu grosse Höhenanzeige",
+            "incorrect_1": "Eine zu hohe Druckskalen-Einstellung",
+            "incorrect_2": "Eine zu geringe Druckskalen-Einstellung",
+            "incorrect_3": "Eine zu geringe Höhenanzeige"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "46529e2a-a538-44c6-adf3-957f9469b0fa",
+          "subject": 1,
+          "active": true,
+          "duplicate_of": null,
+          "question": "Welche Mindestflughöhe muss ein Segelflugzeug beim Hangflug einhalten?",
+          "answers": {
+            "correct": "60 m/AGL",
+            "incorrect_1": "50 m/AGL",
+            "incorrect_2": "100 m/AGL",
+            "incorrect_3": "150 m/AGL"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "4883041e-d937-41c5-ae66-bb9fdcf64f15",
+          "subject": 9,
+          "active": true,
+          "duplicate_of": null,
+          "question": "Bis und mit welcher Distanz wird die Sicht in Meter und darüber in Kilometer angegeben?",
+          "answers": {
+            "correct": "5000 M",
+            "incorrect_1": "2000 M",
+            "incorrect_2": "3000 M",
+            "incorrect_3": "4000 M"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "57d7a41a-4aee-4929-b8cc-55476d225fce",
+          "subject": 9,
+          "active": true,
+          "duplicate_of": null,
+          "question": "Welche Voraussetzungen müssen für die Inbetriebnahme von Sprechfunk- und Funkortungsanlagen in einem Luftfahrzeug erfüllt sein",
+          "answers": {
+            "correct": "BAZL- und Bakom-Zulassung und Konzession ausgestellt",
+            "incorrect_1": "BAZL-Zulassung und Konzession ausgestellt",
+            "incorrect_2": "Bakom-Zulassung und Konzession ausgestellt",
+            "incorrect_3": "BAZL- und Bakom-Zulassung"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "5eb65b50-0e58-4966-b462-c8f9d2331fcf",
+          "subject": 8,
+          "active": true,
+          "duplicate_of": null,
+          "question": "Der Anstellwinkel eines Tragflügels mit gewölbten Profil wird erhöht.\nWie verhält sich der Druckpunkt?",
+          "answers": {
+            "correct": "Er wandert nach vorne",
+            "incorrect_1": "Er wandert nach hinten",
+            "incorrect_2": "Er bleibt am gleichen Ort",
+            "incorrect_3": "Er wandert nach oben"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "6185b27c-30fe-4e8f-bd0d-6b97e656e6dd",
+          "subject": 2,
+          "active": true,
+          "duplicate_of": null,
+          "question": "Auf welches Ausgangsniveau bezieht sich der Höhenmesser?",
+          "answers": {
+            "correct": "Druckfläche des auf der Nebenskala eingestellten Druckwertes",
+            "incorrect_1": "Höhe AMSL",
+            "incorrect_2": "Höhe über GND",
+            "incorrect_3": "Höhe über mittlerem Meeresspiegel"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "874f8b8c-0259-4422-bdf8-79463dcd9de0",
+          "subject": 9,
+          "active": true,
+          "duplicate_of": null,
+          "question": "Die Priorität der Meldung \"erbitte QDM\" ist...",
+          "answers": {
+            "correct": "...höher als \"Start frei\"",
+            "incorrect_1": "...niedriger als \"erbitte QNH\"",
+            "incorrect_2": "...gleichwertig mit \"steigen Sie auf Flugfläche 085\"",
+            "incorrect_3": "...gleichwertig mit \"cleared to land\""
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "aeb27463-b62c-492f-936b-38f7e840f1a0",
+          "subject": 8,
+          "active": true,
+          "duplicate_of": null,
+          "question": "Die am Geschwindigkeitsmesser abgelesene Geschwindigkeit (IAS) beruht auf der Messung...",
+          "answers": {
+            "correct": "der Differenz zwischen Gesamtdruck und statischem Druck.",
+            "incorrect_1": "des Gesamtdruckes in einer barometrischen Druckdose.",
+            "incorrect_2": "des statischen Druckes, welcher eine barometrische Druckdose umgibt.",
+            "incorrect_3": "des Windfahneneffektes am Ort der Druckabnahme."
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "baee61ff-be6a-4268-bf02-0e38a6139b34",
+          "subject": 7,
+          "active": true,
+          "duplicate_of": null,
+          "question": "Wie beenden Sie ein Trudeln (Vrille) korrekt, wenn keine weiteren Angaben im AFM des Flugzeuges zu finden sind?",
+          "answers": {
+            "correct": "Drehrichtung erkennen, Steuerknüppel neutral, Seitenruder voll entgegen der Drehrichtung, sobald die Drehung beendet ist, abfangen",
+            "incorrect_1": "Drehrichtung erkennen, Steuerknüppel neutral, Querruder voll entgegen der Drehrichtung, sobald die Drehung beendet ist, abfangen",
+            "incorrect_2": "Seitenruder voll drücken, sobald die Drehung beendet ist, abfangen",
+            "incorrect_3": "Abfangen, Drehung mit Seitenruder beenden"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "c2551b50-2491-45b6-80ef-7339a372af4e",
+          "subject": 9,
+          "active": true,
+          "duplicate_of": null,
+          "question": "Was bedeutet die Funktest-Verständlichkeit 5?",
+          "answers": {
+            "correct": "Die Übermittlung ist sehr gut verständlich",
+            "incorrect_1": "Die Übermittlung ist zeitweise verständlich",
+            "incorrect_2": "Die Übermittlung ist unverständlich",
+            "incorrect_3": "Die Übermittlung ist schwer verständlich"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "d86e3b54-1961-4308-8b14-97c487ef1312",
+          "subject": 3,
+          "active": true,
+          "duplicate_of": null,
+          "question": "Worauf muss bei einer Landung auf einer ansteigenden Piste bei Rückenwind zu achten?",
+          "answers": {
+            "correct": "Die Anfluggeschwindigkeit soll unverändert beim gelben Dreieck sein",
+            "incorrect_1": "Die Anfluggeschwindigkeit soll leicht erhöht werden",
+            "incorrect_2": "Die Landung muss höher als normal abgeflacht werden",
+            "incorrect_3": "Es darf nur mit voll ausgefahrenen Bremsklappen gelandet werden"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "de5033da-6581-4cd1-8881-dd43d54b0518",
+          "subject": 9,
+          "active": false,
+          "duplicate_of": "146d2b19-2833-4d88-951e-ebc00c55153a",
+          "question": "Was versteht man unter einem Notstand (distress)?",
+          "answers": {
+            "correct": "Es besteht unmittelbare Gefahr, sofortige Hilfe ist notwendig",
+            "incorrect_1": "Die Sicherheit des Luftfahrzeuges ist betroffen, sofortige Hilfe ist nicht notwendig",
+            "incorrect_2": "Es ist ein Brand ausgebrochen",
+            "incorrect_3": "Das Flugzeug ist nur beschränkt steuerfähig"
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "146d2b19-2833-4d88-951e-ebc00c55153a",
+          "subject": 9,
+          "active": true,
+          "duplicate_of": null,
+          "question": "Notmeldungen sind Meldungen...",
+          "answers": {
+            "correct": "über Luftfahrzeuge und deren Insassen, die von schwerer und unmittelbarer Gefahr bedroht sind und sofortiger Hilfe bedürfen.",
+            "incorrect_1": "über den Betrieb oder die Wartung von Einrichtungen, die für die Sicherheit oder Regelmässigkeit des Flugbetriebs wichtig sind.",
+            "incorrect_2": "von Piloten oder Luftfahrzeughaltern, die für im Flug befindliche Luftfahrzeuge von unmittelbarer Bedeutung sind.",
+            "incorrect_3": "die die Sicherheit eines Luftfahrzeugs, eines Wasserfahrzeugs, eines anderen Fahrzeugs oder einer Person betreffen."
+          },
+          "figures": [],
+          "figure_required": false
+        },
+        {
+          "id": "e90ea4e7-2515-498d-b6a6-5f9b432e6995",
+          "subject": 9,
+          "active": false,
+          "duplicate_of": "146d2b19-2833-4d88-951e-ebc00c55153a",
+          "question": "Was sind Notmeldungen?",
+          "answers": {
+            "correct": "Meldungen eines Luftfahrzeuges, das sich in Not befindet",
+            "incorrect_1": "squawk 7600",
+            "incorrect_2": "Dringlichkeitssignale",
+            "incorrect_3": "urgency-signale"
+          },
+          "figures": [],
+          "figure_required": false
         }
       ]
     }
